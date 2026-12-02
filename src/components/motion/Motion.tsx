@@ -146,8 +146,11 @@ export function CountUp({
   }, [inView, text]);
 
   return (
-    <span ref={ref} className={cn("tabular-nums", className)}>
-      {display}
+    <span ref={ref} className={cn("relative inline-block tabular-nums", className)}>
+      <span className="invisible select-none">{text}</span>
+      <span aria-hidden className="absolute inset-0">
+        {display}
+      </span>
     </span>
   );
 }

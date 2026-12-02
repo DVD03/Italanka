@@ -168,55 +168,38 @@ export function HomeClient({
           </AnimatePresence>
           <div className="hero-overlay absolute inset-0" />
         </div>
-        <div className="relative mx-auto grid min-h-[calc(100vh-7rem)] max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 lg:grid-cols-12 lg:px-8 lg:py-10">
+        <div className="relative mx-auto grid min-h-[620px] max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-12 lg:px-8 lg:py-10">
           <div className="lg:col-span-6">
-
-
             <h1 className="text-5xl font-black uppercase leading-[0.92] tracking-tight sm:text-6xl lg:text-[5.4rem]">
               {settings.companyName.split(" ").map((word, i) => (
-                <span key={word + i} className="block overflow-hidden pb-1">
-                  <motion.span
-                    initial={{ y: "105%" }}
-                    animate={{ y: 0 }}
-                    transition={{ duration: 0.9, delay: 0.1 + i * 0.12, ease: EASE_OUT }}
-                    className={i === 0 ? "metallized-heading block" : "accent-text block"}
-                  >
+                <span key={word + i} className="block pb-1">
+                  <span className={i === 0 ? "metallized-heading block" : "accent-text block"}>
                     {word}
-                  </motion.span>
+                  </span>
                 </span>
               ))}
             </h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.35, ease: EASE_OUT }}
-              className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-[var(--text-primary)]"
-            >
+            <p className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-[var(--text-primary)]">
               {tText(settings.tagline, locale)}
-            </motion.p>
+            </p>
 
-            <div className="mt-4 min-h-[56px] max-w-xl">
-              <AnimatePresence mode="wait">
-                <motion.p
-                  key={`sub-${activeSlide.id}`}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -10 }}
-                  transition={{ duration: 0.45 }}
-                  className="font-body text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg"
+            {/* Stacked grid keeps exact height of tallest slide subtitle: zero vertical jump */}
+            <div className="mt-4 grid max-w-xl">
+              {HERO_SLIDES.map((slide, idx) => (
+                <p
+                  key={`sub-${slide.id}`}
+                  aria-hidden={idx !== slideIdx}
+                  className={`col-start-1 row-start-1 font-body text-base leading-relaxed text-[var(--text-secondary)] transition-opacity duration-500 sm:text-lg ${
+                    idx === slideIdx ? "opacity-100" : "pointer-events-none select-none opacity-0"
+                  }`}
                 >
-                  {tText(activeSlide.subtitle, locale)}
-                </motion.p>
-              </AnimatePresence>
+                  {tText(slide.subtitle, locale)}
+                </p>
+              ))}
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.45, ease: EASE_OUT }}
-              className="mt-9 flex flex-wrap items-center gap-3"
-            >
+            <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link
                 href="/products"
                 className="btn-shine group inline-flex items-center gap-2.5 rounded-full bg-red-600 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-glow transition hover:bg-red-700"
@@ -239,7 +222,7 @@ export function HomeClient({
                 <FileText className="h-4 w-4" />
                 <span className="link-underline">{ui.downloadCatalog}</span>
               </button>
-            </motion.div>
+            </div>
 
             {/* Slide progress */}
             <div className="mt-12 flex items-center gap-3">
@@ -268,24 +251,19 @@ export function HomeClient({
 
           {/* Hero visual */}
           <div className="relative lg:col-span-6">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 1.1, ease: EASE_OUT }}
-              className="relative mx-auto aspect-square w-full max-w-[560px]"
-            >
-                            <div className="absolute inset-[6%] animate-spin-slower rounded-full border border-dashed border-[var(--border-strong)]" />
+            <div className="relative mx-auto aspect-square w-full max-w-[560px]">
+              <div className="absolute inset-[6%] animate-spin-slower rounded-full border border-dashed border-[var(--border-strong)]" />
               <div className="absolute inset-[16%] rounded-full border border-white/20 bg-white/10 shadow-lift md:backdrop-blur-md" />
               <div className="absolute inset-[16%] animate-spin-slow rounded-full">
                 <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-red-600 shadow-glow" />
               </div>
-              <AnimatePresence mode="wait">
+              <AnimatePresence initial={false} mode="wait">
                 <motion.div
                   key={activeSlide.id}
-                  initial={{ opacity: 0, rotate: -90, scale: 0.7 }}
+                  initial={{ opacity: 0, rotate: -45, scale: 0.85 }}
                   animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: 90, scale: 0.7 }}
-                  transition={{ duration: 0.8, ease: EASE_OUT }}
+                  exit={{ opacity: 0, rotate: 45, scale: 0.85 }}
+                  transition={{ duration: 0.65, ease: EASE_OUT }}
                   className="absolute inset-[20%]"
                 >
                   <div className="h-full w-full animate-float-subtle">
@@ -294,26 +272,16 @@ export function HomeClient({
                 </motion.div>
               </AnimatePresence>
 
-              {/* Floating stat chips */}
-              <motion.div
-                initial={{ opacity: 0, x: -30 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.8, duration: 0.7, ease: EASE_OUT }}
-                className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
-              >
+              {/* Floating stat chips (stable position on mount so zero pop-in layout jump) */}
+              <div className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
                 <p className="text-2xl font-black tracking-tight">
                   <CountUp value={settings.catalogCodesCount} />
                 </p>
                 <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
                   {ui.codesCatalogLabel}
                 </p>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, x: 30 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 1, duration: 0.7, ease: EASE_OUT }}
-                className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
-              >
+              </div>
+              <div className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-600 text-white">
                   <ShieldCheck className="h-5 w-5" />
                 </span>
@@ -323,19 +291,14 @@ export function HomeClient({
                     EN 12413 · EN 13743
                   </p>
                 </div>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 1.2, duration: 0.7, ease: EASE_OUT }}
-                className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-2 shadow-soft backdrop-blur"
-              >
+              </div>
+              <div className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/75 px-4 py-2 text-white shadow-soft md:backdrop-blur-md">
                 <Truck className="h-4 w-4 text-red-600" />
                 <span className="text-[11px] font-bold uppercase tracking-wider">
                   {settings.dispatchHours} {ui.dispatchLabel}
                 </span>
-              </motion.div>
-            </motion.div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

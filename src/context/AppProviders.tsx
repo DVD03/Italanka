@@ -49,6 +49,12 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
+      const savedTheme = localStorage.getItem(STORAGE_THEME);
+      if (savedTheme === "dark" || savedTheme === "light") {
+        setTheme(savedTheme);
+        document.documentElement.classList.toggle("dark", savedTheme === "dark");
+        document.documentElement.classList.toggle("light", savedTheme === "light");
+      }
       const savedLocale = localStorage.getItem(STORAGE_LOCALE) as Locale | null;
       if (savedLocale === "en" || savedLocale === "it") {
         setLocaleState(savedLocale);
@@ -65,24 +71,14 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem(STORAGE_THEME);
-      if (saved === "dark" || saved === "light") setTheme(saved);
-    } catch {
-      // Ignore
-    }
-  }, []);
-
-  useEffect(() => {
+    if (!mounted) return;
     const root = document.documentElement;
     root.classList.toggle("dark", theme === "dark");
     root.classList.toggle("light", theme === "light");
-    if (mounted) {
-      try {
-        localStorage.setItem(STORAGE_THEME, theme);
-      } catch {
-        // Ignore
-      }
+    try {
+      localStorage.setItem(STORAGE_THEME, theme);
+    } catch {
+      // Ignore
     }
   }, [theme, mounted]);
 
