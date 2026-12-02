@@ -1,0 +1,1495 @@
+{
+  "settings": {
+    "companyName": "ITALANKA ABRASIVES",
+    "legalName": "ITALANKA ABRASIVES (PVT) LTD",
+    "tagline": {
+      "en": "Precision Industrial Abrasive Engineering & Surface Solutions",
+      "it": "Ingegneria Abrasiva Industriale di Precisione e Trattamento Superfici"
+    },
+    "vatId": "IT-LK-948502109",
+    "emailSales": "sales@italanka-abrasives.com",
+    "emailTech": "technical@italanka-abrasives.com",
+    "emailAdmin": "admin@italanka-abrasives.com",
+    "phonePrimary": "+94 77 749 8608",
+    "phoneWhatsapp": "+39 039 245 8910",
+    "headquartersAddress": "Industrial Competence Park, Zone 04, Peradeniya / Colombo Hub",
+    "warehouseAddress": "Via dell'Industria 42, Lissone (MB) European Partner Logistics",
+    "currencySymbol": "$",
+    "currencyCode": "USD",
+    "taxPercent": 8,
+    "yearsExperience": "15+",
+    "catalogCodesCount": "1,250+",
+    "dispatchHours": "24H",
+    "isoStandard": "ISO 9001:2015",
+    "announcementBanner": {
+      "en": "B2B Trade Portal Active — Volume Tier Discounts Applied Automatically on Box Orders",
+      "it": "Portale B2B Attivo — Sconti Quantita Applicati Automaticamente sugli Ordini a Scatola"
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-flap-discs",
+      "slug": "flap-discs",
+      "name": {
+        "en": "Zirconia & Ceramic Flap Discs",
+        "it": "Dischi Lamellari Zirconio e Ceramici"
+      },
+      "subtitle": {
+        "en": "High-stock removal & weld blending",
+        "it": "Asportazione elevata e finitura saldature"
+      },
+      "description": {
+        "en": "Engineered with high-density fiberglass and nylon backing plates for aggressive stock removal on stainless steel, structural carbon steel, and titanium alloys.",
+        "it": "Progettati con platorelli in fibra di vetro ad alta densita per asportazione rapida su acciaio inox, carpenteria pesante e leghe speciali."
+      },
+      "visualStyle": "crimson-disc",
+      "imageUrl": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-cutting-grinding",
+      "slug": "cutting-grinding-wheels",
+      "name": {
+        "en": "Bonded Cutting & Grinding Wheels",
+        "it": "Dischi da Taglio e Sbavo Rinforzati"
+      },
+      "subtitle": {
+        "en": "Ultra-thin INOX cutting & heavy deburring",
+        "it": "Taglio ultrasottile INOX e sbavatura pesante"
+      },
+      "description": {
+        "en": "Iron-free, sulfur-free, and chlorine-free resinoid wheels delivering burr-free cold cuts and maximum operator safety up to 80 m/s.",
+        "it": "Mole resinoidi esenti da ferro, zolfo e cloro per tagli freddi senza bava e massima sicurezza operativa fino a 80 m/s."
+      },
+      "visualStyle": "zirconia-blue",
+      "imageUrl": "https://images.unsplash.com/photo-1535813547-99c456a41d4a?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-abrasive-belts",
+      "slug": "abrasive-belts",
+      "name": {
+        "en": "Industrial Abrasive Belts",
+        "it": "Nastri Abrasivi Industriali su Misura"
+      },
+      "subtitle": {
+        "en": "Custom endless conversion for metal & wood",
+        "it": "Conversione su misura per metalli e legno"
+      },
+      "description": {
+        "en": "Precision-spliced narrow, portable, and wide belts in ceramic alumina, corundum, and silicon carbide for robotic and manual grinding lines.",
+        "it": "Nastri stretti, portatili e larghi giuntati di precisione in ceramico, corindone e carburo di silicio per linee automatiche e manuali."
+      },
+      "visualStyle": "belt-titanium",
+      "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-velcro-fibre-discs",
+      "slug": "velcro-fibre-discs",
+      "name": {
+        "en": "Velcro & Vulcanized Fibre Discs",
+        "it": "Dischi Velcrati e Fibrati Vulcanizzati"
+      },
+      "subtitle": {
+        "en": "Multi-hole dust-free orbital & angle sanding",
+        "it": "Levigatura orbitale multiforo ad aspirazione totale"
+      },
+      "description": {
+        "en": "Film-backed hook-and-loop orbital discs and heavy 0.85mm vulcanized fibre discs with cooling top-size coatings for automotive and marine finishing.",
+        "it": "Dischi velcrati su supporto film e dischi fibrati vulcanizzati da 0.85mm con additivo refrigerante per carrozzeria, nautica e inox."
+      },
+      "visualStyle": "ceramic-amber",
+      "imageUrl": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-non-woven",
+      "slug": "surface-conditioning",
+      "name": {
+        "en": "Non-Woven Satin & Surface Conditioning",
+        "it": "Tessuto Non Tessuto e Satinatura"
+      },
+      "subtitle": {
+        "en": "Controlled satin finishing without geometry loss",
+        "it": "Satinatura uniforme senza variazione geometrica"
+      },
+      "description": {
+        "en": "Three-dimensional nylon web impregnated with aluminum oxide and silicon carbide grains for weld discoloration removal and architectural brushed finishes.",
+        "it": "Rete tridimensionale in nylon impregnata di ossido di alluminio e carburo di silicio per pulizia saldature e satinatura architettonica."
+      },
+      "visualStyle": "nonwoven-copper",
+      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-diamond-tools",
+      "slug": "diamond-tools",
+      "name": {
+        "en": "Sintered & Laser Diamond Blades",
+        "it": "Utensili Diamantati Laser e Sinterizzati"
+      },
+      "subtitle": {
+        "en": "Stone, reinforced concrete & technical ceramics",
+        "it": "Pietra, cemento armato, gres e materiali tecnici"
+      },
+      "description": {
+        "en": "High-concentration industrial diamond segments laser-welded to tensioned alloy cores for continuous wet and dry precision cutting.",
+        "it": "Segmenti ad alta concentrazione di diamante industriale saldati al laser su anime tensionate per taglio a secco e ad umido."
+      },
+      "visualStyle": "diamond-silver",
+      "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80",
+      "featured": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "cat-mounted-flap",
+      "slug": "mounted-flap-wheels",
+      "name": {
+        "en": "Shank Flap Wheels & Corundum Rings",
+        "it": "Ruote Lamellari su Gambo e Anelli Corindone"
+      },
+      "subtitle": {
+        "en": "Internal pipe polishing & contour finishing",
+        "it": "Lucidatura interna tubi e profili complessi"
+      },
+      "description": {
+        "en": "Flexible cotton-cloth corundum flaps and spiral-wound abrasive sleeves designed for inner diameters, molds, turbine blades, and intricate castings.",
+        "it": "Lamelle flessibili in tela al corindone e manicotti avvolti a spirale per diametri interni, stampi, turbine e fusioni complesse."
+      },
+      "visualStyle": "silicon-emerald",
+      "imageUrl": "https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=900&q=80",
+      "featured": false,
+      "sortOrder": 7
+    },
+    {
+      "id": "cat-backing-pads",
+      "slug": "backing-pads-accessories",
+      "name": {
+        "en": "Ventilated Backing Pads & Spindles",
+        "it": "Platorelli Ventilati e Accessori Tecnici"
+      },
+      "subtitle": {
+        "en": "Thermal dissipation & balanced torque transfer",
+        "it": "Dissipazione termica e bilanciatura dinamica"
+      },
+      "description": {
+        "en": "Turbo-cooled ribbed polypropylene backing pads, pneumatic multi-hole orbital interfaces, and quick-change Roloc holders.",
+        "it": "Platorelli nervati autoraffreddanti per dischi fibrati, interfacce multiforo per levigatrici orbitali e supporti attacco rapido."
+      },
+      "visualStyle": "pad-graphite",
+      "imageUrl": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=80",
+      "featured": false,
+      "sortOrder": 8
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "slug": "ceramax-pro-ceramic-flap-disc-t29",
+      "categoryId": "cat-flap-discs",
+      "categorySlug": "flap-discs",
+      "name": {
+        "en": "CERAMAX PRO T29 Conical Ceramic Flap Disc",
+        "it": "Disco Lamellare Ceramico Conico CERAMAX PRO T29"
+      },
+      "shortDescription": {
+        "en": "Self-sharpening micro-crystalline ceramic grain with cryolite cooling coat for extreme INOX & alloy grinding.",
+        "it": "Grana ceramica microcristallina auto-affilante con additivo refrigerante per asportazione estrema su INOX e leghe."
+      },
+      "description": {
+        "en": "Engineered for heavy industrial fabrication, CERAMAX PRO T29 combines 100% self-sharpening ceramic alumina flaps with an active supersize cooling agent. Reduces workpiece heat buildup by 40% on austenitic stainless steel while delivering 3x the lifespan of standard zirconia discs.",
+        "it": "Sviluppato per la carpenteria pesante, CERAMAX PRO T29 unisce tela ceramica auto-affilante al 100% con uno strato attivo refrigerante. Riduce il surriscaldamento del pezzo del 40% su acciaio inossidabile garantendo una durata tripla rispetto allo zirconio tradizionale."
+      },
+      "brand": "ITALANKA PRO",
+      "grainMaterial": {
+        "en": "Micro-Crystalline Ceramic",
+        "it": "Ceramico Microcristallino"
+      },
+      "backing": {
+        "en": "Phenolic Fiberglass T29 (Conical 15 deg)",
+        "it": "Fibra di Vetro Fenolica T29 (Conico 15 gr)"
+      },
+      "bondType": {
+        "en": "Double Resin + Active Cryo Coat",
+        "it": "Doppia Resina + Additivo Freddo"
+      },
+      "maxRpm": "13,300 RPM (80 m/s)",
+      "applications": [
+        "Stainless Steel (INOX)",
+        "Duplex & Super Alloys",
+        "Heavy Weld Seam Removal",
+        "Edge Chamfering"
+      ],
+      "visualVariant": "flap-disc",
+      "badge": "BESTSELLER",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-10T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-101",
+          "code": "ITA-CRM-040-115",
+          "grit": "P40",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.85,
+          "stockBoxes": 85
+        },
+        {
+          "id": "sku-102",
+          "code": "ITA-CRM-060-115",
+          "grit": "P60",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.75,
+          "stockBoxes": 110
+        },
+        {
+          "id": "sku-103",
+          "code": "ITA-CRM-080-115",
+          "grit": "P80",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.7,
+          "stockBoxes": 95
+        },
+        {
+          "id": "sku-104",
+          "code": "ITA-CRM-040-125",
+          "grit": "P40",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 3.35,
+          "stockBoxes": 72
+        },
+        {
+          "id": "sku-105",
+          "code": "ITA-CRM-060-125",
+          "grit": "P60",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 3.25,
+          "stockBoxes": 64
+        },
+        {
+          "id": "sku-106",
+          "code": "ITA-CRM-080-125",
+          "grit": "P80",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 3.2,
+          "stockBoxes": 58
+        },
+        {
+          "id": "sku-107",
+          "code": "ITA-CRM-040-180",
+          "grit": "P40",
+          "dimensions": "180 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 6.4,
+          "stockBoxes": 28
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "slug": "zircotech-hd-flat-flap-disc-t27",
+      "categoryId": "cat-flap-discs",
+      "categorySlug": "flap-discs",
+      "name": {
+        "en": "ZIRCOTECH HD T27 High-Density Zirconia Flap Disc",
+        "it": "Disco Lamellare Piano Zirconio Alta Densita ZIRCOTECH HD T27"
+      },
+      "shortDescription": {
+        "en": "Jumbo-flap zirconia corundum construction with 25% more cloth surface for structural steel fabrication.",
+        "it": "Costruzione Jumbo ad alta densita con +25% di tela allo zirconio per carpenteria metallica."
+      },
+      "description": {
+        "en": "ZIRCOTECH HD T27 utilizes 90 high-density poly-cotton flaps coated with European zirconia alumina. The flat T27 profile delivers smooth surface blending and plane grinding on mild steel, cast iron, and structural beams.",
+        "it": "ZIRCOTECH HD T27 impiega 90 lamelle ad alta densita in policotone rivestite con zirconio europeo. Il profilo piano T27 assicura una spianatura controllata su acciaio al carbonio, ghisa e travi strutturali."
+      },
+      "brand": "DEERFOS",
+      "grainMaterial": {
+        "en": "Zirconia Alumina (ZA)",
+        "it": "Corindone Zirconio (ZA)"
+      },
+      "backing": {
+        "en": "Layered Fiberglass T27 (Flat)",
+        "it": "Fibra di Vetro Stratificata T27 (Piano)"
+      },
+      "bondType": {
+        "en": "Full Synthetic Resin",
+        "it": "Resina Sintetica Integrale"
+      },
+      "maxRpm": "13,300 RPM",
+      "applications": [
+        "Structural Carbon Steel",
+        "Cast Iron",
+        "Surface Blending",
+        "Rust & Mill Scale Stripping"
+      ],
+      "visualVariant": "flap-disc",
+      "badge": "HIGH DENSITY",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-12T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-201",
+          "code": "ITA-ZRC-036-115",
+          "grit": "P36",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 1.95,
+          "stockBoxes": 140
+        },
+        {
+          "id": "sku-202",
+          "code": "ITA-ZRC-060-115",
+          "grit": "P60",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 1.85,
+          "stockBoxes": 165
+        },
+        {
+          "id": "sku-203",
+          "code": "ITA-ZRC-080-115",
+          "grit": "P80",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 1.85,
+          "stockBoxes": 120
+        },
+        {
+          "id": "sku-204",
+          "code": "ITA-ZRC-120-115",
+          "grit": "P120",
+          "dimensions": "115 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 1.85,
+          "stockBoxes": 90
+        },
+        {
+          "id": "sku-205",
+          "code": "ITA-ZRC-040-125",
+          "grit": "P40",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.25,
+          "stockBoxes": 112
+        },
+        {
+          "id": "sku-206",
+          "code": "ITA-ZRC-080-125",
+          "grit": "P80",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.15,
+          "stockBoxes": 98
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "slug": "inox-razor-1mm-ultra-thin-cutting-wheel",
+      "categoryId": "cat-cutting-grinding",
+      "categorySlug": "cutting-grinding-wheels",
+      "name": {
+        "en": "INOX RAZOR 1.0mm Ultra-Thin Cutting Wheel",
+        "it": "Disco da Taglio Ultrasottile INOX RAZOR 1.0mm"
+      },
+      "shortDescription": {
+        "en": "Fe/S/Cl-free (<0.1%) precision slitting disc for burr-free, zero-burn cuts on thin-wall stainless tubing and sheet.",
+        "it": "Disco ultrasottile esente da Fe/S/Cl (<0.1%) per tagli rapidi e freddi senza bava su tubi e lamiere INOX."
+      },
+      "description": {
+        "en": "Manufactured to OSA and EN 12413 safety standards, INOX RAZOR features twin high-tensile fiberglass reinforcement meshes and white fused corundum grain. Slices through stainless steel profiles with minimal kerf loss and zero thermal bluing.",
+        "it": "Conforme agli standard di sicurezza OSA ed EN 12413, INOX RAZOR integra doppia rete in fibra di vetro ad alta trazione e corindone bianco puro. Taglia profilati in acciaio inox con minima perdita di materiale e senza azzurramento termico."
+      },
+      "brand": "ITALANKA PRO",
+      "grainMaterial": {
+        "en": "White Fused Alumina (WA60T)",
+        "it": "Corindone Bianco Puro (WA60T)"
+      },
+      "backing": {
+        "en": "Dual High-Tensile Fiberglass Mesh",
+        "it": "Doppia Rete Fibra di Vetro Alta Resistenza"
+      },
+      "bondType": {
+        "en": "Resinoid BF (Fe/S/Cl < 0.1%)",
+        "it": "Resinoide BF (Fe/S/Cl < 0.1%)"
+      },
+      "maxRpm": "13,300 RPM (80 m/s)",
+      "applications": [
+        "Thin-Wall INOX Tubes",
+        "Sheet Metal Fabrication",
+        "Food-Grade Steel",
+        "Threaded Rods"
+      ],
+      "visualVariant": "cutting-wheel",
+      "badge": "OSA CERTIFIED",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-15T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-301",
+          "code": "ITA-CUT-115-10",
+          "grit": "WA60T",
+          "dimensions": "115 x 1.0 x 22.23 mm",
+          "boxQty": 25,
+          "unitLabel": "TIN BOX",
+          "unitPrice": 0.92,
+          "stockBoxes": 240
+        },
+        {
+          "id": "sku-302",
+          "code": "ITA-CUT-125-10",
+          "grit": "WA60T",
+          "dimensions": "125 x 1.0 x 22.23 mm",
+          "boxQty": 25,
+          "unitLabel": "TIN BOX",
+          "unitPrice": 1.08,
+          "stockBoxes": 215
+        },
+        {
+          "id": "sku-303",
+          "code": "ITA-CUT-125-16",
+          "grit": "A46T",
+          "dimensions": "125 x 1.6 x 22.23 mm",
+          "boxQty": 25,
+          "unitLabel": "TIN BOX",
+          "unitPrice": 1.18,
+          "stockBoxes": 150
+        },
+        {
+          "id": "sku-304",
+          "code": "ITA-CUT-230-19",
+          "grit": "A46T",
+          "dimensions": "230 x 1.9 x 22.23 mm",
+          "boxQty": 25,
+          "unitLabel": "BOX",
+          "unitPrice": 2.65,
+          "stockBoxes": 88
+        },
+        {
+          "id": "sku-305",
+          "code": "ITA-GRD-125-60",
+          "grit": "A24R",
+          "dimensions": "125 x 6.0 x 22.23 mm (Grinding)",
+          "boxQty": 10,
+          "unitLabel": "BOX",
+          "unitPrice": 2.45,
+          "stockBoxes": 76
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "slug": "endurabelt-ceramic-endless-grinding-belt",
+      "categoryId": "cat-abrasive-belts",
+      "categorySlug": "abrasive-belts",
+      "name": {
+        "en": "ENDURABELT SG-980 Heavy Ceramic Endless Belt",
+        "it": "Nastro Abrasivo Senza Fine Ceramico ENDURABELT SG-980"
+      },
+      "shortDescription": {
+        "en": "Waterproof Y-weight polyester cloth belt with precision bi-directional butt splice for robotic & contact-wheel grinders.",
+        "it": "Nastro in poliestere pesante Y impermeabile con giunzione testa-a-testa bidirezionale per levigatrici a ruota di contatto."
+      },
+      "description": {
+        "en": "Custom-converted in our abrasive splicing lab, ENDURABELT SG-980 delivers relentless cutting rates under high contact pressure on forged steel, turbine components, and stainless steel surgical instruments. Suitable for both dry and wet emulsion grinding.",
+        "it": "Confezionato nel nostro laboratorio di trasformazione nastri, ENDURABELT SG-980 garantisce taglio costante ad alta pressione su acciai forgiati, componenti aeronautici e coltelleria professionale. Utilizzabile sia a secco che ad umido."
+      },
+      "brand": "DEERFOS",
+      "grainMaterial": {
+        "en": "SG Ceramic + Top-Size Lubricant",
+        "it": "Ceramico SG + Top-Size Refrigerante"
+      },
+      "backing": {
+        "en": "Waterproof Y-Weight Polyester",
+        "it": "Poliestere Pesante Y Impermeabile"
+      },
+      "bondType": {
+        "en": "Tape Butt Joint (Bi-Directional)",
+        "it": "Giunzione Nastrata Testa-a-Testa"
+      },
+      "maxRpm": "32 m/s Linear Speed",
+      "applications": [
+        "Contact Wheel Grinding",
+        "Knife & Blade Beveling",
+        "Forgings & Castings",
+        "Centerless Tube Grinding"
+      ],
+      "visualVariant": "sanding-belt",
+      "badge": "CUSTOM LAB",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-18T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-401",
+          "code": "ITA-BLT-50X2000-036",
+          "grit": "P36",
+          "dimensions": "50 x 2000 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 9.8,
+          "stockBoxes": 42
+        },
+        {
+          "id": "sku-402",
+          "code": "ITA-BLT-50X2000-060",
+          "grit": "P60",
+          "dimensions": "50 x 2000 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 8.95,
+          "stockBoxes": 50
+        },
+        {
+          "id": "sku-403",
+          "code": "ITA-BLT-50X2000-080",
+          "grit": "P80",
+          "dimensions": "50 x 2000 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 8.6,
+          "stockBoxes": 46
+        },
+        {
+          "id": "sku-404",
+          "code": "ITA-BLT-75X2000-036",
+          "grit": "P36",
+          "dimensions": "75 x 2000 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 13.9,
+          "stockBoxes": 34
+        },
+        {
+          "id": "sku-405",
+          "code": "ITA-BLT-75X2000-060",
+          "grit": "P60",
+          "dimensions": "75 x 2000 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 12.8,
+          "stockBoxes": 39
+        },
+        {
+          "id": "sku-406",
+          "code": "ITA-BLT-100X1220-080",
+          "grit": "P80",
+          "dimensions": "100 x 1220 mm",
+          "boxQty": 10,
+          "unitLabel": "PACK",
+          "unitPrice": 11.4,
+          "stockBoxes": 25
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "slug": "velofilm-15h-pet-velcro-orbital-disc",
+      "categoryId": "cat-velcro-fibre-discs",
+      "categorySlug": "velcro-fibre-discs",
+      "name": {
+        "en": "VELOFILM 15H Tear-Proof PET Film Velcro Disc",
+        "it": "Disco Velcrato su Film PET Antistrappo VELOFILM 15H"
+      },
+      "shortDescription": {
+        "en": "Ultra-flat polyester film backing with zinc stearate anti-clogging coat and 15-hole dust extraction geometry.",
+        "it": "Supporto in film poliestere indeformabile con stearato di zinco anti-intasamento e 15 fori di aspirazione."
+      },
+      "description": {
+        "en": "Unlike paper discs that tear on sharp edges, VELOFILM 15H uses a calibrated 75-micron PET film that guarantees uniform scratch patterns across primers, clear coats, gelcoats, composites, and hardwoods.",
+        "it": "A differenza dei supporti in carta soggetti a rottura sui bordi, VELOFILM 15H adotta un film PET calibrato da 75 micron che assicura una rugosita perfettamente costante su fondi, trasparenti, gelcoat, compositi e legni duri."
+      },
+      "brand": "SANDCHAMP",
+      "grainMaterial": {
+        "en": "Heat-Treated Semi-Friable Corundum",
+        "it": "Corindone Semi-Friabile Termotrattato"
+      },
+      "backing": {
+        "en": "75um Tear-Resistant PET Film + Velour",
+        "it": "Film PET 75um Antistrappo + Velcro"
+      },
+      "bondType": {
+        "en": "Resin + Zinc Stearate No-Fil",
+        "it": "Resina + Stearato di Zinco Anti-Intasamento"
+      },
+      "maxRpm": "12,000 RPM Orbital",
+      "applications": [
+        "Automotive Refinishing",
+        "Marine Gelcoat & Fiberglass",
+        "Composite Aerospace Panels",
+        "Lacquered Wood"
+      ],
+      "visualVariant": "velcro-disc",
+      "badge": "DUST FREE",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-20T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-501",
+          "code": "ITA-VLF-080-150",
+          "grit": "P80",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.44,
+          "stockBoxes": 130
+        },
+        {
+          "id": "sku-502",
+          "code": "ITA-VLF-120-150",
+          "grit": "P120",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.42,
+          "stockBoxes": 155
+        },
+        {
+          "id": "sku-503",
+          "code": "ITA-VLF-180-150",
+          "grit": "P180",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.4,
+          "stockBoxes": 148
+        },
+        {
+          "id": "sku-504",
+          "code": "ITA-VLF-240-150",
+          "grit": "P240",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.4,
+          "stockBoxes": 120
+        },
+        {
+          "id": "sku-505",
+          "code": "ITA-VLF-320-150",
+          "grit": "P320",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.4,
+          "stockBoxes": 135
+        },
+        {
+          "id": "sku-506",
+          "code": "ITA-VLF-500-150",
+          "grit": "P500",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.4,
+          "stockBoxes": 92
+        },
+        {
+          "id": "sku-507",
+          "code": "ITA-VLF-800-150",
+          "grit": "P800",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.41,
+          "stockBoxes": 84
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "slug": "vulcan-ceramic-vulcanized-fibre-disc",
+      "categoryId": "cat-velcro-fibre-discs",
+      "categorySlug": "velcro-fibre-discs",
+      "name": {
+        "en": "VULCAN CF950 Heavy Vulcanized Ceramic Fibre Disc",
+        "it": "Disco Fibrato Vulcanizzato Ceramico VULCAN CF950"
+      },
+      "shortDescription": {
+        "en": "0.85mm heavy vulcanized fibre backing with laser-slit center hole for rapid weld leveling at lower cost per part.",
+        "it": "Fibra vulcanizzata ad alto spessore 0.85mm con foro a croce per spianatura cordoni di saldatura ad alta resa."
+      },
+      "description": {
+        "en": "Paired with a ribbed turbo backing pad, VULCAN CF950 removes weld crowns faster than depressed-center grinding wheels while leaving a significantly finer scratch pattern ready for painting or satin finishing.",
+        "it": "Utilizzato con platorello nervato autoraffreddante, VULCAN CF950 spiana i cordoni di saldatura piu velocemente delle mole da sbavo lasciando una finitura molto piu fine e pronta alla verniciatura."
+      },
+      "brand": "ITALANKA PRO",
+      "grainMaterial": {
+        "en": "Precision Shaped Ceramic",
+        "it": "Ceramico Sagomato di Precisione"
+      },
+      "backing": {
+        "en": "0.85mm Vulcanized Cellulose Fibre",
+        "it": "Fibra Vulcanizzata 0.85mm Anti-Deformazione"
+      },
+      "bondType": {
+        "en": "Double Phenolic Resin + Cryo Layer",
+        "it": "Doppia Resina Fenolica + Strato Freddo"
+      },
+      "maxRpm": "13,300 RPM",
+      "applications": [
+        "Tank & Pressure Vessel Welds",
+        "Shipbuilding",
+        "Heavy Equipment Chassis",
+        "Bevel Preparation"
+      ],
+      "visualVariant": "fiber-disc",
+      "badge": "HEAVY DUTY",
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-09-22T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-601",
+          "code": "ITA-FBR-036-115",
+          "grit": "P36",
+          "dimensions": "115 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 1.15,
+          "stockBoxes": 78
+        },
+        {
+          "id": "sku-602",
+          "code": "ITA-FBR-060-115",
+          "grit": "P60",
+          "dimensions": "115 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 1.05,
+          "stockBoxes": 82
+        },
+        {
+          "id": "sku-603",
+          "code": "ITA-FBR-036-125",
+          "grit": "P36",
+          "dimensions": "125 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 1.38,
+          "stockBoxes": 94
+        },
+        {
+          "id": "sku-604",
+          "code": "ITA-FBR-060-125",
+          "grit": "P60",
+          "dimensions": "125 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 1.25,
+          "stockBoxes": 88
+        },
+        {
+          "id": "sku-605",
+          "code": "ITA-FBR-080-125",
+          "grit": "P80",
+          "dimensions": "125 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 1.18,
+          "stockBoxes": 65
+        },
+        {
+          "id": "sku-606",
+          "code": "ITA-FBR-036-180",
+          "grit": "P36",
+          "dimensions": "180 x 22 mm (Cross Slot)",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 2.45,
+          "stockBoxes": 40
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "slug": "satinweb-non-woven-combi-satin-drum",
+      "categoryId": "cat-non-woven",
+      "categorySlug": "surface-conditioning",
+      "name": {
+        "en": "SATINWEB Combi Non-Woven Satin Finishing Drum",
+        "it": "Rullo Satinatore Misto TNT + Tela SATINWEB Combi"
+      },
+      "shortDescription": {
+        "en": "Alternating Scotch-Brite non-woven fleece and aluminum oxide cloth flaps with 19mm keyed bore for linear burnishers.",
+        "it": "Lamelle alternate di tessuto non tessuto e tela abrasiva con foro 19mm a chiavetta per satinatrici lineari."
+      },
+      "description": {
+        "en": "Designed for architectural metalworkers and commercial kitchen fabricators, SATINWEB Combi produces repeatable Scotch-Brite #4 linear brushed finishes on stainless steel sheets, handrails, and box profiles in a single pass.",
+        "it": "Ideale per serramentisti inox e produttori di cucine industriali, SATINWEB Combi genera una satinatura lineare omogenea su lamiere, corrimano e scatolati in acciaio inox in un solo passaggio."
+      },
+      "brand": "GECAM",
+      "grainMaterial": {
+        "en": "Aluminum Oxide Fleece + Cloth",
+        "it": "Ossido di Alluminio TNT + Tela"
+      },
+      "backing": {
+        "en": "Reinforced Keyed Core (19mm Bore)",
+        "it": "Nucleo Rinforzato Foro 19mm (4 Chiavette)"
+      },
+      "bondType": {
+        "en": "Elastic Polyurethane Hub",
+        "it": "Resina Elastica Poliuretanica"
+      },
+      "maxRpm": "4,200 RPM",
+      "applications": [
+        "Linear #4 Brushed INOX",
+        "Commercial Kitchens",
+        "Elevator Panels",
+        "TIG Weld Blending"
+      ],
+      "visualVariant": "non-woven-wheel",
+      "badge": "SATIN FINISH",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-25T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-701",
+          "code": "ITA-STN-100X100-CRS",
+          "grit": "COARSE (P80)",
+          "dimensions": "100 x 100 x 19 mm",
+          "boxQty": 4,
+          "unitLabel": "BOX",
+          "unitPrice": 28.5,
+          "stockBoxes": 32
+        },
+        {
+          "id": "sku-702",
+          "code": "ITA-STN-100X100-MED",
+          "grit": "MEDIUM (P120)",
+          "dimensions": "100 x 100 x 19 mm",
+          "boxQty": 4,
+          "unitLabel": "BOX",
+          "unitPrice": 28.5,
+          "stockBoxes": 45
+        },
+        {
+          "id": "sku-703",
+          "code": "ITA-STN-100X100-FIN",
+          "grit": "FINE (P180)",
+          "dimensions": "100 x 100 x 19 mm",
+          "boxQty": 4,
+          "unitLabel": "BOX",
+          "unitPrice": 28.5,
+          "stockBoxes": 38
+        },
+        {
+          "id": "sku-704",
+          "code": "ITA-STN-100X100-VFN",
+          "grit": "VERY FINE (P280)",
+          "dimensions": "100 x 100 x 19 mm",
+          "boxQty": 4,
+          "unitLabel": "BOX",
+          "unitPrice": 29.2,
+          "stockBoxes": 29
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "slug": "diamant-laser-turbo-concrete-granite-blade",
+      "categoryId": "cat-diamond-tools",
+      "categorySlug": "diamond-tools",
+      "name": {
+        "en": "DIAMANT LASER TURBO 12mm Segmented Diamond Blade",
+        "it": "Disco Diamantato Saldato al Laser DIAMANT LASER TURBO 12mm"
+      },
+      "shortDescription": {
+        "en": "12mm tall wavy turbo-segmented laser-welded diamond rim with cooling holes for cured reinforced concrete & granite.",
+        "it": "Corona turbo-segmentata altezza 12mm saldata al laser con fori di raffreddamento per cemento armato e granito."
+      },
+      "description": {
+        "en": "Built with synthetic De Beers grade diamond crystals in a cobalt-bronze matrix, DIAMANT LASER TURBO cuts cleanly through steel-reinforced concrete curbstones, granite slabs, refractory bricks, and porphyry without segment glazing.",
+        "it": "Realizzato con cristalli di diamante sintetico ad alta tenacita in matrice cobalto-bronzo, DIAMANT LASER TURBO taglia cordoli in cemento armato, granito, refrattari e porfido senza vetrificazione del segmento."
+      },
+      "brand": "BINIC",
+      "grainMaterial": {
+        "en": "Industrial Synthetic Diamond (12mm Rim)",
+        "it": "Diamante Industriale Sintetico (H 12mm)"
+      },
+      "backing": {
+        "en": "Heat-Treated 65Mn Ventilated Steel Core",
+        "it": "Anima in Acciaio 65Mn Tensionata e Forata"
+      },
+      "bondType": {
+        "en": "Laser Welded EN 13236",
+        "it": "Saldatura Laser Certificata EN 13236"
+      },
+      "maxRpm": "13,300 RPM (115/125mm) / 6,650 RPM (230mm)",
+      "applications": [
+        "Reinforced Concrete",
+        "Granite & Natural Stone",
+        "Refractory Brick",
+        "Construction Site Dry Cutting"
+      ],
+      "visualVariant": "diamond-blade",
+      "badge": "EN 13236",
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-09-28T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-801",
+          "code": "ITA-DIA-115-22",
+          "grit": "12mm SEG",
+          "dimensions": "115 x 2.2 x 22.23 mm",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 14.9,
+          "stockBoxes": 54
+        },
+        {
+          "id": "sku-802",
+          "code": "ITA-DIA-125-22",
+          "grit": "12mm SEG",
+          "dimensions": "125 x 2.2 x 22.23 mm",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 17.5,
+          "stockBoxes": 62
+        },
+        {
+          "id": "sku-803",
+          "code": "ITA-DIA-230-26",
+          "grit": "12mm SEG",
+          "dimensions": "230 x 2.6 x 22.23 mm",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 38,
+          "stockBoxes": 41
+        },
+        {
+          "id": "sku-804",
+          "code": "ITA-DIA-350-32",
+          "grit": "15mm SEG",
+          "dimensions": "350 x 3.2 x 25.40 mm",
+          "boxQty": 1,
+          "unitLabel": "UNIT",
+          "unitPrice": 89,
+          "stockBoxes": 18
+        }
+      ]
+    },
+    {
+      "id": "prod-9",
+      "slug": "corundum-spiral-bands-and-rubber-mandrels",
+      "categoryId": "cat-mounted-flap",
+      "categorySlug": "mounted-flap-wheels",
+      "name": {
+        "en": "SPIRALBAND X-Cloth Corundum Abrasive Rings",
+        "it": "Anelli Abrasivi Spirale al Corindone SPIRALBAND X-Cloth"
+      },
+      "shortDescription": {
+        "en": "No-lap spiral-wound heavy cotton sleeves for die grinders and expanding slotted rubber drums.",
+        "it": "Manicotti cilindrici avvolti a spirale in tela pesante X per smerigliatrici diritte e supporti gommati ad espansione."
+      },
+      "description": {
+        "en": "Direct industrial equivalent to classic Italian Anelli Corindone: resin-bonded aluminum oxide on heavy X-weight cloth wound seamlessly over a reinforced cotton liner for chatter-free internal contour grinding.",
+        "it": "Anelli cilindrici in tela abrasiva al corindone con sottofondo in cotone rinforzato per lavorazioni prive di vibrazioni all'interno di fori, valvole, stampi in acciaio e fusioni in alluminio."
+      },
+      "brand": "ITALANKA PRO",
+      "grainMaterial": {
+        "en": "Brown Fused Corundum (Al2O3)",
+        "it": "Corindone Bruno Elettrofuso (Al2O3)"
+      },
+      "backing": {
+        "en": "Spiral X-Cloth + Inner Liner",
+        "it": "Tela Pesante X + Fodera Interna"
+      },
+      "bondType": {
+        "en": "High-Heat Phenolic Resin",
+        "it": "Resina Fenolica Alta Temperatura"
+      },
+      "maxRpm": "18,000 - 26,000 RPM (Size Dependent)",
+      "applications": [
+        "Internal Bore Deburring",
+        "Mold & Die Finishing",
+        "Pump & Valve Cavities",
+        "Aluminum Castings"
+      ],
+      "visualVariant": "non-woven-wheel",
+      "badge": "PRECISION DIE",
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-10-02T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-901",
+          "code": "ITA-ANL-22X20-060",
+          "grit": "P60",
+          "dimensions": "22 x 20 mm",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.48,
+          "stockBoxes": 68
+        },
+        {
+          "id": "sku-902",
+          "code": "ITA-ANL-22X20-080",
+          "grit": "P80",
+          "dimensions": "22 x 20 mm",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.46,
+          "stockBoxes": 74
+        },
+        {
+          "id": "sku-903",
+          "code": "ITA-ANL-30X30-060",
+          "grit": "P60",
+          "dimensions": "30 x 30 mm",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.68,
+          "stockBoxes": 52
+        },
+        {
+          "id": "sku-904",
+          "code": "ITA-ANL-30X30-080",
+          "grit": "P80",
+          "dimensions": "30 x 30 mm",
+          "boxQty": 100,
+          "unitLabel": "BOX",
+          "unitPrice": 0.65,
+          "stockBoxes": 60
+        },
+        {
+          "id": "sku-905",
+          "code": "ITA-ANL-45X30-060",
+          "grit": "P60",
+          "dimensions": "45 x 30 mm",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 0.94,
+          "stockBoxes": 44
+        },
+        {
+          "id": "sku-906",
+          "code": "ITA-ANL-45X30-120",
+          "grit": "P120",
+          "dimensions": "45 x 30 mm",
+          "boxQty": 50,
+          "unitLabel": "BOX",
+          "unitPrice": 0.92,
+          "stockBoxes": 8
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "slug": "turbocool-ribbed-fibre-disc-backing-pad",
+      "categoryId": "cat-backing-pads",
+      "categorySlug": "backing-pads-accessories",
+      "name": {
+        "en": "TURBOCOOL M14 Ribbed High-Temp Fibre Backing Pad",
+        "it": "Platorello Nervato Autoraffreddante TURBOCOOL M14"
+      },
+      "shortDescription": {
+        "en": "30% glass-reinforced polyamide pad with radial cooling fins and M14 steel locking nut included.",
+        "it": "Platorello in poliammide caricato fibra di vetro al 30% con alette radiali di raffreddamento e ghiera M14 inclusa."
+      },
+      "description": {
+        "en": "Engineered specifically to maximize ceramic and zirconia fibre disc cutting pressure while drawing cool ambient air between pad and disc—extending abrasive disc life up to 35%.",
+        "it": "Progettato per massimizzare la spinta di taglio dei dischi fibrati ceramici e allo zirconio convogliando flussi d'aria fredda sotto il disco e aumentandone la resa fino al 35%."
+      },
+      "brand": "ITALANKA PRO",
+      "grainMaterial": {
+        "en": "PA6 + 30% Glass Fiber Composite",
+        "it": "Composito PA6 + 30% Fibra di Vetro"
+      },
+      "backing": {
+        "en": "Rigid Curved Ribbed Profile",
+        "it": "Profilo Rigido Nervato ad Alta Spinta"
+      },
+      "bondType": {
+        "en": "Includes M14 Lock Nut",
+        "it": "Ghiera di Serraggio M14 Inclusa"
+      },
+      "maxRpm": "13,300 RPM",
+      "applications": [
+        "Ceramic Fibre Discs",
+        "Zirconia Heavy Grinding",
+        "Angle Grinders M14"
+      ],
+      "visualVariant": "backing-pad",
+      "badge": "THERMAL FLOW",
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-10-05T08:00:00Z",
+      "skus": [
+        {
+          "id": "sku-1001",
+          "code": "ITA-PAD-115-M14",
+          "grit": "HARD RED",
+          "dimensions": "115 mm x M14",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 8.5,
+          "stockBoxes": 48
+        },
+        {
+          "id": "sku-1002",
+          "code": "ITA-PAD-125-M14",
+          "grit": "HARD RED",
+          "dimensions": "125 mm x M14",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 9.8,
+          "stockBoxes": 56
+        },
+        {
+          "id": "sku-1003",
+          "code": "ITA-PAD-180-M14",
+          "grit": "HARD RED",
+          "dimensions": "180 mm x M14",
+          "boxQty": 5,
+          "unitLabel": "BOX",
+          "unitPrice": 15.4,
+          "stockBoxes": 7
+        }
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-1",
+      "code": "PROBULK15",
+      "title": {
+        "en": "15% Off Industrial Bulk Orders (10+ Boxes)",
+        "it": "Sconto 15% Ordini Industriali Multi-Scatola (10+ Scatole)"
+      },
+      "subtitle": {
+        "en": "Applicable across all Flap Discs, Cutting Wheels & Endless Belts",
+        "it": "Valido su tutti i Dischi Lamellari, Dischi da Taglio e Nastri"
+      },
+      "description": {
+        "en": "Equip your fabrication floor for Q4/Q1 production. Order 10 or more boxes across any SKU combination and unlock an instant 15% trade discount at checkout.",
+        "it": "Rifornisci il tuo reparto produttivo. Ordina almeno 10 scatole anche miste su qualsiasi codice a catalogo per ottenere subito il 15% di sconto commerciale."
+      },
+      "discountPercent": 15,
+      "minBoxes": 10,
+      "validUntil": "2027-03-31",
+      "highlightProductSlug": "ceramax-pro-ceramic-flap-disc-t29",
+      "badgeText": "VOLUME TIER",
+      "active": true
+    },
+    {
+      "id": "promo-2",
+      "code": "CERAMIC20",
+      "title": {
+        "en": "20% Launch Offer on CERAMAX Ceramic Series",
+        "it": "20% Offerta Lancio Linea Ceramica CERAMAX"
+      },
+      "subtitle": {
+        "en": "Upgrade from standard zirconia to self-sharpening cryo-ceramic",
+        "it": "Passa dallo zirconio tradizionale alla grana ceramica refrigerata"
+      },
+      "description": {
+        "en": "Test our flagship micro-crystalline ceramic flap and fibre discs on stainless steel and super-alloys with 20% off orders of 5+ boxes.",
+        "it": "Prova i nostri dischi lamellari e fibrati ceramici su acciaio inox e leghe speciali con il 20% di sconto a partire da 5 scatole."
+      },
+      "discountPercent": 20,
+      "minBoxes": 5,
+      "validUntil": "2027-02-28",
+      "applicableCategorySlug": "flap-discs",
+      "highlightProductSlug": "ceramax-pro-ceramic-flap-disc-t29",
+      "badgeText": "FLAGSHIP PROMO",
+      "active": true
+    },
+    {
+      "id": "promo-3",
+      "code": "INOXCUT10",
+      "title": {
+        "en": "10% Trade Rebate on Tin-Packed INOX Cutting Wheels",
+        "it": "10% Sconto su Dischi da Taglio INOX in Box Metallico"
+      },
+      "subtitle": {
+        "en": "Moisture-sealed 25-piece tin boxes for workshop longevity",
+        "it": "Confezioni ermetiche salvafreschezza da 25 pezzi"
+      },
+      "description": {
+        "en": "Stock up on OSA-certified 1.0mm ultra-thin cutting discs sealed in protective metal tins to prevent resin humidity degradation.",
+        "it": "Fai scorta di dischi da taglio ultrasottili da 1.0mm certificati OSA in scatola metallica protettiva contro l'umidita."
+      },
+      "discountPercent": 10,
+      "minBoxes": 4,
+      "validUntil": "2027-04-15",
+      "applicableCategorySlug": "cutting-grinding-wheels",
+      "highlightProductSlug": "inox-razor-1mm-ultra-thin-cutting-wheel",
+      "badgeText": "WORKSHOP PACK",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "orderNumber": "ORD-2026-1041",
+      "orderType": "purchase_order",
+      "companyName": "Ceylon Stainless Steel Fabricators Ltd",
+      "contactName": "Kasun Perera",
+      "email": "procurement@ceylonstainless.lk",
+      "phone": "+94 11 284 9920",
+      "vatNumber": "LK-114902881-7000",
+      "shippingAddress": "Lot 18, Ekala Industrial Estate, Ja-Ela",
+      "city": "Colombo",
+      "country": "Sri Lanka",
+      "notes": "Deliver to Gate B Receiving Dock before 16:00.",
+      "promoCode": "PROBULK15",
+      "subtotal": 1157.5,
+      "discountAmount": 173.63,
+      "taxAmount": 78.71,
+      "totalAmount": 1062.58,
+      "status": "dispatched",
+      "createdAt": "2026-11-28T10:15:00Z",
+      "items": [
+        {
+          "productId": "prod-1",
+          "productName": "CERAMAX PRO T29 Conical Ceramic Flap Disc",
+          "productSlug": "ceramax-pro-ceramic-flap-disc-t29",
+          "skuId": "sku-104",
+          "skuCode": "ITA-CRM-040-125",
+          "grit": "P40",
+          "dimensions": "125 x 22.23 mm",
+          "boxQty": 10,
+          "boxesOrdered": 20,
+          "unitPrice": 3.35,
+          "lineTotal": 670
+        },
+        {
+          "productId": "prod-3",
+          "productName": "INOX RAZOR 1.0mm Ultra-Thin Cutting Wheel",
+          "productSlug": "inox-razor-1mm-ultra-thin-cutting-wheel",
+          "skuId": "sku-302",
+          "skuCode": "ITA-CUT-125-10",
+          "grit": "WA60T",
+          "dimensions": "125 x 1.0 x 22.23 mm",
+          "boxQty": 25,
+          "boxesOrdered": 18,
+          "unitPrice": 1.08,
+          "lineTotal": 486
+        }
+      ]
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "ORD-2026-1042",
+      "orderType": "purchase_order",
+      "companyName": "Officine Meccaniche Rossi S.r.l.",
+      "contactName": "Marco Rossi",
+      "email": "acquisti@officinerossi.it",
+      "phone": "+39 039 771 402",
+      "vatNumber": "IT-08923410964",
+      "shippingAddress": "Via Monza 118",
+      "city": "Lissone (MB)",
+      "country": "Italy",
+      "notes": "Urgent restock for robotic grinding cell #2.",
+      "subtotal": 1390,
+      "discountAmount": 0,
+      "taxAmount": 111.2,
+      "totalAmount": 1501.2,
+      "status": "processing",
+      "createdAt": "2026-11-30T14:40:00Z",
+      "items": [
+        {
+          "productId": "prod-4",
+          "productName": "ENDURABELT SG-980 Heavy Ceramic Endless Belt",
+          "productSlug": "endurabelt-ceramic-endless-grinding-belt",
+          "skuId": "sku-404",
+          "skuCode": "ITA-BLT-75X2000-036",
+          "grit": "P36",
+          "dimensions": "75 x 2000 mm",
+          "boxQty": 10,
+          "boxesOrdered": 10,
+          "unitPrice": 13.9,
+          "lineTotal": 1390
+        }
+      ]
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "ORD-2026-1043",
+      "orderType": "quote_request",
+      "companyName": "Navale Marine Hull Engineering",
+      "contactName": "Roshan Fernando",
+      "email": "roshan@navalemarine.com",
+      "phone": "+94 77 312 4409",
+      "vatNumber": "LK-209381102-7000",
+      "shippingAddress": "Dockyard Road, Trincomalee",
+      "city": "Trincomalee",
+      "country": "Sri Lanka",
+      "notes": "Requesting official proforma invoice for 30-day trade credit approval.",
+      "promoCode": "INOXCUT10",
+      "subtotal": 840,
+      "discountAmount": 84,
+      "taxAmount": 60.48,
+      "totalAmount": 816.48,
+      "status": "pending",
+      "createdAt": "2026-12-01T16:20:00Z",
+      "items": [
+        {
+          "productId": "prod-5",
+          "productName": "VELOFILM 15H Tear-Proof PET Film Velcro Disc",
+          "productSlug": "velofilm-15h-pet-velcro-orbital-disc",
+          "skuId": "sku-502",
+          "skuCode": "ITA-VLF-120-150",
+          "grit": "P120",
+          "dimensions": "150 mm (15-Hole)",
+          "boxQty": 100,
+          "boxesOrdered": 20,
+          "unitPrice": 0.42,
+          "lineTotal": 840
+        }
+      ]
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1",
+      "type": "technical_consulting",
+      "name": "Nuwan Jayawardena",
+      "company": "Lanka Precision Pressure Vessels",
+      "email": "nuwan.j@lankapv.com",
+      "phone": "+94 71 882 3910",
+      "department": "Technical Abrasive Lab",
+      "subject": "Custom Belt Splice for 316L Stainless Weld Grinding",
+      "message": "We run a 75x2500mm slack-of-belt grinder on 8mm thick 316L stainless tank shells. Can you convert SG ceramic belts in P40 and P80 with flexible J-weight backing?",
+      "status": "new",
+      "createdAt": "2026-12-01T09:30:00Z"
+    },
+    {
+      "id": "inq-2",
+      "type": "contact",
+      "name": "Alessandro Conti",
+      "company": "Conti Serramenti Inox",
+      "email": "a.conti@contiserramenti.it",
+      "phone": "+39 02 994 1182",
+      "department": "Sales & B2B Quotes",
+      "subject": "Distributor Price List Request — Satin Finishing Drums",
+      "message": "Hello, we are looking for monthly scheduled deliveries of 100x100x19mm Combi satin drums in Medium and Fine grits. Please share dealer tier pricing.",
+      "status": "in_review",
+      "adminNotes": "Sent Tier-2 B2B catalog sheet; awaiting sample box confirmation.",
+      "createdAt": "2026-11-29T11:45:00Z"
+    }
+  ],
+  "careers": [
+    {
+      "id": "job-1",
+      "title": {
+        "en": "Technical Sales Engineer — Industrial Metalwork",
+        "it": "Tecnico Commerciale Abrasivi Industriali"
+      },
+      "department": {
+        "en": "B2B Field Engineering",
+        "it": "Consulenza Tecnica Esterna"
+      },
+      "location": "Colombo / Western Province (Hybrid Field)",
+      "employmentType": "Full-Time",
+      "summary": {
+        "en": "Conduct on-site grinding trials at stainless steel fabricators, shipyards, and foundries to benchmark wheel lifespan and optimize client cost-per-cut.",
+        "it": "Esegui test applicativi presso carpenterie inox, fonderie e cantieri navali per ottimizzare i cicli di taglio, sbavo e satinatura."
+      },
+      "requirements": {
+        "en": [
+          "3+ years B2B sales or field engineering experience in industrial tooling, welding, or abrasives",
+          "Hands-on familiarity with angle grinders, belt sanders, and surface roughness requirements",
+          "Valid driver license and strong consultative communication skills"
+        ],
+        "it": [
+          "3+ anni di esperienza tecnico-commerciale nel settore utensileria, saldatura o abrasivi",
+          "Conoscenza pratica dei processi di smerigliatura, taglio e finitura superficiale",
+          "Patente B e spiccate doti di consulenza orientata al risultato"
+        ]
+      },
+      "active": true
+    },
+    {
+      "id": "job-2",
+      "title": {
+        "en": "Abrasive Belt Conversion & Splicing Specialist",
+        "it": "Operatore Specializzato Confezionamento Nastri Abrasivi"
+      },
+      "department": {
+        "en": "Conversion Production Lab",
+        "it": "Laboratorio Trasformazione Nastri"
+      },
+      "location": "Peradeniya / Kandy Industrial Hub",
+      "employmentType": "Full-Time",
+      "summary": {
+        "en": "Operate slitting, skiving, adhesive application, and hot-press splicing machinery to manufacture custom endless abrasive belts to strict ISO tolerances.",
+        "it": "Gestisci impianti di taglio jumbo, scarnitura e pressatura a caldo per la produzione su misura di nastri abrasivi stretti e larghi."
+      },
+      "requirements": {
+        "en": [
+          "Background in mechanical machine operation, precision manufacturing, or industrial conversion",
+          "High attention to splice alignment, tape tension, and quality inspection",
+          "Ability to read technical work orders and metric dimensions accurately"
+        ],
+        "it": [
+          "Esperienza su macchinari industriali di precisione o linee di trasformazione",
+          "Massima precisione nel controllo qualita delle giunzioni e tolleranze dimensionali",
+          "Capacita di lettura autonoma delle commesse tecniche di produzione"
+        ]
+      },
+      "active": true
+    },
+    {
+      "id": "job-3",
+      "title": {
+        "en": "B2B Key Account & Export Coordinator",
+        "it": "Coordinatore Key Account B2B & Logistica Export"
+      },
+      "department": {
+        "en": "Supply Chain & Trade Operations",
+        "it": "Operazioni Commerciali e Logistica"
+      },
+      "location": "Headquarters Office",
+      "employmentType": "Full-Time",
+      "summary": {
+        "en": "Manage wholesale distributor accounts, container import/export schedules between European and South Asian hubs, and ERP SKU replenishment.",
+        "it": "Gestisci il portafoglio distributori B2B, la pianificazione logistica tra hub europeo e asiatico e il riordino scorte a sistema ERP."
+      },
+      "requirements": {
+        "en": [
+          "2+ years in B2B wholesale account management, procurement, or international logistics",
+          "Proficiency with ERP inventory workflows, proforma invoicing, and HS codes",
+          "Fluent written and spoken English (Italian language knowledge is an advantage)"
+        ],
+        "it": [
+          "2+ anni nella gestione clienti B2B, ufficio acquisti o spedizioni internazionali",
+          "Padronanza dei flussi gestionali ERP, fatturazione proforma e codici doganali",
+          "Ottima padronanza della lingua inglese scritta e parlata"
+        ]
+      },
+      "active": true
+    }
+  ]
+}
