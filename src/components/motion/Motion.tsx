@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef } from "react";
 import {
   animate,
   motion,
@@ -9,20 +9,23 @@ import {
   useReducedMotion,
   useScroll,
   useSpring,
-  type Variants,
 } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 export const EASE_OUT: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
-/** Fades and slides its children in once they scroll into view. */
+/**
+ * Fades and slides its children in once the top edge enters the viewport.
+ * Uses amount: "some" so tall mobile single-column blocks never stay blank
+ * waiting for 10-15% of a 3000px container to enter view.
+ */
 export function Reveal({
   children,
   className,
   delay = 0,
-  y = 28,
+  y = 14,
   x = 0,
-  duration = 0.7,
+  duration = 0.45,
   as = "div",
 }: {
   children: React.ReactNode;
@@ -37,10 +40,10 @@ export function Reveal({
   const Comp = motion[as];
   return (
     <Comp
-      className={className}
+      className={cn("will-change-[transform,opacity]", className)}
       initial={reduce ? false : { opacity: 0, y, x }}
       whileInView={{ opacity: 1, y: 0, x: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
+      viewport={{ once: true, amount: "some", margin: "0px 0px -24px 0px" }}
       transition={{ duration, delay, ease: EASE_OUT }}
     >
       {children}
@@ -48,42 +51,25 @@ export function Reveal({
   );
 }
 
-const staggerParent: Variants = {
-  hidden: {},
-  show: (stagger: number = 0.08) => ({
-    transition: { staggerChildren: stagger, delayChildren: 0.05 },
-  }),
-};
-
-export const staggerChild: Variants = {
-  hidden: { opacity: 0, y: 26 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: EASE_OUT } },
-};
-
-/** Parent that staggers the entrance of <StaggerItem> children. */
+/**
+ * Container for <StaggerItem> cards. Kept as a plain layout wrapper so tall
+ * 1-column mobile grids don't block card visibility or double-animate inside <Reveal>.
+ */
 export function Stagger({
   children,
   className,
-  stagger = 0.08,
 }: {
   children: React.ReactNode;
   className?: string;
   stagger?: number;
 }) {
-  return (
-    <motion.div
-      className={className}
-      variants={staggerParent}
-      custom={stagger}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.1 }}
-    >
-      {children}
-    </motion.div>
-  );
+  return <div className={className}>{children}</div>;
 }
 
+/**
+ * Each item triggers smoothly as soon as its own top edge enters the viewport,
+ * preventing sudden multi-card jumps when scrolling down on mobile.
+ */
 export function StaggerItem({
   children,
   className,
@@ -91,8 +77,15 @@ export function StaggerItem({
   children: React.ReactNode;
   className?: string;
 }) {
+  const reduce = useReducedMotion();
   return (
-    <motion.div className={className} variants={staggerChild}>
+    <motion.div
+      className={cn("will-change-[transform,opacity]", className)}
+      initial={reduce ? false : { opacity: 0, y: 12 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: "some", margin: "0px 0px -20px 0px" }}
+      transition={{ duration: 0.4, ease: EASE_OUT }}
+    >
       {children}
     </motion.div>
   );
@@ -100,27 +93,29 @@ export function StaggerItem({
 
 /**
  * Counts up to the numeric part of `value` (e.g. "1,250+", "15+", "$3,380.26")
- * when scrolled into view, keeping any prefix/suffix text.
+ * by updating DOM textContent directly via ref (zero React re-renders during scroll)
+ * while reserving exact final text dimensions so layout never shifts.
  */
 export function CountUp({
   value,
   className,
-  duration = 1.6,
+  duration = 1.2,
 }: {
   value: string | number;
   className?: string;
   duration?: number;
 }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-40px" });
+  const wrapRef = useRef<HTMLSpanElement>(null);
+  const liveRef = useRef<HTMLSpanElement>(null);
+  const inView = useInView(wrapRef, { once: true, amount: "some" });
   const text = String(value);
   const match = text.match(/^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)(.*)$/);
-  const [display, setDisplay] = useState(match ? `${match[1]}0${match[3]}` : text);
   const mv = useMotionValue(0);
 
   useEffect(() => {
+    if (!liveRef.current) return;
     if (!match) {
-      setDisplay(text);
+      liveRef.current.textContent = text;
       return;
     }
     if (!inView) return;
@@ -132,13 +127,14 @@ export function CountUp({
       duration,
       ease: EASE_OUT,
       onUpdate: (v) => {
+        if (!liveRef.current) return;
         const formatted = useCommas
           ? v.toLocaleString("en-US", {
               minimumFractionDigits: decimals,
               maximumFractionDigits: decimals,
             })
           : v.toFixed(decimals);
-        setDisplay(`${prefix}${formatted}${suffix}`);
+        liveRef.current.textContent = `${prefix}${formatted}${suffix}`;
       },
     });
     return () => controls.stop();
@@ -146,10 +142,10 @@ export function CountUp({
   }, [inView, text]);
 
   return (
-    <span ref={ref} className={cn("relative inline-block tabular-nums", className)}>
+    <span ref={wrapRef} className={cn("relative inline-block tabular-nums", className)}>
       <span className="invisible select-none">{text}</span>
-      <span aria-hidden className="absolute inset-0">
-        {display}
+      <span ref={liveRef} aria-hidden className="absolute inset-0">
+        {text}
       </span>
     </span>
   );
@@ -163,7 +159,7 @@ export function ScrollProgress() {
     <motion.div
       aria-hidden
       style={{ scaleX }}
-      className="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-red-500 via-red-600 to-red-800"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-red-500 via-red-600 to-red-800 will-change-transform"
     />
   );
 }

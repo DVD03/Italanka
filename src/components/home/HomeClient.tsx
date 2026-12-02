@@ -1,8 +1,8 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useInView } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -93,31 +93,210 @@ const HERO_SLIDES = [
   },
 ];
 
+function HeroCarousel({
+  settings,
+  onOpenSpecModal,
+}: {
+  settings: SiteSettings;
+  onOpenSpecModal: () => void;
+}) {
+  const { locale, ui } = useApp();
+  const [slideIdx, setSlideIdx] = useState(0);
+  const heroRef = useRef<HTMLElement>(null);
+  const heroInView = useInView(heroRef, { amount: "some" });
+
+  // Pause auto-advance while scrolled down past the hero so scrolling never triggers hero re-renders
+  useEffect(() => {
+    if (!heroInView) return;
+    const timer = setInterval(() => {
+      setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, SLIDE_MS);
+    return () => clearInterval(timer);
+  }, [slideIdx, heroInView]);
+
+  const activeSlide = HERO_SLIDES[slideIdx];
+
+  useEffect(() => {
+    if (!heroInView) return;
+    const next = HERO_SLIDES[(slideIdx + 1) % HERO_SLIDES.length];
+    const w = window.innerWidth < 768 ? 800 : window.innerWidth < 1280 ? 1200 : 1600;
+    const img = new Image();
+    img.src = next.image.replace("w=1600", `w=${w}`);
+  }, [slideIdx, heroInView]);
+
+  return (
+    <section ref={heroRef} className="hero-cinema relative overflow-hidden bg-[#0b0b0e] text-white">
+      {/* Rotating background photos (crossfade + slow Ken Burns zoom), synced with the slides */}
+      <div aria-hidden className="pointer-events-none absolute inset-0">
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={`bg-${activeSlide.id}`}
+            className="absolute inset-0"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1.2, ease: "easeInOut" }}
+          >
+            <img
+              src={activeSlide.image}
+              srcSet={[800, 1200, 1600].map((w) => `${activeSlide.image.replace("w=1600", `w=${w}`)} ${w}w`).join(", ")}
+              sizes="100vw"
+              alt=""
+              decoding="async"
+              fetchPriority={slideIdx === 0 ? "high" : "auto"}
+              className="h-full w-full object-cover"
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).style.display = "none";
+              }}
+            />
+          </motion.div>
+        </AnimatePresence>
+        <div className="hero-overlay absolute inset-0" />
+      </div>
+      <div className="relative mx-auto grid min-h-[620px] max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-12 lg:px-8 lg:py-10">
+        <div className="lg:col-span-6">
+          <h1 className="text-5xl font-black uppercase leading-[0.92] tracking-tight sm:text-6xl lg:text-[5.4rem]">
+            {settings.companyName.split(" ").map((word, i) => (
+              <span key={word + i} className="block pb-1">
+                <span className={i === 0 ? "metallized-heading block" : "accent-text block"}>
+                  {word}
+                </span>
+              </span>
+            ))}
+          </h1>
+
+          <p className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-[var(--text-primary)]">
+            {tText(settings.tagline, locale)}
+          </p>
+
+          {/* Stacked grid keeps exact height of tallest slide subtitle: zero vertical jump */}
+          <div className="mt-4 grid max-w-xl">
+            {HERO_SLIDES.map((slide, idx) => (
+              <p
+                key={`sub-${slide.id}`}
+                aria-hidden={idx !== slideIdx}
+                className={`col-start-1 row-start-1 font-body text-base leading-relaxed text-[var(--text-secondary)] transition-opacity duration-500 sm:text-lg ${
+                  idx === slideIdx ? "opacity-100" : "pointer-events-none select-none opacity-0"
+                }`}
+              >
+                {tText(slide.subtitle, locale)}
+              </p>
+            ))}
+          </div>
+
+          <div className="mt-9 flex flex-wrap items-center gap-3">
+            <Link
+              href="/products"
+              className="btn-shine group inline-flex items-center gap-2.5 rounded-full bg-red-600 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-glow transition hover:bg-red-700"
+            >
+              <span>{ui.browseCatalog}</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </Link>
+            <Link
+              href="/divisions"
+              className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-white/10 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white md:backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#111114]"
+            >
+              <Layers className="h-4 w-4" />
+              <span>{locale === "it" ? "Le divisioni" : "Our divisions"}</span>
+            </Link>
+            <button
+              type="button"
+              onClick={onOpenSpecModal}
+              className="inline-flex items-center gap-2 px-3 py-4 text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-secondary)] transition hover:text-red-600"
+            >
+              <FileText className="h-4 w-4" />
+              <span className="link-underline">{ui.downloadCatalog}</span>
+            </button>
+          </div>
+
+          {/* Slide progress */}
+          <div className="mt-12 flex items-center gap-3">
+            {HERO_SLIDES.map((slide, idx) => (
+              <button
+                key={slide.id}
+                type="button"
+                aria-label={`Show slide ${idx + 1}`}
+                onClick={() => setSlideIdx(idx)}
+                className="relative h-1 w-14 overflow-hidden rounded-full bg-[var(--bg-muted)]"
+              >
+                {idx === slideIdx && heroInView && (
+                  <motion.span
+                    key={`bar-${slideIdx}`}
+                    className="absolute inset-y-0 left-0 rounded-full bg-red-600"
+                    initial={{ width: "0%" }}
+                    animate={{ width: "100%" }}
+                    transition={{ duration: SLIDE_MS / 1000, ease: "linear" }}
+                  />
+                )}
+                {idx < slideIdx && <span className="absolute inset-0 rounded-full bg-white/60" />}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Hero visual */}
+        <div className="relative lg:col-span-6">
+          <div className="relative mx-auto aspect-square w-full max-w-[560px]">
+            <div className="absolute inset-[6%] animate-spin-slower rounded-full border border-dashed border-[var(--border-strong)]" />
+            <div className="absolute inset-[16%] rounded-full border border-white/20 bg-white/10 shadow-lift md:backdrop-blur-md" />
+            <div className="absolute inset-[16%] animate-spin-slow rounded-full">
+              <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-red-600 shadow-glow" />
+            </div>
+            <AnimatePresence initial={false} mode="wait">
+              <motion.div
+                key={activeSlide.id}
+                initial={{ opacity: 0, rotate: -45, scale: 0.85 }}
+                animate={{ opacity: 1, rotate: 0, scale: 1 }}
+                exit={{ opacity: 0, rotate: 45, scale: 0.85 }}
+                transition={{ duration: 0.65, ease: EASE_OUT }}
+                className="absolute inset-[20%]"
+              >
+                <div className="h-full w-full animate-float-subtle">
+                  <AbrasiveSvgRender variant={activeSlide.variant} className="h-full w-full" />
+                </div>
+              </motion.div>
+            </AnimatePresence>
+
+            {/* Floating stat chips */}
+            <div className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
+              <p className="text-2xl font-black tracking-tight">
+                <CountUp value={settings.catalogCodesCount} />
+              </p>
+              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                {ui.codesCatalogLabel}
+              </p>
+            </div>
+            <div className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-600 text-white">
+                <ShieldCheck className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="text-sm font-black uppercase">{settings.isoStandard || "OSA / ISO"}</p>
+                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
+                  EN 12413 · EN 13743
+                </p>
+              </div>
+            </div>
+            <div className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/75 px-4 py-2 text-white shadow-soft md:backdrop-blur-md">
+              <Truck className="h-4 w-4 text-red-600" />
+              <span className="text-[11px] font-bold uppercase tracking-wider">
+                {settings.dispatchHours} {ui.dispatchLabel}
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function HomeClient({
   settings,
   categories,
   featuredProducts,
 }: HomeClientProps) {
   const { locale, ui } = useApp();
-  const [slideIdx, setSlideIdx] = useState(0);
   const [specModalOpen, setSpecModalOpen] = useState(false);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
-    }, SLIDE_MS);
-    return () => clearInterval(timer);
-  }, [slideIdx]);
-
-  const activeSlide = HERO_SLIDES[slideIdx];
-
-  // Warm up the next background photo so the crossfade never waits on the network.
-  useEffect(() => {
-    const next = HERO_SLIDES[(slideIdx + 1) % HERO_SLIDES.length];
-    const w = window.innerWidth < 768 ? 800 : window.innerWidth < 1280 ? 1200 : 1600;
-    const img = new Image();
-    img.src = next.image.replace("w=1600", `w=${w}`);
-  }, [slideIdx]);
 
   return (
     <div className="bg-[var(--bg-canvas)]">
@@ -136,172 +315,8 @@ export function HomeClient({
         </div>
       </div>
 
-      {/* 1. Hero */}
-      <section className="hero-cinema relative overflow-hidden bg-[#0b0b0e] text-white">
-        {/* Rotating background photos (crossfade + slow Ken Burns zoom), synced with the slides */}
-        <div aria-hidden className="pointer-events-none absolute inset-0">
-          <AnimatePresence initial={false}>
-            <motion.div
-              key={`bg-${activeSlide.id}`}
-              className="absolute inset-0"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 1.4, ease: "easeInOut" }}
-            >
-              <motion.img
-                src={activeSlide.image}
-                srcSet={[800, 1200, 1600].map((w) => `${activeSlide.image.replace("w=1600", `w=${w}`)} ${w}w`).join(", ")}
-                sizes="100vw"
-                alt=""
-                decoding="async"
-                fetchPriority={slideIdx === 0 ? "high" : "auto"}
-                className="h-full w-full object-cover will-change-transform"
-                initial={{ scale: 1.15, x: "2%" }}
-                animate={{ scale: 1.02, x: "-2%" }}
-                transition={{ duration: SLIDE_MS / 1000 + 1.5, ease: "linear" }}
-                onError={(e) => {
-                  (e.currentTarget as HTMLImageElement).style.display = "none";
-                }}
-              />
-            </motion.div>
-          </AnimatePresence>
-          <div className="hero-overlay absolute inset-0" />
-        </div>
-        <div className="relative mx-auto grid min-h-[620px] max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-12 lg:px-8 lg:py-10">
-          <div className="lg:col-span-6">
-            <h1 className="text-5xl font-black uppercase leading-[0.92] tracking-tight sm:text-6xl lg:text-[5.4rem]">
-              {settings.companyName.split(" ").map((word, i) => (
-                <span key={word + i} className="block pb-1">
-                  <span className={i === 0 ? "metallized-heading block" : "accent-text block"}>
-                    {word}
-                  </span>
-                </span>
-              ))}
-            </h1>
-
-            <p className="mt-6 text-sm font-bold uppercase tracking-[0.2em] text-[var(--text-primary)]">
-              {tText(settings.tagline, locale)}
-            </p>
-
-            {/* Stacked grid keeps exact height of tallest slide subtitle: zero vertical jump */}
-            <div className="mt-4 grid max-w-xl">
-              {HERO_SLIDES.map((slide, idx) => (
-                <p
-                  key={`sub-${slide.id}`}
-                  aria-hidden={idx !== slideIdx}
-                  className={`col-start-1 row-start-1 font-body text-base leading-relaxed text-[var(--text-secondary)] transition-opacity duration-500 sm:text-lg ${
-                    idx === slideIdx ? "opacity-100" : "pointer-events-none select-none opacity-0"
-                  }`}
-                >
-                  {tText(slide.subtitle, locale)}
-                </p>
-              ))}
-            </div>
-
-            <div className="mt-9 flex flex-wrap items-center gap-3">
-              <Link
-                href="/products"
-                className="btn-shine group inline-flex items-center gap-2.5 rounded-full bg-red-600 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white shadow-glow transition hover:bg-red-700"
-              >
-                <span>{ui.browseCatalog}</span>
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-              <Link
-                href="/divisions"
-                className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-white/10 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white md:backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#111114]"
-              >
-                <Layers className="h-4 w-4" />
-                <span>{locale === "it" ? "Le divisioni" : "Our divisions"}</span>
-              </Link>
-              <button
-                type="button"
-                onClick={() => setSpecModalOpen(true)}
-                className="inline-flex items-center gap-2 px-3 py-4 text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-secondary)] transition hover:text-red-600"
-              >
-                <FileText className="h-4 w-4" />
-                <span className="link-underline">{ui.downloadCatalog}</span>
-              </button>
-            </div>
-
-            {/* Slide progress */}
-            <div className="mt-12 flex items-center gap-3">
-              {HERO_SLIDES.map((slide, idx) => (
-                <button
-                  key={slide.id}
-                  type="button"
-                  aria-label={`Show slide ${idx + 1}`}
-                  onClick={() => setSlideIdx(idx)}
-                  className="relative h-1 w-14 overflow-hidden rounded-full bg-[var(--bg-muted)]"
-                >
-                  {idx === slideIdx && (
-                    <motion.span
-                      key={`bar-${slideIdx}`}
-                      className="absolute inset-y-0 left-0 rounded-full bg-red-600"
-                      initial={{ width: "0%" }}
-                      animate={{ width: "100%" }}
-                      transition={{ duration: SLIDE_MS / 1000, ease: "linear" }}
-                    />
-                  )}
-                  {idx < slideIdx && <span className="absolute inset-0 rounded-full bg-white/60" />}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Hero visual */}
-          <div className="relative lg:col-span-6">
-            <div className="relative mx-auto aspect-square w-full max-w-[560px]">
-              <div className="absolute inset-[6%] animate-spin-slower rounded-full border border-dashed border-[var(--border-strong)]" />
-              <div className="absolute inset-[16%] rounded-full border border-white/20 bg-white/10 shadow-lift md:backdrop-blur-md" />
-              <div className="absolute inset-[16%] animate-spin-slow rounded-full">
-                <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-red-600 shadow-glow" />
-              </div>
-              <AnimatePresence initial={false} mode="wait">
-                <motion.div
-                  key={activeSlide.id}
-                  initial={{ opacity: 0, rotate: -45, scale: 0.85 }}
-                  animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: 45, scale: 0.85 }}
-                  transition={{ duration: 0.65, ease: EASE_OUT }}
-                  className="absolute inset-[20%]"
-                >
-                  <div className="h-full w-full animate-float-subtle">
-                    <AbrasiveSvgRender variant={activeSlide.variant} className="h-full w-full" />
-                  </div>
-                </motion.div>
-              </AnimatePresence>
-
-              {/* Floating stat chips (stable position on mount so zero pop-in layout jump) */}
-              <div className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
-                <p className="text-2xl font-black tracking-tight">
-                  <CountUp value={settings.catalogCodesCount} />
-                </p>
-                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
-                  {ui.codesCatalogLabel}
-                </p>
-              </div>
-              <div className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/75 px-4 py-3 text-white shadow-lift md:backdrop-blur-md">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-600 text-white">
-                  <ShieldCheck className="h-5 w-5" />
-                </span>
-                <div>
-                  <p className="text-sm font-black uppercase">{settings.isoStandard || "OSA / ISO"}</p>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
-                    EN 12413 · EN 13743
-                  </p>
-                </div>
-              </div>
-              <div className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/75 px-4 py-2 text-white shadow-soft md:backdrop-blur-md">
-                <Truck className="h-4 w-4 text-red-600" />
-                <span className="text-[11px] font-bold uppercase tracking-wider">
-                  {settings.dispatchHours} {ui.dispatchLabel}
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 1. Hero (isolated state so scrolling below never triggers page re-renders) */}
+      <HeroCarousel settings={settings} onOpenSpecModal={() => setSpecModalOpen(true)} />
 
       {/* Division marquee */}
       <section className="border-y border-white/10 bg-[#111114] py-5">
@@ -339,14 +354,14 @@ export function HomeClient({
               {ui.expertsBody}
             </p>
 
-            <Stagger className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-[var(--border-subtle)] sm:grid-cols-4">
+            <div className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-[var(--border-subtle)] bg-[var(--border-subtle)] sm:grid-cols-4">
               {[
                 { value: settings.yearsExperience, label: ui.yearsExpLabel },
                 { value: settings.catalogCodesCount, label: ui.codesCatalogLabel },
                 { value: settings.dispatchHours, label: ui.dispatchLabel },
                 { value: "OSA / ISO", label: ui.isoLabel },
               ].map((stat) => (
-                <StaggerItem key={stat.label} className="bg-white p-5">
+                <div key={stat.label} className="bg-white p-5">
                   <p className="whitespace-nowrap text-3xl font-black tracking-tight sm:text-[2rem]">
                     <CountUp value={stat.value} />
                   </p>
@@ -354,12 +369,12 @@ export function HomeClient({
                   <p className="mt-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--text-muted)]">
                     {stat.label}
                   </p>
-                </StaggerItem>
+                </div>
               ))}
-            </Stagger>
+            </div>
           </Reveal>
 
-          <Reveal className="lg:col-span-5" delay={0.1}>
+          <Reveal className="lg:col-span-5">
             <div className="surface-card relative overflow-hidden rounded-[36px] p-8 sm:p-10">
               <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-red-100 blur-3xl" />
               <p className="relative inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.26em] text-red-600">
@@ -377,18 +392,11 @@ export function HomeClient({
                   locale === "it" ? "Calibrazione velocità periferica e ruote di contatto" : "Peripheral speed & contact wheel calibration",
                   locale === "it" ? "Audit per eliminare l'ossidazione termica su INOX" : "INOX heat-tint elimination audits",
                   locale === "it" ? "Test costo-per-pezzo su sequenze di grana" : "Grit sequence cost-per-part testing",
-                ].map((point, i) => (
-                  <motion.li
-                    key={point}
-                    initial={{ opacity: 0, x: -12 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.2 + i * 0.1 }}
-                    className="flex items-center gap-3"
-                  >
+                ].map((point) => (
+                  <li key={point} className="flex items-center gap-3">
                     <CheckCircle2 className="h-5 w-5 shrink-0 text-red-600" />
                     <span>{point}</span>
-                  </motion.li>
+                  </li>
                 ))}
               </ul>
               <div className="relative mt-8 flex items-center justify-between border-t border-[var(--border-subtle)] pt-6">

@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import { CategoryVisualStyle } from "@/types";
 import { cn } from "@/lib/utils";
@@ -148,26 +150,32 @@ export function DivisionVisual({
   alt: string;
   className?: string;
 }) {
+  const [imgFailed, setImgFailed] = React.useState(false);
+  const showPhoto = Boolean(imageUrl) && !imgFailed;
+
   return (
     <div className={cn("relative overflow-hidden bg-[var(--bg-soft)]", className)}>
-      <div className="dot-grid absolute inset-0 opacity-60" />
-      <div className="absolute inset-0 flex items-center justify-center">
-        <DivisionGlyph
-          style={style}
-          framed={false}
-          className="h-1/2 w-1/2 animate-spin-slower opacity-90 drop-shadow-xl"
-        />
-      </div>
-      {imageUrl && (
+      {!showPhoto && (
+        <>
+          <div className="dot-grid absolute inset-0 opacity-60" />
+          <div className="absolute inset-0 flex items-center justify-center">
+            <DivisionGlyph
+              style={style}
+              framed={false}
+              className="h-1/2 w-1/2 opacity-90 drop-shadow-xl"
+            />
+          </div>
+        </>
+      )}
+      {showPhoto && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={imageUrl}
           alt={alt}
           loading="lazy"
-          onError={(e) => {
-            (e.currentTarget as HTMLImageElement).style.display = "none";
-          }}
-          className="absolute inset-0 h-full w-full object-cover text-transparent transition-transform duration-[1.2s] ease-out group-hover:scale-110"
+          decoding="async"
+          onError={() => setImgFailed(true)}
+          className="absolute inset-0 h-full w-full object-cover text-transparent transition-transform duration-700 ease-out group-hover:scale-105"
         />
       )}
     </div>

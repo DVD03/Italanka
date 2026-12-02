@@ -37,12 +37,10 @@ html.dark {
   color-scheme: dark;
 }
 
-html,
 body {
   overflow-x: clip;
   background-color: var(--bg-canvas);
   color: var(--text-primary);
-  scroll-behavior: smooth;
 }
 
 ::selection {
