@@ -12,8 +12,7 @@ interface BrandLogoProps {
 
 /**
  * Company logo from /public/brand.
- * logo-nero.webp = original (black lettering) for light backgrounds.
- * logo-bianco.webp = same logo with white lettering for dark mode / dark bands.
+ * Explicit intrinsic dimensions prevent layout shift when opening drawers.
  */
 export function BrandLogo({
   companyName = "ITALANKA ABRASIVES",
@@ -25,11 +24,35 @@ export function BrandLogo({
   return (
     <span className={cn("inline-flex shrink-0 items-center select-none", className)}>
       {inverted ? (
-        <img src="/brand/logo-bianco.webp" alt={companyName} className={cn(size, "w-auto")} />
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src="/brand/logo-bianco.webp"
+          alt={companyName}
+          width={128}
+          height={57}
+          decoding="sync"
+          className={cn(size, "w-auto")}
+        />
       ) : (
         <>
-          <img src="/brand/logo-nero.webp" alt={companyName} className={cn(size, "w-auto dark:hidden")} />
-          <img src="/brand/logo-bianco.webp" alt={companyName} className={cn(size, "hidden w-auto dark:block")} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/brand/logo-nero.webp"
+            alt={companyName}
+            width={128}
+            height={57}
+            decoding="sync"
+            className={cn(size, "w-auto dark:hidden")}
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/brand/logo-bianco.webp"
+            alt={companyName}
+            width={128}
+            height={57}
+            decoding="sync"
+            className={cn(size, "hidden w-auto dark:block")}
+          />
         </>
       )}
     </span>

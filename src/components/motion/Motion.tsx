@@ -165,9 +165,8 @@ export function ScrollProgress() {
   );
 }
 
-/** Standard white page header used by inner storefront pages. */
+/** Standard page header used by inner storefront pages (renders immediately without fade/blur flash). */
 export function PageHero({
-  eyebrow,
   title,
   subtitle,
   children,
@@ -182,59 +181,29 @@ export function PageHero({
   return (
     <section className="ink-band relative overflow-hidden px-6 pb-16 pt-16 sm:pt-20">
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-red-700 via-red-500 to-red-700" />
-      <motion.div
+      <div
         aria-hidden
-        className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-red-600/30 blur-3xl"
-        initial={{ opacity: 0, scale: 0.8 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1.4, ease: EASE_OUT }}
+        className="pointer-events-none absolute -top-48 left-1/2 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-red-600/25 blur-3xl"
       />
       <div className="relative z-10 mx-auto max-w-4xl text-center">
         {breadcrumb && (
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: EASE_OUT }}
-            className="mb-5 flex justify-center"
-          >
+          <div className="mb-5 flex justify-center">
             {breadcrumb}
-          </motion.div>
+          </div>
         )}
-        {/* Eyebrow pill removed by request; prop kept for compatibility */}
-        <motion.h1
-          initial={{ opacity: 0, y: 22 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.08, ease: EASE_OUT }}
-          className="bg-gradient-to-b from-white to-zinc-300 bg-clip-text text-4xl font-black uppercase leading-[1.02] tracking-tight text-transparent sm:text-6xl"
-        >
+        <h1 className="bg-gradient-to-b from-white to-zinc-300 bg-clip-text text-4xl font-black uppercase leading-[1.02] tracking-tight text-transparent sm:text-6xl">
           {title}
-        </motion.h1>
-        <motion.div
+        </h1>
+        <div
           aria-hidden
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 0.8, delay: 0.25, ease: EASE_OUT }}
-          className="mx-auto mt-6 h-1 w-16 origin-center rounded-full bg-red-600"
+          className="mx-auto mt-6 h-1 w-16 rounded-full bg-red-600"
         />
         {subtitle && (
-          <motion.p
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.18, ease: EASE_OUT }}
-            className="mx-auto mt-6 max-w-2xl font-body text-base leading-relaxed text-zinc-300 sm:text-lg"
-          >
+          <p className="mx-auto mt-6 max-w-2xl font-body text-base leading-relaxed text-zinc-300 sm:text-lg">
             {subtitle}
-          </motion.p>
+          </p>
         )}
-        {children && (
-          <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.26, ease: EASE_OUT }}
-          >
-            {children}
-          </motion.div>
-        )}
+        {children && <div>{children}</div>}
       </div>
     </section>
   );
