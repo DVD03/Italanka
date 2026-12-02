@@ -1,17 +1,7 @@
-"use client";
-
 import React from "react";
-import { motion } from "framer-motion";
 
-// Re-mounts on every navigation, giving each storefront page a soft entrance.
+// Intentionally a plain pass-through: a fade-in wrapper here made every page
+// start invisible on navigation, which looked like a flash/reload on phones.
 export default function StorefrontTemplate({ children }: { children: React.ReactNode }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-    >
-      {children}
-    </motion.div>
-  );
+  return <>{children}</>;
 }

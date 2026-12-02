@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { readDb } from "@/lib/db";
 import { DivisionDetailClient } from "@/components/divisions/DivisionDetailClient";
 
-export const dynamic = "force-dynamic";
+// Cached and refreshed in the background (and right after any admin change), so pages open fast.
+export const revalidate = 60;
 
 export default async function DivisionDetailPage({
   params,

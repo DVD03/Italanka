@@ -2,12 +2,15 @@ import fs from "fs";
 import os from "os";
 import path from "path";
 import { DatabaseSchema } from "@/types";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { INITIAL_DB } from "./seed-data";
 
 const SEED_DATA_DIR = path.join(process.cwd(), "data");
 const SEED_DB_FILE = path.join(SEED_DATA_DIR, "db.json");
 const TMP_DB_FILE = path.join(os.tmpdir(), "italanka-db.json");
 const KV_KEY = "italanka:db:v1";
+/** Cache tag for the KV read; cleared on every write so pages and APIs see changes at once. */
+const DB_CACHE_TAG = "italanka-db";
 
 function getKvConfig(): { url: string; token: string } | null {
   const url =
@@ -66,22 +69,37 @@ function ensureLocalFile(targetPath: string): void {
   }
 }
 
-async function readFromKv(kv: { url: string; token: string }): Promise<DatabaseSchema | null> {
+type KvRead =
+  | { status: "ok"; data: DatabaseSchema }
+  | { status: "missing" }
+  | { status: "error" };
+
+async function readFromKv(kv: { url: string; token: string }): Promise<KvRead> {
   try {
     const res = await fetch(`${kv.url}/get/${encodeURIComponent(KV_KEY)}`, {
       headers: { Authorization: `Bearer ${kv.token}` },
-      cache: "no-store",
+      // Cached (so pages can stay static and fast) and invalidated by writeDb().
+      next: { tags: [DB_CACHE_TAG], revalidate: 300 },
     });
-    if (!res.ok) return null;
+    if (!res.ok) return { status: "error" };
     const json = (await res.json()) as { result?: string | DatabaseSchema | null };
-    if (!json.result) return null;
+    if (!json.result) return { status: "missing" };
     const parsed =
       typeof json.result === "string"
         ? (JSON.parse(json.result) as Partial<DatabaseSchema>)
         : (json.result as Partial<DatabaseSchema>);
-    return normalizeDb(parsed);
+    return { status: "ok", data: normalizeDb(parsed) };
   } catch {
-    return null;
+    return { status: "error" };
+  }
+}
+
+function refreshCachedPages(): void {
+  try {
+    revalidateTag(DB_CACHE_TAG);
+    revalidatePath("/", "layout");
+  } catch {
+    // Not inside a request (e.g. a build script): nothing to refresh.
   }
 }
 
@@ -108,9 +126,10 @@ export async function readDb(): Promise<DatabaseSchema> {
   const kv = getKvConfig();
   if (kv) {
     const remote = await readFromKv(kv);
-    if (remote) return remote;
+    if (remote.status === "ok") return remote.data;
     const seeded = readLocalSeed();
-    await writeToKv(kv, seeded);
+    // Only seed an empty store. On a network/KV error never overwrite real data.
+    if (remote.status === "missing") await writeToKv(kv, seeded);
     return seeded;
   }
 
@@ -128,6 +147,7 @@ export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
   const kv = getKvConfig();
   if (kv) {
     await writeToKv(kv, data);
+    refreshCachedPages();
     return data;
   }
 
@@ -137,6 +157,7 @@ export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
     const tempFile = `${filePath}.tmp`;
     fs.writeFileSync(tempFile, JSON.stringify(data, null, 2), "utf-8");
     fs.renameSync(tempFile, filePath);
+    refreshCachedPages();
     return data;
   } catch {
     // Fallback to /tmp if process.cwd() happens to be read-only in a serverless host
@@ -144,6 +165,7 @@ export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
     const tempFile = `${TMP_DB_FILE}.tmp`;
     fs.writeFileSync(tempFile, JSON.stringify(data, null, 2), "utf-8");
     fs.renameSync(tempFile, TMP_DB_FILE);
+    refreshCachedPages();
     return data;
   }
 }

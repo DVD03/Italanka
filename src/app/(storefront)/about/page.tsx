@@ -2,7 +2,8 @@ import React from "react";
 import { readDb } from "@/lib/db";
 import { AboutClient } from "@/components/pages/AboutClient";
 
-export const dynamic = "force-dynamic";
+// Cached and refreshed in the background (and right after any admin change), so pages open fast.
+export const revalidate = 60;
 
 export default async function AboutPage() {
   const db = await readDb();

@@ -47,7 +47,7 @@ const HERO_SLIDES = [
       it: "Abrasivi ceramici auto-affilanti con additivo freddo per acciaio inox, leghe speciali e carpenteria pesante.",
     },
     image:
-      "https://images.unsplash.com/photo-1598302936625-6075fbd98dd7?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1598302936625-6075fbd98dd7?auto=format&fit=crop&w=1600&q=70",
   },
   {
     id: 2,
@@ -61,7 +61,7 @@ const HERO_SLIDES = [
       it: "Dischi da taglio certificati OSA esenti da ferro e zolfo per tagli rapidi e freddi senza bava a 80 m/s.",
     },
     image:
-      "https://images.unsplash.com/photo-1647586028042-1de4d4a935e6?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1647586028042-1de4d4a935e6?auto=format&fit=crop&w=1600&q=70",
   },
   {
     id: 3,
@@ -75,7 +75,7 @@ const HERO_SLIDES = [
       it: "Giunzione bidirezionale ad alta tenuta di nastri stretti e larghi per impianti robotizzati e manuali.",
     },
     image:
-      "https://images.unsplash.com/photo-1522322512347-a0e57fd1744c?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1522322512347-a0e57fd1744c?auto=format&fit=crop&w=1600&q=70",
   },
   {
     id: 4,
@@ -89,7 +89,7 @@ const HERO_SLIDES = [
       it: "Dischi velcrati multiforo su film PET e rulli misti TNT per finiture superficiali perfettamente costanti.",
     },
     image:
-      "https://images.unsplash.com/photo-1747999461210-a56f72294428?auto=format&fit=crop&w=1800&q=85",
+      "https://images.unsplash.com/photo-1747999461210-a56f72294428?auto=format&fit=crop&w=1600&q=70",
   },
 ];
 
@@ -110,6 +110,14 @@ export function HomeClient({
   }, [slideIdx]);
 
   const activeSlide = HERO_SLIDES[slideIdx];
+
+  // Warm up the next background photo so the crossfade never waits on the network.
+  useEffect(() => {
+    const next = HERO_SLIDES[(slideIdx + 1) % HERO_SLIDES.length];
+    const w = window.innerWidth < 768 ? 800 : window.innerWidth < 1280 ? 1200 : 1600;
+    const img = new Image();
+    img.src = next.image.replace("w=1600", `w=${w}`);
+  }, [slideIdx]);
 
   return (
     <div className="bg-[var(--bg-canvas)]">
@@ -143,8 +151,12 @@ export function HomeClient({
             >
               <motion.img
                 src={activeSlide.image}
+                srcSet={[800, 1200, 1600].map((w) => `${activeSlide.image.replace("w=1600", `w=${w}`)} ${w}w`).join(", ")}
+                sizes="100vw"
                 alt=""
-                className="h-full w-full object-cover"
+                decoding="async"
+                fetchPriority={slideIdx === 0 ? "high" : "auto"}
+                className="h-full w-full object-cover will-change-transform"
                 initial={{ scale: 1.15, x: "2%" }}
                 animate={{ scale: 1.02, x: "-2%" }}
                 transition={{ duration: SLIDE_MS / 1000 + 1.5, ease: "linear" }}
@@ -214,7 +226,7 @@ export function HomeClient({
               </Link>
               <Link
                 href="/divisions"
-                className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-white/10 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#111114]"
+                className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-white/10 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white md:backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#111114]"
               >
                 <Layers className="h-4 w-4" />
                 <span>{locale === "it" ? "Le divisioni" : "Our divisions"}</span>
@@ -263,7 +275,7 @@ export function HomeClient({
               className="relative mx-auto aspect-square w-full max-w-[560px]"
             >
                             <div className="absolute inset-[6%] animate-spin-slower rounded-full border border-dashed border-[var(--border-strong)]" />
-              <div className="absolute inset-[16%] rounded-full border border-white/20 bg-white/10 shadow-lift backdrop-blur-md" />
+              <div className="absolute inset-[16%] rounded-full border border-white/20 bg-white/10 shadow-lift md:backdrop-blur-md" />
               <div className="absolute inset-[16%] animate-spin-slow rounded-full">
                 <span className="absolute -top-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rounded-full bg-red-600 shadow-glow" />
               </div>
@@ -287,7 +299,7 @@ export function HomeClient({
                 initial={{ opacity: 0, x: -30 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.8, duration: 0.7, ease: EASE_OUT }}
-                className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
+                className="absolute left-0 top-[18%] rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
               >
                 <p className="text-2xl font-black tracking-tight">
                   <CountUp value={settings.catalogCodesCount} />
@@ -300,7 +312,7 @@ export function HomeClient({
                 initial={{ opacity: 0, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 1, duration: 0.7, ease: EASE_OUT }}
-                className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
+                className="absolute bottom-[14%] right-0 flex items-center gap-3 rounded-2xl border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-3 shadow-lift backdrop-blur"
               >
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-red-600 text-white">
                   <ShieldCheck className="h-5 w-5" />
@@ -316,7 +328,7 @@ export function HomeClient({
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 1.2, duration: 0.7, ease: EASE_OUT }}
-                className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/60 text-white backdrop-blur-md px-4 py-2 shadow-soft backdrop-blur"
+                className="absolute bottom-[2%] left-[10%] flex items-center gap-2 rounded-full border border-white/15 bg-[#0b0b0e]/60 text-white md:backdrop-blur-md px-4 py-2 shadow-soft backdrop-blur"
               >
                 <Truck className="h-4 w-4 text-red-600" />
                 <span className="text-[11px] font-bold uppercase tracking-wider">
@@ -331,7 +343,7 @@ export function HomeClient({
       {/* Division marquee */}
       <section className="border-y border-white/10 bg-[#111114] py-5">
         <div className="relative overflow-hidden">
-          <div className="flex w-max animate-marquee items-center gap-10 hover:[animation-play-state:paused]">
+          <div className="flex w-max animate-marquee items-center gap-10 marquee-hover-pause">
             {[...categories, ...categories].map((cat, i) => (
               <Link
                 key={`${cat.id}-${i}`}

@@ -172,6 +172,11 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+  /* Keep the gentle division marquee moving even with "reduce motion" / battery saver on phones */
+  .animate-marquee {
+    animation-duration: 40s !important;
+    animation-iteration-count: infinite !important;
+  }
 }
 
 @media print {
@@ -340,3 +345,10 @@ html.dark .hero-overlay {
 }
 .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Marquee: pause on hover only for real mouse pointers (a tap on a phone must not freeze it) */
+@media (hover: hover) and (pointer: fine) {
+  .marquee-hover-pause:hover { animation-play-state: paused; }
+}
+.animate-marquee { will-change: transform; }
+@keyframes loadbar { 0% { transform: translateX(-100%); } 100% { transform: translateX(300%); } }

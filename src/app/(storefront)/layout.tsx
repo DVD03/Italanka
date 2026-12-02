@@ -4,7 +4,8 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CartDrawer } from "@/components/cart/CartDrawer";
 
-export const dynamic = "force-dynamic";
+// Cached and refreshed in the background (and right after any admin change), so pages open fast.
+export const revalidate = 60;
 
 export default async function StorefrontLayout({
   children,
