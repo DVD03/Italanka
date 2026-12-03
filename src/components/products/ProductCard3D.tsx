@@ -6,7 +6,7 @@ import { ArrowUpRight, Layers } from "lucide-react";
 import { Product } from "@/types";
 import { AbrasiveSvgRender } from "@/components/visuals/AbrasiveSvgRender";
 import { useApp } from "@/context/AppProviders";
-import { formatMoney, tText } from "@/lib/utils";
+import { tText } from "@/lib/utils";
 
 interface ProductCard3DProps {
   product: Product;
@@ -14,7 +14,7 @@ interface ProductCard3DProps {
 }
 
 export function ProductCard3D({ product, currencySymbol = "$" }: ProductCard3DProps) {
-  const { locale } = useApp();
+  const { locale, money } = useApp();
 
   const lowestUnitPrice =
     product.skus.length > 0
@@ -54,7 +54,7 @@ export function ProductCard3D({ product, currencySymbol = "$" }: ProductCard3DPr
                 From / Unit
               </p>
               <p className="font-mono text-base font-black text-[var(--text-primary)]">
-                {formatMoney(lowestUnitPrice, currencySymbol)}
+                {money(lowestUnitPrice)}
               </p>
             </div>
 

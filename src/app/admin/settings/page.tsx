@@ -208,11 +208,20 @@ export default function AdminSettingsPage() {
             />
           </div>
           <div>
-            <label className="mb-1 block text-[11px] font-black uppercase">Primary Phone</label>
+            <label className="mb-1 block text-[11px] font-black uppercase">Mobile / International Phone</label>
             <input
               type="text"
               value={settings.phonePrimary}
               onChange={(e) => setSettings({ ...settings, phonePrimary: e.target.value })}
+              className="w-full rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-2.5 text-sm"
+            />
+          </div>
+          <div>
+            <label className="mb-1 block text-[11px] font-black uppercase">Landline Phone</label>
+            <input
+              type="text"
+              value={settings.phoneLandline ?? ""}
+              onChange={(e) => setSettings({ ...settings, phoneLandline: e.target.value })}
               className="w-full rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-2.5 text-sm"
             />
           </div>
@@ -221,7 +230,7 @@ export default function AdminSettingsPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div>
             <label className="mb-1 block text-[11px] font-black uppercase">
-              Headquarters Address
+              Italy Address
             </label>
             <input
               type="text"
@@ -234,7 +243,7 @@ export default function AdminSettingsPage() {
           </div>
           <div>
             <label className="mb-1 block text-[11px] font-black uppercase">
-              Partner Logistics Address
+              Sri Lanka Address
             </label>
             <input
               type="text"

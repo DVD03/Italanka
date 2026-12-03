@@ -19,7 +19,7 @@ import { Band } from "@/components/motion/Motion";
 import { CtaBand } from "@/components/layout/CtaBand";
 import { AbrasiveSvgRender } from "@/components/visuals/AbrasiveSvgRender";
 import { ProductCard3D } from "@/components/products/ProductCard3D";
-import { formatMoney, tText } from "@/lib/utils";
+import { tText } from "@/lib/utils";
 
 interface ProductDetailClientProps {
   product: Product;
@@ -34,7 +34,7 @@ export function ProductDetailClient({
   relatedProducts,
   currencySymbol,
 }: ProductDetailClientProps) {
-  const { locale, ui, addToCart, setIsCartOpen } = useApp();
+  const { locale, ui, addToCart, setIsCartOpen, money } = useApp();
   const [skuSearch, setSkuSearch] = useState("");
   const [quantities, setQuantities] = useState<Record<string, number>>({});
 
@@ -261,10 +261,10 @@ export function ProductDetailClient({
                           </span>
                         </td>
                         <td className="px-6 py-4 font-mono text-xs font-semibold text-[var(--text-secondary)]">
-                          {sku.unitPrice > 0 ? formatMoney(sku.unitPrice, currencySymbol) : "On request"}
+                          {sku.unitPrice > 0 ? money(sku.unitPrice) : "On request"}
                         </td>
                         <td className="px-6 py-4 font-mono text-sm font-black italic">
-                          {sku.unitPrice > 0 ? formatMoney(boxPrice, currencySymbol) : "—"}
+                          {sku.unitPrice > 0 ? money(boxPrice) : "—"}
                         </td>
                         <td className="px-6 py-4">
                           {sku.stockBoxes > 10 ? (

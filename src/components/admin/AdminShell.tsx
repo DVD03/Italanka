@@ -17,6 +17,7 @@ import {
   Settings,
   ShoppingBag,
   Tag,
+  Users,
   X,
 } from "lucide-react";
 import { BrandLogo } from "@/components/brand/BrandLogo";
@@ -45,6 +46,7 @@ const ADMIN_NAV: {
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard, exact: true, group: "main" },
   { href: "/admin/orders", label: "Orders", icon: ShoppingBag, exact: false, badge: "pendingOrders", group: "main" },
   { href: "/admin/inquiries", label: "Contact & Inquiries", icon: Inbox, exact: false, badge: "newInquiries", group: "main" },
+  { href: "/admin/customers", label: "Customers", icon: Users, exact: false, group: "main" },
   { href: "/admin/products", label: "Products & SKUs", icon: Package, exact: false, badge: "lowStockSkus", group: "catalog" },
   { href: "/admin/categories", label: "Divisions", icon: FolderKanban, exact: false, group: "catalog" },
   { href: "/admin/promotions", label: "Promotions", icon: Tag, exact: false, group: "catalog" },

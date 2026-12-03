@@ -113,11 +113,30 @@ export function Footer({ settings, categories }: FooterProps) {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
-                <span>{settings.headquartersAddress}</span>
+                <span>
+                  <span className="block text-[11px] font-bold uppercase tracking-wider text-zinc-500">Italy</span>
+                  {settings.headquartersAddress}
+                </span>
               </li>
-              <li className="flex items-center gap-3">
-                <Phone className="h-4 w-4 shrink-0 text-red-500" />
-                <span>{settings.phonePrimary}</span>
+              <li className="flex items-start gap-3">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
+                <span>
+                  <span className="block text-[11px] font-bold uppercase tracking-wider text-zinc-500">Sri Lanka</span>
+                  {settings.warehouseAddress}
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
+                <span className="flex flex-col">
+                  <a href={`tel:${settings.phonePrimary.replace(/[^+\d]/g, "")}`} className="transition hover:text-white">
+                    {settings.phonePrimary}
+                  </a>
+                  {settings.phoneLandline && (
+                    <a href={`tel:${settings.phoneLandline.replace(/[^+\d]/g, "")}`} className="transition hover:text-white">
+                      {settings.phoneLandline}
+                    </a>
+                  )}
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 shrink-0 text-red-500" />

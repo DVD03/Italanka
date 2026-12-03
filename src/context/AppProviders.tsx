@@ -1,10 +1,11 @@
 "use client";
 
-import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import { Locale, OrderItem } from "@/types";
 import { UI_TEXT } from "@/lib/i18n";
+import { CURRENCIES, FALLBACK_RATES, formatCurrency } from "@/lib/currency";
 
 type ThemeMode = "dark" | "light";
 
@@ -30,6 +31,27 @@ interface AppContextValue {
   cartTotalBoxes: number;
   cartSubtotal: number;
   notify: (title: string, detail?: string) => void;
+  /** Visitor's chosen display currency (prices are stored in EUR). */
+  currency: string;
+  setCurrency: (code: string) => void;
+  /** Converts an EUR amount to the chosen currency and formats it. */
+  money: (amountEur: number) => string;
+  /** Signed-in trade customer (null when signed out, undefined while loading). */
+  customer: CustomerSummary | null | undefined;
+  refreshCustomer: () => Promise<void>;
+  signOutCustomer: () => Promise<void>;
+}
+
+export interface CustomerSummary {
+  id: string;
+  email: string;
+  name: string;
+  company: string;
+  phone: string;
+  vatNumber: string;
+  sector: string;
+  country: string;
+  createdAt: string;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
@@ -37,6 +59,7 @@ const AppContext = createContext<AppContextValue | null>(null);
 const STORAGE_THEME = "italanka_theme";
 const STORAGE_LOCALE = "italanka_locale";
 const STORAGE_CART = "italanka_b2b_cart";
+const STORAGE_CURRENCY = "italanka_currency";
 
 export function AppProviders({ children }: { children: React.ReactNode }) {
   // Light (white + crimson) is the default; visitors can switch to dark.
@@ -46,6 +69,42 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
+  const [currency, setCurrencyState] = useState("EUR");
+  const [rates, setRates] = useState<Record<string, number>>(FALLBACK_RATES);
+  const [customer, setCustomer] = useState<CustomerSummary | null | undefined>(undefined);
+
+  const refreshCustomer = useCallback(async () => {
+    try {
+      const res = await fetch("/api/account/me", { cache: "no-store" });
+      const data = (await res.json()) as { customer: CustomerSummary | null };
+      setCustomer(data.customer ?? null);
+    } catch {
+      setCustomer(null);
+    }
+  }, []);
+
+  const signOutCustomer = useCallback(async () => {
+    await fetch("/api/account/signout", { method: "POST" }).catch(() => null);
+    setCustomer(null);
+  }, []);
+
+  useEffect(() => {
+    refreshCustomer();
+  }, [refreshCustomer]);
+
+  useEffect(() => {
+    if (currency === "EUR") return;
+    let cancelled = false;
+    fetch("/api/rates")
+      .then((r) => r.json())
+      .then((d: { rates?: Record<string, number> }) => {
+        if (!cancelled && d.rates) setRates((prev) => ({ ...prev, ...d.rates }));
+      })
+      .catch(() => null);
+    return () => {
+      cancelled = true;
+    };
+  }, [currency]);
 
   useEffect(() => {
     try {
@@ -58,6 +117,10 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
       const savedLocale = localStorage.getItem(STORAGE_LOCALE) as Locale | null;
       if (savedLocale === "en" || savedLocale === "it") {
         setLocaleState(savedLocale);
+      }
+      const savedCurrency = localStorage.getItem(STORAGE_CURRENCY);
+      if (savedCurrency && CURRENCIES.some((c) => c.code === savedCurrency)) {
+        setCurrencyState(savedCurrency);
       }
       const savedCart = localStorage.getItem(STORAGE_CART);
       if (savedCart) {
@@ -106,6 +169,20 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
       // Ignore
     }
   };
+
+  const setCurrency = (code: string) => {
+    setCurrencyState(code);
+    try {
+      localStorage.setItem(STORAGE_CURRENCY, code);
+    } catch {
+      // Ignore
+    }
+  };
+
+  const money = useCallback(
+    (amountEur: number) => formatCurrency(amountEur * (rates[currency] ?? 1), currency),
+    [rates, currency]
+  );
 
   const notify = (title: string, detail?: string) => {
     const id = Date.now() + Math.floor(Math.random() * 1000);
@@ -184,6 +261,12 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
     cartTotalBoxes,
     cartSubtotal,
     notify,
+    currency,
+    setCurrency,
+    money,
+    customer,
+    refreshCustomer,
+    signOutCustomer,
   };
 
   return (

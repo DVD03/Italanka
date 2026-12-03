@@ -114,7 +114,7 @@ export function AdminLoginForm({ next, configured }: { next: string; configured:
             <button
               type="submit"
               disabled={loading}
-              className="btn-shine flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-red-600/25 transition hover:bg-red-700 disabled:opacity-70"
+              className="btn-shine flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-700 disabled:opacity-70"
             >
               {loading && <Loader2 className="h-4 w-4 animate-spin" />}
               {loading ? "Signing in…" : "Sign in"}

@@ -1,5 +1,5 @@
 import { DatabaseSchema, Promotion } from "@/types";
-import { CATALOG_VERSION, INITIAL_DB } from "./seed-data";
+import { CATALOG_VERSION, CONTACT_VERSION, INITIAL_DB } from "./seed-data";
 
 /** Ids of the temporary demo divisions/products that the real catalog replaces. */
 const DEMO_CATEGORY_IDS = new Set([
@@ -83,4 +83,20 @@ export function applyCatalogUpdate(data: DatabaseSchema): DatabaseSchema {
   }
 
   return { ...data, settings, categories, products, promotions };
+}
+
+const CONTACT_FIELDS = ["phonePrimary", "phoneLandline", "phoneWhatsapp", "headquartersAddress", "warehouseAddress"] as const;
+
+export function needsContactUpdate(data: DatabaseSchema): boolean {
+  return (data.settings.contactVersion ?? 0) < CONTACT_VERSION;
+}
+
+/** Applies the real company phone numbers and addresses once (admin can edit them afterwards). */
+export function applyContactUpdate(data: DatabaseSchema): DatabaseSchema {
+  const settings = { ...data.settings, contactVersion: CONTACT_VERSION };
+  for (const key of CONTACT_FIELDS) {
+    const value = INITIAL_DB.settings[key];
+    if (value !== undefined) (settings as Record<string, unknown>)[key] = value;
+  }
+  return { ...data, settings };
 }

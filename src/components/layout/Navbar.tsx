@@ -10,12 +10,14 @@ import {
   ChevronRight,
   Menu,
   ShoppingCart,
+  UserRound,
   X,
 } from "lucide-react";
 import { BrandLogo } from "@/components/brand/BrandLogo";
 import { DivisionGlyph } from "@/components/divisions/DivisionGlyph";
 import { ScrollProgress } from "@/components/motion/Motion";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
+import { CurrencySelect } from "@/components/layout/CurrencySelect";
 import { useApp } from "@/context/AppProviders";
 import { Category } from "@/types";
 import { cn, tText } from "@/lib/utils";
@@ -28,7 +30,8 @@ interface NavbarProps {
 export function Navbar({ companyName = "ITALANKA ABRASIVES", categories = [] }: NavbarProps) {
   const pathname = usePathname();
   const router = useRouter();
-  const { locale, setLocale, ui, cartTotalBoxes, setIsCartOpen } = useApp();
+  const { locale, setLocale, ui, cartTotalBoxes, setIsCartOpen, customer } = useApp();
+  const firstName = customer?.name.split(" ")[0] ?? "";
   const [mobileOpen, setMobileOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -166,20 +169,36 @@ export function Navbar({ companyName = "ITALANKA ABRASIVES", categories = [] }: 
 
           {/* Right actions */}
           <div className="flex items-center gap-2 sm:gap-2.5">
-            <Link
-              href="/auth/signin"
-              className="hidden whitespace-nowrap rounded-full px-3 py-2 text-[11px] font-bold uppercase tracking-widest text-[var(--text-secondary)] transition hover:text-[var(--text-primary)] 2xl:inline-flex"
-            >
-              {ui.signIn}
-            </Link>
+            {customer ? (
+              <Link
+                href="/account"
+                className="hidden max-w-[180px] items-center gap-2 whitespace-nowrap rounded-full border border-[var(--border-subtle)] bg-[var(--bg-soft)] py-1.5 pl-1.5 pr-3.5 text-[11px] font-bold uppercase tracking-wider text-[var(--text-primary)] transition hover:border-red-300 sm:inline-flex"
+              >
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-red-600 text-[11px] text-white">
+                  {firstName.charAt(0) || <UserRound className="h-3.5 w-3.5" />}
+                </span>
+                <span className="truncate">{firstName || "Account"}</span>
+              </Link>
+            ) : (
+              <>
+                <Link
+                  href="/auth/signin"
+                  className="hidden whitespace-nowrap rounded-full px-3 py-2 text-[11px] font-bold uppercase tracking-widest text-[var(--text-secondary)] transition hover:text-[var(--text-primary)] 2xl:inline-flex"
+                >
+                  {ui.signIn}
+                </Link>
 
-            <Link
-              href="/auth/signup"
-              className="btn-shine hidden items-center gap-1 whitespace-nowrap rounded-full bg-red-600 px-4 py-2.5 text-[11px] font-bold uppercase tracking-wider text-white shadow-glow transition hover:bg-red-700 sm:inline-flex"
-            >
-              <span>{ui.freeSignup}</span>
-              <ChevronRight className="h-3.5 w-3.5" />
-            </Link>
+                <Link
+                  href="/auth/signup"
+                  className="hidden items-center gap-1 whitespace-nowrap rounded-full bg-red-600 px-4 py-2.5 text-[11px] font-bold uppercase tracking-wider text-white transition hover:bg-red-700 sm:inline-flex"
+                >
+                  <span>{ui.freeSignup}</span>
+                  <ChevronRight className="h-3.5 w-3.5" />
+                </Link>
+              </>
+            )}
+
+            <CurrencySelect className="hidden md:inline-flex" />
 
             <div className="hidden items-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-soft)] p-0.5 sm:flex">
               {(["en", "it"] as const).map((lang) => (
@@ -373,26 +392,42 @@ export function Navbar({ companyName = "ITALANKA ABRASIVES", categories = [] }: 
                 ))}
               </div>
             </div>
+
+            <div className="mt-3 flex items-center justify-between rounded-2xl border border-[var(--border-subtle)] px-4 py-3">
+              <span className="text-xs font-bold uppercase tracking-widest text-[var(--text-secondary)]">Currency</span>
+              <CurrencySelect full />
+            </div>
           </div>
 
           {/* Fixed bottom actions */}
           <div className="grid shrink-0 grid-cols-1 gap-2.5 border-t border-[var(--border-subtle)] pt-4">
-            <div className="grid grid-cols-2 gap-2.5">
+            {customer ? (
               <Link
-                href="/auth/signin"
+                href="/account"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center rounded-full border border-[var(--border-subtle)] py-3 text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]"
+                className="flex items-center justify-center gap-2 rounded-full bg-red-600 py-3 text-xs font-bold uppercase tracking-widest text-white"
               >
-                {ui.signIn}
+                <UserRound className="h-4 w-4" />
+                <span>My account</span>
               </Link>
-              <Link
-                href="/auth/signup"
-                onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center rounded-full bg-red-600 py-3 text-xs font-bold uppercase tracking-widest text-white"
-              >
-                {ui.freeSignup}
-              </Link>
-            </div>
+            ) : (
+              <div className="grid grid-cols-2 gap-2.5">
+                <Link
+                  href="/auth/signin"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center justify-center rounded-full border border-[var(--border-subtle)] py-3 text-xs font-bold uppercase tracking-widest text-[var(--text-primary)]"
+                >
+                  {ui.signIn}
+                </Link>
+                <Link
+                  href="/auth/signup"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex items-center justify-center rounded-full bg-red-600 py-3 text-xs font-bold uppercase tracking-widest text-white"
+                >
+                  {ui.freeSignup}
+                </Link>
+              </div>
+            )}
           </div>
         </aside>
       </div>

@@ -1,11 +1,11 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, FileText, Printer, ShieldCheck } from "lucide-react";
 import { Order, Promotion } from "@/types";
 import { useApp } from "@/context/AppProviders";
-import { formatMoney } from "@/lib/utils";
+import { formatCurrency } from "@/lib/currency";
 
 interface CheckoutClientProps {
   currencySymbol: string;
@@ -18,7 +18,7 @@ export function CheckoutClient({
   taxPercent,
   promotions,
 }: CheckoutClientProps) {
-  const { cart, cartTotalBoxes, cartSubtotal, clearCart, notify } = useApp();
+  const { cart, cartTotalBoxes, cartSubtotal, clearCart, notify, money, currency, customer } = useApp();
 
   const [orderType, setOrderType] = useState<"purchase_order" | "quote_request">(
     "purchase_order"
@@ -38,6 +38,20 @@ export function CheckoutClient({
     country: "Sri Lanka",
     notes: "",
   });
+
+  // Fill in the form from the signed-in trade account (only empty fields).
+  useEffect(() => {
+    if (!customer) return;
+    setForm((f) => ({
+      ...f,
+      companyName: f.companyName || customer.company,
+      contactName: f.contactName || customer.name,
+      email: f.email || customer.email,
+      phone: f.phone || customer.phone,
+      vatNumber: f.vatNumber || customer.vatNumber,
+      country: customer.country || f.country,
+    }));
+  }, [customer]);
 
   const activePromo = useMemo(() => {
     const code = promoInput.trim().toUpperCase();
@@ -117,7 +131,7 @@ export function CheckoutClient({
               <p>
                 <span className="font-bold uppercase">Total Payable:</span>{" "}
                 <span className="font-mono font-black text-red-500">
-                  {formatMoney(completedOrder.totalAmount, currencySymbol)}
+                  {money(completedOrder.totalAmount)}
                 </span>
               </p>
             </div>
@@ -348,7 +362,7 @@ export function CheckoutClient({
                       </p>
                     </div>
                     <span className="font-mono font-bold">
-                      {formatMoney(item.lineTotal, currencySymbol)}
+                      {money(item.lineTotal)}
                     </span>
                   </div>
                 ))}
@@ -372,7 +386,7 @@ export function CheckoutClient({
                 <div className="flex justify-between">
                   <span className="text-[var(--text-secondary)]">Subtotal</span>
                   <span className="font-mono font-bold">
-                    {formatMoney(cartSubtotal, currencySymbol)}
+                    {money(cartSubtotal)}
                   </span>
                 </div>
                 {activePromo && (
@@ -381,14 +395,14 @@ export function CheckoutClient({
                       Promo {activePromo.code} (-{activePromo.discountPercent}%)
                     </span>
                     <span className="font-mono font-bold">
-                      -{formatMoney(discountAmount, currencySymbol)}
+                      -{money(discountAmount)}
                     </span>
                   </div>
                 )}
                 <div className="flex justify-between">
                   <span className="text-[var(--text-secondary)]">VAT ({taxPercent}%)</span>
                   <span className="font-mono font-bold">
-                    {formatMoney(taxAmount, currencySymbol)}
+                    {money(taxAmount)}
                   </span>
                 </div>
               </div>
@@ -396,9 +410,14 @@ export function CheckoutClient({
               <div className="flex items-center justify-between">
                 <span className="text-xs font-black uppercase tracking-widest">Total</span>
                 <span className="font-mono text-2xl font-black text-red-500">
-                  {formatMoney(finalTotal, currencySymbol)}
+                  {money(finalTotal)}
                 </span>
               </div>
+              {currency !== "EUR" && (
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Prices shown in {currency} are approximate. Orders are invoiced in EUR ({formatCurrency(finalTotal, "EUR")}).
+                </p>
+              )}
 
               <button
                 type="submit"

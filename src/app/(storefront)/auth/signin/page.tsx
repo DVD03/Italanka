@@ -1,105 +1,122 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, KeyRound, LayoutDashboard, ShieldCheck } from "lucide-react";
+import { ArrowRight, Eye, EyeOff, Loader2 } from "lucide-react";
 import { useApp } from "@/context/AppProviders";
+import { AuthShell, Field, authInputCls, safeNext } from "@/components/auth/AuthShell";
 
 export default function SignInPage() {
   const router = useRouter();
-  const { notify } = useApp();
-  const [email, setEmail] = useState("admin@italanka-abrasives.com");
-  const [password, setPassword] = useState("italanka2026");
+  const { locale, customer, refreshCustomer, notify } = useApp();
+  const it = locale === "it";
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [show, setShow] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleLogin = (e: React.FormEvent) => {
+  // Already signed in: go straight to the account page.
+  useEffect(() => {
+    if (customer) router.replace(safeNext("/account"));
+  }, [customer, router]);
+
+  async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
+    setLoading(true);
+    setError(null);
     try {
-      localStorage.setItem("italanka_admin_session", "authenticated");
+      const res = await fetch("/api/account/signin", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, password }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setError(data.error || (it ? "Accesso non riuscito." : "Sign in failed."));
+        setLoading(false);
+        return;
+      }
+      await refreshCustomer();
+      notify(it ? "Bentornato" : "Welcome back", data.customer?.company);
+      router.replace(safeNext("/account"));
     } catch {
-      // Ignore
+      setError(it ? "Errore di rete. Riprova." : "Network error. Please try again.");
+      setLoading(false);
     }
-    notify("Session Authenticated", "Signed in to B2B & Admin ERP workspace.");
-    if (email.toLowerCase().includes("admin")) {
-      router.push("/admin");
-    } else {
-      router.push("/products");
-    }
-  };
+  }
 
   return (
-    <div className="industrial-grid flex min-h-[85vh] items-center justify-center px-6 py-16">
-      <div className="surface-card w-full max-w-md rounded-[36px] p-8 sm:p-10">
-        <div className="inline-flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.28em] text-red-500">
-          <KeyRound className="h-3.5 w-3.5" />
-          <span>TRADE & ADMIN PORTAL</span>
-        </div>
-
-        <h1 className="mt-4 text-3xl font-black uppercase tracking-tight">Sign In</h1>
-        <p className="mt-1.5 text-xs text-[var(--text-secondary)]">
-          Access wholesale tier pricing, order history, or the Admin ERP Dashboard.
-        </p>
-
-        <form onSubmit={handleLogin} className="mt-6 space-y-4">
-          <div>
-            <label className="mb-1 block text-[11px] font-black uppercase tracking-wider">
-              Corporate Email
-            </label>
+    <AuthShell
+      eyebrow={it ? "Area clienti" : "Customer area"}
+      title={it ? "Accedi" : "Sign in"}
+      subtitle={it ? "Accedi al tuo account trade per ordinare più velocemente." : "Sign in to your trade account to order faster."}
+      footer={
+        <>
+          {it ? "Non hai un account?" : "New to Italanka?"}{" "}
+          <Link href="/auth/signup" className="font-bold text-red-600 hover:underline">
+            {it ? "Crea un account trade" : "Create a trade account"}
+          </Link>
+        </>
+      }
+    >
+      <form onSubmit={onSubmit} className="space-y-5">
+        <Field label="Email">
+          <input
+            type="email"
+            required
+            autoComplete="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="name@company.com"
+            className={authInputCls}
+          />
+        </Field>
+        <Field label="Password">
+          <span className="relative block">
             <input
+              type={show ? "text" : "password"}
               required
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3 text-sm focus:border-red-600 focus:outline-none"
-            />
-          </div>
-
-          <div>
-            <label className="mb-1 block text-[11px] font-black uppercase tracking-wider">
-              Access Key / Password
-            </label>
-            <input
-              required
-              type="password"
+              autoComplete="current-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3 text-sm focus:border-red-600 focus:outline-none"
+              className={authInputCls + " pr-12"}
             />
-          </div>
+            <button
+              type="button"
+              onClick={() => setShow((s) => !s)}
+              aria-label={show ? "Hide password" : "Show password"}
+              className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-[var(--text-muted)] transition hover:text-[var(--text-primary)]"
+            >
+              {show ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+            </button>
+          </span>
+        </Field>
 
-          <button
-            type="submit"
-            className="flex w-full items-center justify-center gap-2 rounded-full bg-red-600 py-3.5 text-xs font-black uppercase tracking-widest text-white hover:bg-red-700"
-          >
-            <span>Authenticate</span>
-            <ArrowRight className="h-4 w-4" />
-          </button>
-        </form>
-
-        <div className="mt-6 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)]/50 p-4 text-xs">
-          <div className="flex items-center gap-2 font-bold text-[var(--text-primary)]">
-            <ShieldCheck className="h-4 w-4 text-red-500" />
-            <span>Instant Admin ERP Demo Access</span>
-          </div>
-          <p className="mt-1 text-[var(--text-secondary)]">
-            Pre-filled credentials open the full multi-page Admin ERP Dashboard directly.
+        {error && (
+          <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm font-medium text-red-700">
+            {error}
           </p>
-          <Link
-            href="/admin"
-            className="mt-3 inline-flex items-center gap-1.5 font-bold uppercase tracking-wider text-red-500 hover:underline"
-          >
-            <LayoutDashboard className="h-3.5 w-3.5" />
-            <span>Open Admin Dashboard Directly</span>
-          </Link>
-        </div>
+        )}
 
-        <p className="mt-6 text-center text-xs text-[var(--text-secondary)]">
-          Need a wholesale trade account?{" "}
-          <Link href="/auth/signup" className="font-bold text-red-500 hover:underline">
-            Register Trade Account
+        <button
+          type="submit"
+          disabled={loading}
+          className="flex w-full items-center justify-center gap-2 rounded-xl bg-red-600 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-700 disabled:opacity-70"
+        >
+          {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : null}
+          <span>{loading ? (it ? "Accesso…" : "Signing in…") : it ? "Accedi" : "Sign in"}</span>
+          {!loading && <ArrowRight className="h-4 w-4" />}
+        </button>
+
+        <p className="text-center text-xs text-[var(--text-muted)]">
+          {it ? "Password dimenticata? " : "Forgot your password? "}
+          <Link href="/contact" className="font-semibold text-[var(--text-secondary)] underline-offset-2 hover:underline">
+            {it ? "Contattaci" : "Contact us"}
           </Link>
         </p>
-      </div>
-    </div>
+      </form>
+    </AuthShell>
   );
 }

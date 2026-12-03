@@ -87,7 +87,7 @@ export function ContactClient({ settings }: { settings: SiteSettings }) {
                 <div className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
                   <div>
-                    <p className="font-bold">Headquarters & Competence Hub</p>
+                    <p className="font-bold">Italy office</p>
                     <p className="text-xs text-[var(--text-secondary)]">
                       {settings.headquartersAddress}
                     </p>
@@ -96,15 +96,30 @@ export function ContactClient({ settings }: { settings: SiteSettings }) {
                 <div className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
                   <div>
-                    <p className="font-bold">Partner Logistics Hub</p>
+                    <p className="font-bold">Sri Lanka office</p>
                     <p className="text-xs text-[var(--text-secondary)]">
                       {settings.warehouseAddress}
                     </p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 shrink-0 text-red-500" />
-                  <span className="font-mono text-xs font-bold">{settings.phonePrimary}</span>
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
+                  <div className="space-y-1 text-xs">
+                    <p>
+                      <span className="text-[var(--text-secondary)]">Mobile / International: </span>
+                      <a href={`tel:${settings.phonePrimary.replace(/[^+\d]/g, "")}`} className="font-mono font-bold hover:text-red-600">
+                        {settings.phonePrimary}
+                      </a>
+                    </p>
+                    {settings.phoneLandline && (
+                      <p>
+                        <span className="text-[var(--text-secondary)]">Landline: </span>
+                        <a href={`tel:${settings.phoneLandline.replace(/[^+\d]/g, "")}`} className="font-mono font-bold hover:text-red-600">
+                          {settings.phoneLandline}
+                        </a>
+                      </p>
+                    )}
+                  </div>
                 </div>
               </div>
             </div>

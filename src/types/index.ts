@@ -196,6 +196,10 @@ export interface SiteSettings {
   currencyCode: string;
   /** Which built-in product catalog this database was last updated to (see catalog-migration.ts). */
   catalogVersion?: number;
+  /** Version of the built-in company contact details last applied (see catalog-migration.ts). */
+  contactVersion?: number;
+  /** Landline number shown next to the mobile number. */
+  phoneLandline?: string;
   taxPercent: number;
   yearsExperience: string;
   catalogCodesCount: string;

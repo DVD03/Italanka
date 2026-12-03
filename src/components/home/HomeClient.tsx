@@ -194,7 +194,7 @@ function HeroCarousel({
             </Link>
             <Link
               href="/divisions"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-white/10 px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white md:backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#111114]"
+              className="inline-flex items-center gap-2.5 rounded-full border border-white/40 bg-transparent px-7 py-4 text-xs font-bold uppercase tracking-[0.16em] text-white transition hover:border-white hover:bg-white hover:text-[#111114]"
             >
               <Layers className="h-4 w-4" />
               <span>{locale === "it" ? "Le divisioni" : "Our divisions"}</span>

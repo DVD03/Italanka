@@ -3,6 +3,8 @@ import catalog from "./catalog.json";
 
 /** Bump when catalog.json changes so live databases pick up the new catalog once. */
 export const CATALOG_VERSION = 1;
+/** Bump when the built-in company contact details change, so live sites pick them up once. */
+export const CONTACT_VERSION = 1;
 
 export const INITIAL_DB: DatabaseSchema = {
   settings: {
@@ -16,10 +18,11 @@ export const INITIAL_DB: DatabaseSchema = {
     emailSales: "sales@italanka-abrasives.com",
     emailTech: "technical@italanka-abrasives.com",
     emailAdmin: "admin@italanka-abrasives.com",
-    phonePrimary: "+94 77 749 8608",
-    phoneWhatsapp: "+39 039 245 8910",
-    headquartersAddress: "Industrial Competence Park, Zone 04, Peradeniya / Colombo Hub",
-    warehouseAddress: "Via dell'Industria 42, Lissone (MB) European Partner Logistics",
+    phonePrimary: "+39 331 999 1293",
+    phoneLandline: "011 283 0005",
+    phoneWhatsapp: "+39 331 999 1293",
+    headquartersAddress: "Via Caravaggio 31, 20851 Lissone MB, Italy",
+    warehouseAddress: "No 218/37, Walpita Batawala, Padukka, Sri Lanka",
     currencySymbol: "€",
     currencyCode: "EUR",
     taxPercent: 8,

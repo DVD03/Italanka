@@ -6,7 +6,7 @@ import { cache } from "react";
 import { revalidatePath, revalidateTag, unstable_cache } from "next/cache";
 import { DatabaseSchema, SiteSettings } from "@/types";
 import { INITIAL_DB } from "./seed-data";
-import { applyCatalogUpdate, needsCatalogUpdate } from "./catalog-migration";
+import { applyCatalogUpdate, applyContactUpdate, needsCatalogUpdate, needsContactUpdate } from "./catalog-migration";
 import { getMongoClient, getMongoDbName, getMongoUri } from "./mongodb";
 
 const SEED_DATA_DIR = path.join(process.cwd(), "data");
@@ -248,8 +248,11 @@ async function writeCatalogOnly(data: DatabaseSchema): Promise<void> {
  */
 export async function readDb(): Promise<DatabaseSchema> {
   const data = await readDbRaw();
-  if (!needsCatalogUpdate(data)) return data;
-  const updated = applyCatalogUpdate(data);
+  const catalog = needsCatalogUpdate(data);
+  const contact = needsContactUpdate(data);
+  if (!catalog && !contact) return data;
+  let updated = catalog ? applyCatalogUpdate(data) : data;
+  if (contact) updated = applyContactUpdate(updated);
   try {
     await writeCatalogOnly(updated);
   } catch {

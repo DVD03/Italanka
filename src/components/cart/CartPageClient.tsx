@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight, Minus, Package, Plus, Trash2 } from "lucide-react";
 import { useApp } from "@/context/AppProviders";
-import { formatMoney } from "@/lib/utils";
 
 export function CartPageClient({
   currencySymbol,
@@ -13,7 +12,7 @@ export function CartPageClient({
   currencySymbol: string;
   taxPercent: number;
 }) {
-  const { cart, updateCartBoxes, removeFromCart, clearCart, cartTotalBoxes, cartSubtotal } =
+  const { cart, updateCartBoxes, removeFromCart, clearCart, cartTotalBoxes, cartSubtotal, money } =
     useApp();
 
   const autoDiscount = cartTotalBoxes >= 10 ? Number((cartSubtotal * 0.15).toFixed(2)) : 0;
@@ -90,11 +89,11 @@ export function CartPageClient({
                                 {item.skuCode} — {item.grit} ({item.dimensions})
                               </p>
                               <p className="text-xs text-[var(--text-secondary)]">
-                                {item.boxQty} pcs per box ({formatMoney(item.unitPrice, currencySymbol)}/pc)
+                                {item.boxQty} pcs per box ({money(item.unitPrice)}/pc)
                               </p>
                             </td>
                             <td className="px-6 py-4 font-mono text-xs font-semibold">
-                              {formatMoney(singleBoxPrice, currencySymbol)}
+                              {money(singleBoxPrice)}
                             </td>
                             <td className="px-6 py-4">
                               <div className="inline-flex items-center rounded-full border border-[var(--border-subtle)]">
@@ -118,7 +117,7 @@ export function CartPageClient({
                               </div>
                             </td>
                             <td className="px-6 py-4 font-mono text-sm font-black">
-                              {formatMoney(item.lineTotal, currencySymbol)}
+                              {money(item.lineTotal)}
                             </td>
                             <td className="px-6 py-4 text-right">
                               <button
@@ -148,14 +147,14 @@ export function CartPageClient({
                   <div className="flex justify-between">
                     <span className="text-[var(--text-secondary)]">Subtotal</span>
                     <span className="font-mono font-bold">
-                      {formatMoney(cartSubtotal, currencySymbol)}
+                      {money(cartSubtotal)}
                     </span>
                   </div>
                   {autoDiscount > 0 && (
                     <div className="flex justify-between text-emerald-500">
                       <span>15% Bulk Tier (10+ Boxes)</span>
                       <span className="font-mono font-bold">
-                        -{formatMoney(autoDiscount, currencySymbol)}
+                        -{money(autoDiscount)}
                       </span>
                     </div>
                   )}
@@ -164,7 +163,7 @@ export function CartPageClient({
                       VAT / Tax ({taxPercent}%)
                     </span>
                     <span className="font-mono font-bold">
-                      {formatMoney(estTax, currencySymbol)}
+                      {money(estTax)}
                     </span>
                   </div>
                 </div>
@@ -174,7 +173,7 @@ export function CartPageClient({
                     Estimated Total
                   </span>
                   <span className="font-mono text-2xl font-black text-red-500">
-                    {formatMoney(estTotal, currencySymbol)}
+                    {money(estTotal)}
                   </span>
                 </div>
 

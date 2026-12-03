@@ -8,7 +8,7 @@ import { Category } from "@/types";
 import { useApp } from "@/context/AppProviders";
 import { DivisionGlyph, DivisionVisual } from "@/components/divisions/DivisionGlyph";
 import { PageHero, Reveal, Stagger, StaggerItem } from "@/components/motion/Motion";
-import { formatMoney, tText } from "@/lib/utils";
+import { tText } from "@/lib/utils";
 
 export interface DivisionSummary {
   category: Category;
@@ -178,7 +178,7 @@ function DivisionStats({
   currencySymbol: string;
   compact?: boolean;
 }) {
-  const { locale } = useApp();
+  const { locale, money } = useApp();
   const it = locale === "it";
   return (
     <div className="mt-6 flex items-center justify-between border-t border-[var(--border-subtle)] pt-5">
@@ -195,7 +195,7 @@ function DivisionStats({
           <span>
             {it ? "da" : "from"}{" "}
             <b className="font-mono text-[var(--text-primary)]">
-              {formatMoney(summary.fromPrice, currencySymbol)}
+              {money(summary.fromPrice)}
             </b>
           </span>
         )}

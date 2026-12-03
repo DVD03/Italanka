@@ -5,7 +5,6 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Minus, Package, Plus, Trash2, X } from "lucide-react";
 import { useApp } from "@/context/AppProviders";
-import { formatMoney } from "@/lib/utils";
 
 export function CartDrawer({ currencySymbol = "$" }: { currencySymbol?: string }) {
   const {
@@ -17,6 +16,7 @@ export function CartDrawer({ currencySymbol = "$" }: { currencySymbol?: string }
     removeFromCart,
     cartTotalBoxes,
     cartSubtotal,
+    money,
   } = useApp();
 
   const bulkTarget = 10;
@@ -152,7 +152,7 @@ export function CartDrawer({ currencySymbol = "$" }: { currencySymbol?: string }
                         </div>
 
                         <p className="font-mono text-sm font-black">
-                          {formatMoney(item.lineTotal, currencySymbol)}
+                          {money(item.lineTotal)}
                         </p>
                       </div>
                     </div>
@@ -169,7 +169,7 @@ export function CartDrawer({ currencySymbol = "$" }: { currencySymbol?: string }
                     {ui.subtotalLabel} ({cartTotalBoxes} boxes)
                   </span>
                   <span className="font-mono text-lg font-black">
-                    {formatMoney(cartSubtotal, currencySymbol)}
+                    {money(cartSubtotal)}
                   </span>
                 </div>
 

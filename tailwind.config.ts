@@ -38,7 +38,7 @@ const config: Config = {
       boxShadow: {
         soft: "0 1px 2px rgba(17,17,20,0.04), 0 8px 24px -12px rgba(17,17,20,0.12)",
         lift: "0 2px 4px rgba(17,17,20,0.04), 0 24px 48px -20px rgba(17,17,20,0.22)",
-        glow: "0 12px 32px -10px rgba(200,16,46,0.45)",
+        glow: "none",
       },
       animation: {
         "pulse-slow": "pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite",

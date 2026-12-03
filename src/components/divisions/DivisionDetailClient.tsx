@@ -18,7 +18,7 @@ import { useApp } from "@/context/AppProviders";
 import { DivisionGlyph, DivisionVisual } from "@/components/divisions/DivisionGlyph";
 import { ProductCard3D } from "@/components/products/ProductCard3D";
 import { CountUp, EASE_OUT, Reveal, Stagger, StaggerItem } from "@/components/motion/Motion";
-import { formatMoney, tText } from "@/lib/utils";
+import { tText } from "@/lib/utils";
 
 export function DivisionDetailClient({
   division,
@@ -33,7 +33,7 @@ export function DivisionDetailClient({
   promotion?: Promotion;
   settings: SiteSettings;
 }) {
-  const { locale } = useApp();
+  const { locale, money } = useApp();
   const it = locale === "it";
   const skus = products.flatMap((p) => p.skus);
   const stockBoxes = skus.reduce((acc, s) => acc + s.stockBoxes, 0);
@@ -167,7 +167,7 @@ export function DivisionDetailClient({
             {
               icon: Tag,
               label: it ? "Prezzo unitario da" : "Unit price from",
-              value: fromPrice !== null ? formatMoney(fromPrice, settings.currencySymbol) : "—",
+              value: fromPrice !== null ? money(fromPrice) : "—",
             },
           ].map((stat) => (
             <StaggerItem key={stat.label} className="p-6 sm:p-8">

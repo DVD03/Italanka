@@ -15,3 +15,4 @@ _backups
 
 # Raw product source files (photos are optimised into public/products)
 /products/
+/data/customers.json

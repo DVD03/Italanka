@@ -20,16 +20,16 @@ export function BrandLogo({
   className,
   inverted = false,
 }: BrandLogoProps) {
-  const size = compact ? "h-10" : "h-14";
+  const size = compact ? "h-9" : "h-12";
   return (
     <span className={cn("inline-flex shrink-0 items-center select-none", className)}>
       {inverted ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          src="/brand/logo-bianco.webp"
+          src="/brand/logo-dark.webp"
           alt={companyName}
-          width={128}
-          height={57}
+          width={600}
+          height={203}
           decoding="sync"
           className={cn(size, "w-auto")}
         />
@@ -37,19 +37,19 @@ export function BrandLogo({
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/brand/logo-nero.webp"
+            src="/brand/logo-light.webp"
             alt={companyName}
-            width={128}
-            height={57}
+            width={600}
+            height={203}
             decoding="sync"
             className={cn(size, "w-auto dark:hidden")}
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/brand/logo-bianco.webp"
+            src="/brand/logo-dark.webp"
             alt={companyName}
-            width={128}
-            height={57}
+            width={600}
+            height={203}
             decoding="sync"
             className={cn(size, "hidden w-auto dark:block")}
           />
