@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : DISCI VELCRATI IN TELA ALLO ZIRCONIO
+SLUG         : rolofix-neotron-plz
+ID           : o8nudcoqsmmmn93p3ed
+BRAND        : Abrasivi Lombarda
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/rolofix-neotron-plz
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.078Z
+UPDATED AT   : 2026-05-05T15:37:14.832Z
+======================================================================
+
+DESCRIPTION:
+I dischi velcrati in tela allo zirconio sono abrasivi ad alte prestazioni ideali per lavorazioni intensive e professionali.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0292 | Price: 0,76 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: 24, diameter: 115]

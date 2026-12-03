@@ -1,0 +1,33 @@
+======================================================================
+PRODUCT NAME : RUOTE LAMELLARI CON FORO CERAMICI
+SLUG         : ruote-lamellari-con-foro-ceramici
+ID           : cmosu3vdq01zorjkz1px9y9bt
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : RUOTE LAMELLARI CON FORO (wheels)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruote-lamellari-con-foro-ceramici
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T16:20:08.221Z
+UPDATED AT   : 2026-10-02T13:51:35.317Z
+======================================================================
+
+DESCRIPTION:
+La ruota lamellare con foro in ceramico è un abrasivo ad alte prestazioni ideale per lavorazioni intensive e professionali.
+
+CATEGORY DESCRIPTION:
+Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (8 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-801 | Price: 44,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X100]
+002. SKU: CODICE-802 | Price: 26,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X50]
+003. SKU: CODICE-807 | Price: 46,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X100]
+004. SKU: CODICE-808 | Price: 27,74 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X50]
+005. SKU: CODICE-813 | Price: 48,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X100]
+006. SKU: CODICE-814 | Price: 28,57 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X50]
+007. SKU: CODICE-819 | Price: 50,48 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 100X100]
+008. SKU: CODICE-820 | Price: 29,91 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 100X50]

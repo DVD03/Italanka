@@ -8,6 +8,7 @@ import { Category, CategoryVisualStyle, Product } from "@/types";
 import { useApp } from "@/context/AppProviders";
 import { DivisionGlyph, DivisionVisual } from "@/components/divisions/DivisionGlyph";
 import { AdminPageHeader, ConfirmDeleteButton, EmptyState, SkeletonRows } from "@/components/admin/AdminUI";
+import { ImageUploadField } from "@/components/admin/ImageUploadField";
 import { cn } from "@/lib/utils";
 
 const STYLES: { value: CategoryVisualStyle; label: string }[] = [
@@ -339,8 +340,13 @@ export default function AdminCategoriesPage() {
                   <textarea rows={3} className={input} value={form.descIt} onChange={(e) => setForm({ ...form, descIt: e.target.value })} />
                 </div>
                 <div>
-                  <label className={label}>Cover image URL</label>
-                  <input type="url" className={input} placeholder="https://…" value={form.imageUrl} onChange={(e) => setForm({ ...form, imageUrl: e.target.value })} />
+                  <ImageUploadField
+                    label="Cover Image (Upload to Cloudinary or Paste URL)"
+                    value={form.imageUrl}
+                    onChange={(url) => setForm({ ...form, imageUrl: url })}
+                    folder="italanka/divisions"
+                    placeholder="https://…"
+                  />
                   <DivisionVisual style={form.visualStyle} imageUrl={form.imageUrl || undefined} alt="Preview" className="mt-3 aspect-[16/7] rounded-xl border border-[var(--border-subtle)]" />
                 </div>
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

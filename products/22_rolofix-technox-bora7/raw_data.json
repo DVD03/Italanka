@@ -1,0 +1,40 @@
+{
+  "id": "5dl8eukio7mn93p3dv",
+  "slug": "rolofix-technox-bora7",
+  "name": "DISCHI VELCRATI IN TELA AL CORINDONE ",
+  "brand": "Deerfos",
+  "material": "PARTIRE DA",
+  "description": "Dischi lamellari con supporto in fibra, al corinI dischi velcrati in tela al corindone sono abrasivi ad alte prestazioni, ideali per lavorazioni intensive e professionali. Grazie alla grana in corindone garantiscono un taglio efficace e costante, mentre il supporto in tela assicura elevata resistenza e durata anche su materiali difficili.done o zirconio.",
+  "image": "/api/uploads/products/prod-1777995531207-01dd0ce6-1480-4eb0-bb2e-d09d550d8d6f.png",
+  "categoryId": "3863f285-9692-460d-8e65-54bf4e43a863",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.060Z",
+  "updatedAt": "2026-05-05T15:39:18.884Z",
+  "category": {
+    "id": "3863f285-9692-460d-8e65-54bf4e43a863",
+    "slug": "discs",
+    "name": "DISCHI VELCRATI",
+    "description": "Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.",
+    "image": "/api/uploads/categories/cat-1777993523484-02d8087d-d3d6-46bd-9202-4c4f0fedcb55.png",
+    "order": 3,
+    "createdAt": "2026-03-27T12:46:48.738Z",
+    "updatedAt": "2026-07-06T10:29:38.376Z"
+  },
+  "variants": [
+    {
+      "id": "cmossndgm01mirjkzz2slw03d",
+      "sku": "CODICE-0286",
+      "price": "0,62",
+      "unit": "PCS",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "40",
+        "diameter": "115"
+      },
+      "familyId": "5dl8eukio7mn93p3dv",
+      "createdAt": "2026-05-05T15:39:18.884Z",
+      "updatedAt": "2026-05-05T15:39:18.884Z"
+    }
+  ]
+}

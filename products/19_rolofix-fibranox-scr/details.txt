@@ -1,0 +1,41 @@
+======================================================================
+PRODUCT NAME : DISCHI VELCRATI IN CARTA PERSO E
+SLUG         : rolofix-fibranox-scr
+ID           : gq3bvsptf5mn93p3ep
+BRAND        : Abrasivi Lombarda
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/rolofix-fibranox-scr
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.090Z
+UPDATED AT   : 2026-05-05T15:29:07.510Z
+======================================================================
+
+DESCRIPTION:
+I dischi velcrati in carta peso E sono abrasivi progettati per lavori più gravosi e intensivi.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (16 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-073 | Price: 0,57€ | Unit: PCS | Pcs/Box: None | Specs: [grit: COARSE, diameter: 25]
+002. SKU: CODICE-074 | Price: 0,64€ | Unit: PCS | Pcs/Box: None | Specs: [grit: COARSE, diameter: 38]
+003. SKU: CODICE-075 | Price: 0,95€ | Unit: PCS | Pcs/Box: None | Specs: [grit: COARSE, diameter: 50]
+004. SKU: CODICE-076 | Price: 1,43€ | Unit: PCS | Pcs/Box: None | Specs: [grit: COARSE, diameter: 75]
+005. SKU: CODICE-077 | Price: 0,57€ | Unit: PCS | Pcs/Box: None | Specs: [grit: MEDIUM, diameter: 25]
+006. SKU: CODICE-078 | Price: 0,64€ | Unit: PCS | Pcs/Box: None | Specs: [grit: MEDIUM, diameter: 38]
+007. SKU: CODICE-079 | Price: 0,95€ | Unit: PCS | Pcs/Box: None | Specs: [grit: MEDIUM, diameter: 50]
+008. SKU: CODICE-080 | Price: 1,43€ | Unit: PCS | Pcs/Box: None | Specs: [grit: MEDIUM, diameter: 75]
+009. SKU: CODICE-081 | Price: 0,57€ | Unit: PCS | Pcs/Box: None | Specs: [grit: FINE, diameter: 25]
+010. SKU: CODICE-082 | Price: 0,64€ | Unit: PCS | Pcs/Box: None | Specs: [grit: FINE, diameter: 38]
+011. SKU: CODICE-083 | Price: 0,95€ | Unit: PCS | Pcs/Box: None | Specs: [grit: FINE, diameter: 50]
+012. SKU: CODICE-084 | Price: 1,43€ | Unit: PCS | Pcs/Box: None | Specs: [grit: FINE, diameter: 75]
+013. SKU: CODICE-085 | Price: 0,57€ | Unit: PCS | Pcs/Box: None | Specs: [grit: V/FINE, diameter: 25]
+014. SKU: CODICE-086 | Price: 0,64€ | Unit: PCS | Pcs/Box: None | Specs: [grit: V/FINE, diameter: 38]
+015. SKU: CODICE-087 | Price: 0,95€ | Unit: PCS | Pcs/Box: None | Specs: [grit: V/FINE, diameter: 50]
+016. SKU: CODICE-088 | Price: 1,43€ | Unit: PCS | Pcs/Box: None | Specs: [grit: V/FINE, diameter: 75]

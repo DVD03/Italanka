@@ -1,0 +1,40 @@
+{
+  "id": "8mz44aihu2rmn93p3d8",
+  "slug": "rolofix-xtron-cubitron",
+  "name": "DISCHI VELCRATI TRIZACT",
+  "brand": "3M",
+  "material": "PARTIRE DA",
+  "description": "Dischi lamellari industriali misti, taglio refrigerato grazie ad appositi additivi sulle due tele. Grande velocità di taglio, lunga durata.",
+  "image": "/api/uploads/products/prod-1777995765214-76d63c77-c2df-4f0e-a718-becea1d3808f.png",
+  "categoryId": "3863f285-9692-460d-8e65-54bf4e43a863",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.037Z",
+  "updatedAt": "2026-05-05T15:43:05.442Z",
+  "category": {
+    "id": "3863f285-9692-460d-8e65-54bf4e43a863",
+    "slug": "discs",
+    "name": "DISCHI VELCRATI",
+    "description": "Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.",
+    "image": "/api/uploads/categories/cat-1777993523484-02d8087d-d3d6-46bd-9202-4c4f0fedcb55.png",
+    "order": 3,
+    "createdAt": "2026-03-27T12:46:48.738Z",
+    "updatedAt": "2026-07-06T10:29:38.376Z"
+  },
+  "variants": [
+    {
+      "id": "cmosss89w01tkrjkzqkk13ny1",
+      "sku": "CODICE-0325",
+      "price": "1,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "A160",
+        "diameter": "115"
+      },
+      "familyId": "8mz44aihu2rmn93p3d8",
+      "createdAt": "2026-05-05T15:43:05.442Z",
+      "updatedAt": "2026-05-05T15:43:05.442Z"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+======================================================================
+PRODUCT NAME : NASRTI PER SATINATRICE ZIRCONIO
+SLUG         : nasrti-per-satinatrice-zirconio
+ID           : cmqry1c1w03pfj1kzo6jvkgry
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : Nastri Abrasivi (belts)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/nasrti-per-satinatrice-zirconio
+PHOTO FILE   : N/A
+CREATED AT   : 2026-06-24T10:41:46.819Z
+UPDATED AT   : 2026-06-24T10:41:46.819Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+I nastri abrasivi sono disponibili a magazzino nelle misure standard indicate nel sito e si possono fare a richiesta nelle misure utili al cliente. Possono essere al corindone, allo zirconio, in Trizact™ e in Scotch-Brite™.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (14 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0835 | Price: 2,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: , diameter: 100X90]
+002. SKU: CODICE-0836 | Price: 2,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 100X100]
+003. SKU: CODICE-0841 | Price: 2,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 100X90]
+004. SKU: CODICE-0842 | Price: 2,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 100X100]
+005. SKU: CODICE-0847 | Price: 2,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X90]
+006. SKU: CODICE-0848 | Price: 2,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X100]
+007. SKU: CODICE-0853 | Price: 2,04 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 100X90]
+008. SKU: CODICE-0854 | Price: 2,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 100X100]
+009. SKU: CODICE-0859 | Price: 2,00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X90]
+010. SKU: CODICE-0860 | Price: 2,08 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X100]
+011. SKU: CODICE-0865 | Price: 1,97 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X90]
+012. SKU: CODICE-0866 | Price: 2,06 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X100]
+013. SKU: CODICE-0871 | Price: 1,94 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100-P150, diameter: 100X90]
+014. SKU: CODICE-0872 | Price: 2,01 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100-150, diameter: 100X100]

@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : DISCHI LEMELLARI. DGX - PRIME 
+SLUG         : dischi-lemellari-dgx---prime-
+ID           : cmr9bb2xa04d1j1kz8l08z49t
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : MONO LAMELLA SUPPORTO IN FIBRA
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-lemellari-dgx---prime-
+PHOTO FILE   : N/A
+CREATED AT   : 2026-07-06T14:25:21.549Z
+UPDATED AT   : 2026-08-14T09:08:31.173Z
+======================================================================
+
+DESCRIPTION:
+DISCHI LEMELLARI. DGX - PRIME MONO LAMELLA SUPPORTO IN FIBRA
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE - 1537 | Price: 1,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 115]
+002. SKU: CODICE - 1538 | Price: 1,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 115]
+003. SKU: CODICE - 1539 | Price: 1,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 115]
+004. SKU: CODICE - 1540 | Price: 1,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 115]

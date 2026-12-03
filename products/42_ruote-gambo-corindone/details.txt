@@ -1,0 +1,33 @@
+======================================================================
+PRODUCT NAME : RUOTE LAMELLARI CON FORO ALLO ZIRCONIO
+SLUG         : ruote-gambo-corindone
+ID           : 57u0fgtns2bmn93p3lg
+BRAND        : Abrasivi Lombarda
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : RUOTE LAMELLARI CON FORO (wheels)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruote-gambo-corindone
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.333Z
+UPDATED AT   : 2026-10-02T13:52:41.074Z
+======================================================================
+
+DESCRIPTION:
+Ruote professionali per sgrossatura e finitura su ogni metallo.
+
+CATEGORY DESCRIPTION:
+Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (8 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-825 | Price: 21,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 19, diameter: 100X100]
+002. SKU: CODICE-826 | Price: 12,91 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 19, diameter: 100X50]
+003. SKU: CODICE-827 | Price: 22,66 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 19, diameter: 100X100]
+004. SKU: CODICE-828 | Price: 13,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 19, diameter: 100X50]
+005. SKU: CODICE-829 | Price: 23,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 19, diameter: 100X100]
+006. SKU: CODICE-830 | Price: 13,96 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 19, diameter: 100X50]
+007. SKU: CODICE-831 | Price: 23,78 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 19, diameter: 100X100]
+008. SKU: CODICE-832 | Price: 14,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 19, diameter: 100X50]

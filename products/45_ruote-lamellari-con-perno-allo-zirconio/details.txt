@@ -1,0 +1,49 @@
+======================================================================
+PRODUCT NAME : RUOTE LAMELLARI CON PERNO ALLO ZIRCONIO
+SLUG         : ruote-lamellari-con-perno-allo-zirconio
+ID           : cmosukjyj020prjkz0zsxazv9
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : RUOTE LAMELLARI CON PERNO (partire)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruote-lamellari-con-perno-allo-zirconio
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T16:33:06.570Z
+UPDATED AT   : 2026-07-17T12:28:01.662Z
+======================================================================
+
+DESCRIPTION:
+Le ruote a lamelle sono progettate per offrire massime prestazioni su macchine portatili e fisse, garantendo una smerigliatura efficace su superfici piane e concave. Ideali per la lavorazione di ferro, acciaio inox e metalli non ferrosi, assicurano asportazione rapida, finitura uniforme e controllo totale anche nelle applicazioni più impegnative.
+
+CATEGORY DESCRIPTION:
+La ruota lamellare con perno è un abrasivo versatile ideale per lavori di finitura e precisione.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (24 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0604 | Price: 2,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 20X15X6]
+002. SKU: CODICE-0605 | Price: 2,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 30X15X6]
+003. SKU: CODICE-0606 | Price: 2,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 30X20X6]
+004. SKU: CODICE-0607 | Price: 2,52 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 40X20X6]
+005. SKU: CODICE-0608 | Price: 3,10 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 50X20X6]
+006. SKU: CODICE-0609 | Price: 3,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 50X30X6]
+007. SKU: CODICE-0610 | Price: 3,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 60X30X6]
+008. SKU: CODICE-0611 | Price: 5,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 80X30X6]
+009. SKU: CODICE-0612 | Price: 2,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 20X15X6]
+010. SKU: CODICE-0613 | Price: 2,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 30X15X6]
+011. SKU: CODICE-0614 | Price: 2,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 30X20X6]
+012. SKU: CODICE-0615 | Price: 2,52 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 40X20X6]
+013. SKU: CODICE-0616 | Price: 3,10 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 50X20X6]
+014. SKU: CODICE-0617 | Price: 3,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 50X30X6]
+015. SKU: CODICE-0618 | Price: 3,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 60X30X6]
+016. SKU: CODICE-0619 | Price: 5,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 80X30X6]
+017. SKU: CODICE-0620 | Price: 2,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 20X15X6]
+018. SKU: CODICE-0621 | Price: 2,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 30X15X6]
+019. SKU: CODICE-0622 | Price: 2,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 30X20X6]
+020. SKU: CODICE-0623 | Price: 2,52 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 40X20X6]
+021. SKU: CODICE-0624 | Price: 3,10 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 50X20X6]
+022. SKU: CODICE-0625 | Price: 3,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 50X30X6]
+023. SKU: CODICE-0626 | Price: 3,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 60X30X6]
+024. SKU: CODICE-0627 | Price: 5,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 80X30X6]

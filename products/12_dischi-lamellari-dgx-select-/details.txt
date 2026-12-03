@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : DISCHI LAMELLARI. DGX SELECT 
+SLUG         : dischi-lamellari-dgx-select-
+ID           : cmssq53ca008es0kz18753kwg
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : BILAMELLA  SUPPORTO IN PLASTICA
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-lamellari-dgx-select-
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:07:56.073Z
+UPDATED AT   : 2026-08-14T09:07:57.282Z
+======================================================================
+
+DESCRIPTION:
+DISCHI LAMELLARI. DGX SELECT  BILAMELLA  SUPPORTO IN PLASTICA
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1541 | Price: 3,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 115]
+002. SKU: CODICE-1542 | Price: 3,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 115]
+003. SKU: CODICE-1543 | Price: 3,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 115]
+004. SKU: CODICE-1544 | Price: 3,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 115]

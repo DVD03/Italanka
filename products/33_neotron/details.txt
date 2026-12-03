@@ -1,0 +1,45 @@
+======================================================================
+PRODUCT NAME : NEOTRON
+SLUG         : neotron
+ID           : cmosod1f90005rjkz0rxy261f
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : ROLOFIX (abc)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/neotron
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T13:39:18.261Z
+UPDATED AT   : 2026-10-02T13:56:20.024Z
+======================================================================
+
+DESCRIPTION:
+PLZ
+
+CATEGORY DESCRIPTION:
+Disco Rolofix ad alte prestazioni, ideale per operazioni rapide di levigatura, pulizia e finitura. Facile da montare grazie al sistema a innesto rapido, garantisce precisione, resistenza e ottimi risultati su diversi materiali.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (20 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0053 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 25]
+002. SKU: CODICE-0054 | Price: 0.40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 38]
+003. SKU: CODICE-0055 | Price: 0.44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 50]
+004. SKU: CODICE-0056 | Price: 0.54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 75]
+005. SKU: CODICE-0057 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 25]
+006. SKU: CODICE-0058 | Price: 0.40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 38]
+007. SKU: CODICE-0059 | Price: 0.44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 50]
+008. SKU: CODICE-0060 | Price: 0.54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 75]
+009. SKU: CODICE-0061 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 25]
+010. SKU: CODICE-0062 | Price: 0.40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 38]
+011. SKU: CODICE-0063 | Price: 0.44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 50]
+012. SKU: CODICE-0064 | Price: 0.54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 75]
+013. SKU: CODICE-0065 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 25]
+014. SKU: CODICE-0066 | Price: 0.40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 38]
+015. SKU: CODICE-0067 | Price: 0.44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 50]
+016. SKU: CODICE-0068 | Price: 0.54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 75]
+017. SKU: CODICE-0069 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 25]
+018. SKU: CODICE-0070 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 38]
+019. SKU: CODICE-0071 | Price: 0,44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 50]
+020. SKU: CODICE-0072 | Price: 0,54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 75]

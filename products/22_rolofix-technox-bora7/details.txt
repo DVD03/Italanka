@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : DISCHI VELCRATI IN TELA AL CORINDONE 
+SLUG         : rolofix-technox-bora7
+ID           : 5dl8eukio7mn93p3dv
+BRAND        : Deerfos
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/rolofix-technox-bora7
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.060Z
+UPDATED AT   : 2026-05-05T15:39:18.884Z
+======================================================================
+
+DESCRIPTION:
+Dischi lamellari con supporto in fibra, al corinI dischi velcrati in tela al corindone sono abrasivi ad alte prestazioni, ideali per lavorazioni intensive e professionali. Grazie alla grana in corindone garantiscono un taglio efficace e costante, mentre il supporto in tela assicura elevata resistenza e durata anche su materiali difficili.done o zirconio.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0286 | Price: 0,62 | Unit: PCS | Pcs/Box: 100 | Specs: [grit: 40, diameter: 115]

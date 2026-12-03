@@ -1,0 +1,40 @@
+{
+  "id": "ne262mxddzmn93p3gi",
+  "slug": "dgv-gold-peso-c",
+  "name": "DISCHI VELCRATI IN CARTA - PESO C (PRC)",
+  "brand": "Deerfos",
+  "material": "PARTIRE DA",
+  "description": "I dischi velcrati in carta Premium Red sono abrasivi di alta qualità progettati per prestazioni superiori e lunga durata.",
+  "image": "/api/uploads/products/prod-1777994366392-0d1d8bef-cbb3-4d2c-8d1c-abd6a1b196dd.png",
+  "categoryId": "3863f285-9692-460d-8e65-54bf4e43a863",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.155Z",
+  "updatedAt": "2026-05-05T15:25:01.167Z",
+  "category": {
+    "id": "3863f285-9692-460d-8e65-54bf4e43a863",
+    "slug": "discs",
+    "name": "DISCHI VELCRATI",
+    "description": "Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.",
+    "image": "/api/uploads/categories/cat-1777993523484-02d8087d-d3d6-46bd-9202-4c4f0fedcb55.png",
+    "order": 3,
+    "createdAt": "2026-03-27T12:46:48.738Z",
+    "updatedAt": "2026-07-06T10:29:38.376Z"
+  },
+  "variants": [
+    {
+      "id": "cmoss4zn501hnrjkzeljyhkhu",
+      "sku": "CODICE-0137",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "40",
+        "diameter": "75"
+      },
+      "familyId": "ne262mxddzmn93p3gi",
+      "createdAt": "2026-05-05T15:25:01.167Z",
+      "updatedAt": "2026-05-05T15:25:01.167Z"
+    }
+  ]
+}

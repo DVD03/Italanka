@@ -1,0 +1,41 @@
+{
+  "id": "cmssun5vg00kgs0kz1otiyjso",
+  "slug": "ruota-lamellari-tnt-eco",
+  "name": "RUOTA LAMELLARI TNT.    ECO",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "RUOTA LAMELLARI TNT.    TESSUTO NONTESSUTO  ECO",
+  "description": "RUOTA LAMELLARI TNT.    TESSUTO NONTESSUTO ECO",
+  "image": "",
+  "categoryId": "cmssuc7xd00k6s0kzkyc062fm",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T11:13:57.628Z",
+  "updatedAt": "2026-08-14T11:13:58.721Z",
+  "category": {
+    "id": "cmssuc7xd00k6s0kzkyc062fm",
+    "slug": "ruota-lamellari-tnt",
+    "name": "RUOTA LAMELLARI TNT",
+    "description": "RUOTA LAMELLARI TESSUTO NON TESSUTO",
+    "image": "",
+    "order": 11,
+    "createdAt": "2026-08-14T11:05:27.073Z",
+    "updatedAt": "2026-08-14T11:05:27.073Z"
+  },
+  "variants": [
+    {
+      "id": "cmssun6py00kis0kzw4is0ow1",
+      "sku": "CODICE-1563",
+      "price": "11,59",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "ECO",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssun5vg00kgs0kz1otiyjso",
+      "createdAt": "2026-08-14T11:13:58.721Z",
+      "updatedAt": "2026-08-14T11:13:58.721Z"
+    }
+  ]
+}

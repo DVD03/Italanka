@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : DISCHI LEMELLARI. DGX START
+SLUG         : dischi-fibrati-linea-abrasivex
+ID           : cmr92igdb03w5j1kzxnieowj6
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : BILAMELLA SUPORTO IN PLASTICA
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-fibrati-linea-abrasivex
+PHOTO FILE   : N/A
+CREATED AT   : 2026-07-06T10:19:09.017Z
+UPDATED AT   : 2026-08-14T09:08:56.173Z
+======================================================================
+
+DESCRIPTION:
+BILAMELLA SUPORTO IN PLASTICA  LEMELLARI. DGX START 
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE - 1519 | Price: 1,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 115]
+002. SKU: CODICE - 1520 | Price: 1,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 115]
+003. SKU: CODICE - 1521 | Price: 1,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 115]
+004. SKU: CODICE - 1522 | Price: 1,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 115]

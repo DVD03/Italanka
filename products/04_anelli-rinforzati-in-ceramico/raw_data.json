@@ -1,0 +1,1496 @@
+{
+  "id": "cmosq6dq400efrjkzmwi4mugl",
+  "slug": "anelli-rinforzati-in-ceramico",
+  "name": "ANELLI RINFORZATI CERAMICI CUBITRON",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "PARTIRE DA ",
+  "description": "Anellini rinforzati ceramici progettati per lavorazioni ad alte prestazioni. Grazie alla grana ceramica garantiscono elevata capacità di asportazione, lunga durata e resa costante, ideali per metalli duri e applicazioni intensive.",
+  "image": "/api/uploads/products/prod-1777991259309-5e3f17d8-c6e6-42de-911c-868b77ea0414.png",
+  "categoryId": "99067eb2-f78f-4416-8605-c2c9693bab4b",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-05-05T14:30:06.844Z",
+  "updatedAt": "2026-06-19T08:08:46.269Z",
+  "category": {
+    "id": "99067eb2-f78f-4416-8605-c2c9693bab4b",
+    "slug": "rings",
+    "name": "Anelli Rinforzati",
+    "description": "Anelli abrasivi per lavorazioni di precisione.",
+    "image": "/api/uploads/categories/cat-1777990430830-c95f5a06-cb3e-4526-ab94-3ecb113f6e0b.png",
+    "order": 0,
+    "createdAt": "2026-03-27T12:46:48.779Z",
+    "updatedAt": "2026-07-06T10:30:08.354Z"
+  },
+  "variants": [
+    {
+      "id": "cmqkndayp02e3j1kz100in2nq",
+      "sku": "CODICE-1373",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e4j1kze1qusplb",
+      "sku": "CODICE-1374",
+      "price": "0,47",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e5j1kzvg6nd3ja",
+      "sku": "CODICE-1375",
+      "price": "0,45",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e6j1kzkycctnre",
+      "sku": "CODICE-1376",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e7j1kz1iik3bju",
+      "sku": "CODICE-1377",
+      "price": "0,52",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e8j1kzvjdce4de",
+      "sku": "CODICE-1378",
+      "price": "0,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e9j1kzp62xe6lp",
+      "sku": "CODICE-1379",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02eaj1kzc2j0xmet",
+      "sku": "CODICE-1380",
+      "price": "0,59",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02ebj1kz4dbj1fuf",
+      "sku": "CODICE-1381",
+      "price": "0,69",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02ecj1kz28e0bvt9",
+      "sku": "CODICE-1382",
+      "price": "0,75",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02edj1kz1fgocki5",
+      "sku": "CODICE-1383",
+      "price": "0,88",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02eej1kz2unrswf6",
+      "sku": "CODICE-1384",
+      "price": "0,93",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02efj1kz21qjw208",
+      "sku": "CODICE-1385",
+      "price": "1,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02egj1kzpfc64wvi",
+      "sku": "CODICE-1386",
+      "price": "1,23",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02ehj1kz9jml9jsd",
+      "sku": "CODICE-1387",
+      "price": "1,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02doj1kzibbk42jv",
+      "sku": "CODICE-1388",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dpj1kz8ey50qun",
+      "sku": "CODICE-1389",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dqj1kz5lewjkbh",
+      "sku": "CODICE-1390",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02drj1kz4xa5sy8j",
+      "sku": "CODICE-1391",
+      "price": "0,42",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dsj1kzee07srp1",
+      "sku": "CODICE-1392",
+      "price": "0,49",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dtj1kzw4b0lh35",
+      "sku": "CODICE-1393",
+      "price": "0,59",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02duj1kz7ibgu1h6",
+      "sku": "CODICE-1394",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dvj1kzcqemqtch",
+      "sku": "CODICE-1395",
+      "price": "0,57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dwj1kzu0ionxvr",
+      "sku": "CODICE-1396",
+      "price": "0,66",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dxj1kzivn5ytm7",
+      "sku": "CODICE-1397",
+      "price": "0,70",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dyj1kzf0csfs63",
+      "sku": "CODICE-1398",
+      "price": "0,83",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02dzj1kz9a0mp92w",
+      "sku": "CODICE-1399",
+      "price": "0,89",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e0j1kz9pm79pal",
+      "sku": "CODICE-1400",
+      "price": "0,97",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e1j1kzsv03wdnj",
+      "sku": "CODICE-1401",
+      "price": "1,16",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayp02e2j1kzeyfevht4",
+      "sku": "CODICE-1402",
+      "price": "1,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d9j1kzawmsiyyj",
+      "sku": "CODICE-1403",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02daj1kzpz8fwyj2",
+      "sku": "CODICE-1404",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dbj1kzifq7k38c",
+      "sku": "CODICE-1405",
+      "price": "0,42",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dcj1kzns4vyrao",
+      "sku": "CODICE-1406",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02ddj1kzs4n01z5e",
+      "sku": "CODICE-1407",
+      "price": "0,47",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dej1kzjrni2gsx",
+      "sku": "CODICE-1408",
+      "price": "0,56",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dfj1kzx83kovuf",
+      "sku": "CODICE-1409",
+      "price": "0,42",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dgj1kzxxrhejhp",
+      "sku": "CODICE-1410",
+      "price": "0,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dhj1kzf32mrhhy",
+      "sku": "CODICE-1411",
+      "price": "0,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dij1kzwpfz9mrj",
+      "sku": "CODICE-1412",
+      "price": "0,67",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02djj1kz5qprsejz",
+      "sku": "CODICE-1413",
+      "price": "0,77",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dkj1kzcdi8448y",
+      "sku": "CODICE-1413,1",
+      "price": "0,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dlj1kz4ffgup70",
+      "sku": "CODICE-1414",
+      "price": "0,92",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dmj1kz5lob4msh",
+      "sku": "CODICE-1415",
+      "price": "1,09",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02dnj1kzlj27ed1w",
+      "sku": "CODICE-1416",
+      "price": "1,70",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cuj1kzo208hm6e",
+      "sku": "CODICE-1417",
+      "price": "0,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cvj1kzpxjlgiih",
+      "sku": "CODICE-1418",
+      "price": "0,45",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cwj1kzenjvaec7",
+      "sku": "CODICE-1419",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cxj1kz6q3pjyde",
+      "sku": "CODICE-1420",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cyj1kz90byti0s",
+      "sku": "CODICE-1421",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02czj1kzyxmlndo8",
+      "sku": "CODICE-1422",
+      "price": "0,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d0j1kz5fxym7xo",
+      "sku": "CODICE-1423",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d1j1kzsghgrrts",
+      "sku": "CODICE-1424",
+      "price": "0,49",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d2j1kzv132o5hz",
+      "sku": "CODICE-1425",
+      "price": "0,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d3j1kz6cvlcm4f",
+      "sku": "CODICE-1426",
+      "price": "0,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d4j1kzjzsv9i98",
+      "sku": "CODICE-1427",
+      "price": "0,72",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d5j1kzskg9rz2v",
+      "sku": "CODICE-1428",
+      "price": "0,77",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d6j1kztnidh9dq",
+      "sku": "CODICE-1429",
+      "price": "0,86",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d7j1kz10u5oibe",
+      "sku": "CODICE-1430",
+      "price": "0,97",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02d8j1kzirtj2n5e",
+      "sku": "CODICE-1431",
+      "price": "1,55",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cfj1kzyz9ne5d3",
+      "sku": "CODICE-1432",
+      "price": "0,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cgj1kzt9176kdn",
+      "sku": "CODICE-1433",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02chj1kzgpiv2v42",
+      "sku": "CODICE-1434",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cij1kzq15dfo74",
+      "sku": "CODICE-1435",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cjj1kz10t76g6s",
+      "sku": "CODICE-1436",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02ckj1kz1sqee0fq",
+      "sku": "CODICE-1437",
+      "price": "0,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02clj1kzgj5ke21a",
+      "sku": "CODICE-1438",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cmj1kz8gbyb67j",
+      "sku": "CODICE-1439",
+      "price": "0,49",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cnj1kz9b1xuhyo",
+      "sku": "CODICE-1440",
+      "price": "0,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02coj1kzl5vtt45n",
+      "sku": "CODICE-1441",
+      "price": "0,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cpj1kzi9618ra2",
+      "sku": "CODICE-1442",
+      "price": "0,72",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cqj1kzu2uktv4a",
+      "sku": "CODICE-1443",
+      "price": "0,76",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02crj1kzxp0vmjuq",
+      "sku": "CODICE-1444",
+      "price": "0,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02csj1kz2fx549cn",
+      "sku": "CODICE-1445",
+      "price": "0,95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02ctj1kzcg0aku7c",
+      "sku": "CODICE-1446",
+      "price": "1,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c0j1kz5ebbqmbc",
+      "sku": "CODICE-1447",
+      "price": "0,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c1j1kz7ybbk619",
+      "sku": "CODICE-1448",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c2j1kz6uerlqrf",
+      "sku": "CODICE-1449",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c3j1kzkhrj78gg",
+      "sku": "CODICE-1450",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c4j1kz8xelsgvo",
+      "sku": "CODICE-1451",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c5j1kzjnf7sxao",
+      "sku": "CODICE-1452",
+      "price": "0,52",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c6j1kzwa5a7xig",
+      "sku": "CODICE-1453",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c7j1kzspu50ewm",
+      "sku": "CODICE-1454",
+      "price": "0,49",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c8j1kz4p2u6b1o",
+      "sku": "CODICE-1455",
+      "price": "0,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02c9j1kz8tj49pa8",
+      "sku": "CODICE-1456",
+      "price": "0,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02caj1kzitua175n",
+      "sku": "CODICE-1457",
+      "price": "0,72",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cbj1kzu31bbnce",
+      "sku": "CODICE-1458",
+      "price": "0,76",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02ccj1kzoagpqno4",
+      "sku": "CODICE-1459",
+      "price": "0,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cdj1kz0ax1ck28",
+      "sku": "CODICE-1460",
+      "price": "0,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02cej1kzysokka27",
+      "sku": "CODICE-1461",
+      "price": "1,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02blj1kzo23v8ae5",
+      "sku": "CODICE-1462",
+      "price": "0,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "10X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bmj1kz2tyk82v8",
+      "sku": "CODICE-1463",
+      "price": "0,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "10X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bnj1kzto8anf07",
+      "sku": "CODICE-1464",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "13X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02boj1kzsmgb5438",
+      "sku": "CODICE-1465",
+      "price": "0,39",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "15X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bpj1kzeilco2xj",
+      "sku": "CODICE-1466",
+      "price": "0,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "15X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bqj1kzjx2n64jj",
+      "sku": "CODICE-1467",
+      "price": "0,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "20X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02brj1kzzqyoxx1w",
+      "sku": "CODICE-1468",
+      "price": "0,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "22X20"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bsj1kzk07rur5b",
+      "sku": "CODICE-1469",
+      "price": "0,49",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "25X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02btj1kze3tb1nhn",
+      "sku": "CODICE-1470",
+      "price": "0,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "30X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02buj1kzplruzqgr",
+      "sku": "CODICE-1471",
+      "price": "0,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "38X25"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bvj1kzf9tjax1e",
+      "sku": "CODICE-1472",
+      "price": "0,72",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "45X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bwj1kzpog5ou7g",
+      "sku": "CODICE-1473",
+      "price": "0,76",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "51X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bxj1kziu2xvas2",
+      "sku": "CODICE-1474",
+      "price": "0,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "60X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02byj1kz9yta056g",
+      "sku": "CODICE-1475",
+      "price": "0,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "75X30"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    },
+    {
+      "id": "cmqkndayo02bzj1kz5xdsg18h",
+      "sku": "CODICE-1476",
+      "price": "1,53",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "diameter": "100X40"
+      },
+      "familyId": "cmosq6dq400efrjkzmwi4mugl",
+      "createdAt": "2026-06-19T08:08:46.269Z",
+      "updatedAt": "2026-06-19T08:08:46.269Z"
+    }
+  ]
+}

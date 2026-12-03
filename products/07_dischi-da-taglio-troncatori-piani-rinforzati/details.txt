@@ -1,0 +1,30 @@
+======================================================================
+PRODUCT NAME : DISCHI DA TAGLIO. TRONCATORI PIANI RINFORZATI
+SLUG         : dischi-da-taglio-troncatori-piani-rinforzati
+ID           : cmssrphe900e4s0kzu6pwunpb
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : TRONCATORI PIANI RINFORZATI
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-da-taglio-troncatori-piani-rinforzati
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:51:47.024Z
+UPDATED AT   : 2026-08-14T09:51:48.171Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (5 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1519 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 115X1X22]
+002. SKU: CODICE-1520 | Price: 0,95 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 125X1X22]
+003. SKU: CODICE-1521 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 115X1,6X22]
+004. SKU: CODICE-1522 | Price: 0,95 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 125X1,6X22]
+005. SKU: CODICE-1523 | Price: 2,36 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 230X2X22]

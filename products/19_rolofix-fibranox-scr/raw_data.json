@@ -1,0 +1,250 @@
+{
+  "id": "gq3bvsptf5mn93p3ep",
+  "slug": "rolofix-fibranox-scr",
+  "name": "DISCHI VELCRATI IN CARTA PERSO E",
+  "brand": "Abrasivi Lombarda",
+  "material": "PARTIRE DA",
+  "description": "I dischi velcrati in carta peso E sono abrasivi progettati per lavori più gravosi e intensivi.",
+  "image": "/api/uploads/products/prod-1777994884797-03371cc3-3f57-4d04-898f-fd1f6a01bdd9.png",
+  "categoryId": "3863f285-9692-460d-8e65-54bf4e43a863",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.090Z",
+  "updatedAt": "2026-05-05T15:29:07.510Z",
+  "category": {
+    "id": "3863f285-9692-460d-8e65-54bf4e43a863",
+    "slug": "discs",
+    "name": "DISCHI VELCRATI",
+    "description": "Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.",
+    "image": "/api/uploads/categories/cat-1777993523484-02d8087d-d3d6-46bd-9202-4c4f0fedcb55.png",
+    "order": 3,
+    "createdAt": "2026-03-27T12:46:48.738Z",
+    "updatedAt": "2026-07-06T10:29:38.376Z"
+  },
+  "variants": [
+    {
+      "id": "cmossa9q101jcrjkzravninz1",
+      "sku": "CODICE-073",
+      "price": "0,57€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "25"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jdrjkz5550wyfj",
+      "sku": "CODICE-074",
+      "price": "0,64€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "38"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jerjkzvsm5rddn",
+      "sku": "CODICE-075",
+      "price": "0,95€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "50"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jfrjkz48i0zd0d",
+      "sku": "CODICE-076",
+      "price": "1,43€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "75"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jgrjkzw7e61ur8",
+      "sku": "CODICE-077",
+      "price": "0,57€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "25"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jhrjkzvwnurizs",
+      "sku": "CODICE-078",
+      "price": "0,64€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "38"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jirjkzprx7mcuv",
+      "sku": "CODICE-079",
+      "price": "0,95€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "50"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jjrjkz3598pj3h",
+      "sku": "CODICE-080",
+      "price": "1,43€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "75"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j4rjkzs0zbi26r",
+      "sku": "CODICE-081",
+      "price": "0,57€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "25"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j5rjkzukzy4l7e",
+      "sku": "CODICE-082",
+      "price": "0,64€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "38"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j6rjkzvfeaerjk",
+      "sku": "CODICE-083",
+      "price": "0,95€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "50"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j7rjkz3giwwcy0",
+      "sku": "CODICE-084",
+      "price": "1,43€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "75"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j8rjkzrg7inywy",
+      "sku": "CODICE-085",
+      "price": "0,57€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "25"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101j9rjkzspei293w",
+      "sku": "CODICE-086",
+      "price": "0,64€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "38"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jarjkz9tmbo48w",
+      "sku": "CODICE-087",
+      "price": "0,95€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "50"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    },
+    {
+      "id": "cmossa9q101jbrjkzri0328ev",
+      "sku": "CODICE-088",
+      "price": "1,43€",
+      "unit": "PCS",
+      "pcsPerBox": null,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "75"
+      },
+      "familyId": "gq3bvsptf5mn93p3ep",
+      "createdAt": "2026-05-05T15:29:07.510Z",
+      "updatedAt": "2026-05-05T15:29:07.510Z"
+    }
+  ]
+}

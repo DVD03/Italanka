@@ -1,0 +1,40 @@
+{
+  "id": "cmov6ostc025lrjkzxmic9gs8",
+  "slug": "partire",
+  "name": "CUBITRON 982C",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "ABC",
+  "description": "Offerte speciali Abrasivi Lombarda\nUna selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.",
+  "image": "/api/uploads/products/prod-1778139893134-7d83980e-108f-445d-83c1-af04e9713d3e.png",
+  "categoryId": "cmov6kkg1025jrjkzakk6a173",
+  "specs": {},
+  "promotion": true,
+  "createdAt": "2026-05-07T07:47:52.416Z",
+  "updatedAt": "2026-05-07T07:47:52.416Z",
+  "category": {
+    "id": "cmov6kkg1025jrjkzakk6a173",
+    "slug": "url",
+    "name": "ABRASIVI LOMBARDA PROMO",
+    "description": "Offerte speciali Abrasivi Lombarda\nUna selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.",
+    "image": "/api/uploads/categories/cat-1778139865549-7d83980e-108f-445d-83c1-af04e9713d3e.png",
+    "order": 4,
+    "createdAt": "2026-05-07T07:44:34.945Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmov6oste025mrjkz82g6xr7o",
+      "sku": "PROMO-0002",
+      "price": "1.55",
+      "unit": "BOX",
+      "pcsPerBox": 25,
+      "specs": {
+        "grit": "36",
+        "diameter": "125"
+      },
+      "familyId": "cmov6ostc025lrjkzxmic9gs8",
+      "createdAt": "2026-05-07T07:47:52.416Z",
+      "updatedAt": "2026-05-07T07:47:52.416Z"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "cmsss668900f4s0kz4rnb5u22",
+  "slug": "paste-abrasivi",
+  "name": "PASTE ABRASIVI",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "PASTE PER LUCIDATURA",
+  "description": "PASTE PER LUCIDATURA",
+  "image": "",
+  "categoryId": "30a3559a-6392-41df-a900-a4b6f37d35ed",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T10:04:45.702Z",
+  "updatedAt": "2026-08-14T10:04:46.812Z",
+  "category": {
+    "id": "30a3559a-6392-41df-a900-a4b6f37d35ed",
+    "slug": "polishing",
+    "name": "PRODOTTI PER LA LUCIDATURA ",
+    "description": "Paste abrasive e dischi in cotone/sisal per finitura a specchio.",
+    "image": "/api/uploads/categories/cat-1777990109568-8049cce7-e6ba-4b5f-a5ed-61dcf6772096.png",
+    "order": 4,
+    "createdAt": "2026-03-27T12:46:48.785Z",
+    "updatedAt": "2026-05-08T20:14:19.850Z"
+  },
+  "variants": [
+    {
+      "id": "cmsss673500fbs0kzmo2lo8sy",
+      "sku": "CODICE-1545",
+      "price": "6,27",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "BIANCA",
+        "diameter": "750GR"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    },
+    {
+      "id": "cmsss673500fcs0kzs6ofv5ls",
+      "sku": "CODICE-1546",
+      "price": "8,06",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "ROSA",
+        "diameter": "950GR"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    },
+    {
+      "id": "cmsss673500fds0kzawlfszin",
+      "sku": "CODICE-1547",
+      "price": "7,10",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "GIALLA",
+        "diameter": "740GR"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    },
+    {
+      "id": "cmsss673500fes0kzj4w7ycd8",
+      "sku": "CODICE-1548",
+      "price": "8,28",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "AZZURA",
+        "diameter": "1KG"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    },
+    {
+      "id": "cmsss673500ffs0kzcq9f23la",
+      "sku": "CODICE-1549",
+      "price": "6,77",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "VERDE",
+        "diameter": "860GR"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    },
+    {
+      "id": "cmsss673500fgs0kzhqty6wn6",
+      "sku": "CODICE-1550",
+      "price": "13,48",
+      "unit": "BOX",
+      "pcsPerBox": 1,
+      "specs": {
+        "grit": "VERDE SCURO",
+        "diameter": "900GR"
+      },
+      "familyId": "cmsss668900f4s0kz4rnb5u22",
+      "createdAt": "2026-08-14T10:04:46.812Z",
+      "updatedAt": "2026-08-14T10:04:46.812Z"
+    }
+  ]
+}

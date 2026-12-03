@@ -1,0 +1,75 @@
+======================================================================
+PRODUCT NAME : DISCHI VELCRATI IN CARTA PESO C
+SLUG         : vcs-carburo-silicio
+ID           : oswsft7uqnmn93p3ez
+BRAND        : Abrasivi Lombarda
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/vcs-carburo-silicio
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.099Z
+UPDATED AT   : 2026-05-05T15:41:25.007Z
+======================================================================
+
+DESCRIPTION:
+Carta peso C” indica una carta di supporto rigida e resistente, adatta a lavorazioni medio–pesanti.
+Sono usati per levigatura, sgrossatura o finitura di superfici in legno, metallo, vernice o plastica.
+Il velcro garantisce aderenza sicura e sostituzione veloce del disco senza danneggiare il supporto.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (48 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-089 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P40, diameter: 75]
+002. SKU: CODICE-090 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P40, diameter: 115]
+003. SKU: CODICE-091 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P40, diameter: 125]
+004. SKU: CODICE-092 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P40, diameter: 150]
+005. SKU: CODICE-093 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P50, diameter: 75]
+006. SKU: CODICE-094 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P50, diameter: 115]
+007. SKU: CODICE-095 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P50, diameter: 125]
+008. SKU: CODICE-096 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P50, diameter: 150]
+009. SKU: CODICE-097 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P60, diameter: 75]
+010. SKU: CODICE-098 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P60, diameter: 115]
+011. SKU: CODICE-099 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P60, diameter: 125]
+012. SKU: CODICE-100 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P60, diameter: 150]
+013. SKU: CODICE-101 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P80, diameter: 75]
+014. SKU: CODICE-102 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P80, diameter: 115]
+015. SKU: CODICE-103 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P80, diameter: 125]
+016. SKU: CODICE-104 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P80, diameter: 150]
+017. SKU: CODICE-105 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P100, diameter: 75]
+018. SKU: CODICE-106 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P100, diameter: 115]
+019. SKU: CODICE-107 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P100, diameter: 125]
+020. SKU: CODICE-108 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P100, diameter: 150]
+021. SKU: CODICE-109 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P120, diameter: 75]
+022. SKU: CODICE-110 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P120, diameter: 115]
+023. SKU: CODICE-111 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P120, diameter: 125]
+024. SKU: CODICE-112 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P120, diameter: 150]
+025. SKU: CODICE-113 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P150, diameter: 75]
+026. SKU: CODICE-114 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P150, diameter: 115]
+027. SKU: CODICE-115 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P150, diameter: 125]
+028. SKU: CODICE-116 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P150, diameter: 150]
+029. SKU: CODICE-117 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P180, diameter: 75]
+030. SKU: CODICE-118 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P180, diameter: 115]
+031. SKU: CODICE-119 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P180, diameter: 125]
+032. SKU: CODICE-120 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P180, diameter: 150]
+033. SKU: CODICE-121 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P220, diameter: 75]
+034. SKU: CODICE-122 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P220, diameter: 115]
+035. SKU: CODICE-123 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P220, diameter: 125]
+036. SKU: CODICE-124 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P220, diameter: 150]
+037. SKU: CODICE-125 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P240, diameter: 75]
+038. SKU: CODICE-126 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P240, diameter: 115]
+039. SKU: CODICE-127 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P240, diameter: 125]
+040. SKU: CODICE-128 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P240, diameter: 150]
+041. SKU: CODICE-129 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P320, diameter: 75]
+042. SKU: CODICE-130 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P320, diameter: 115]
+043. SKU: CODICE-131 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P320, diameter: 125]
+044. SKU: CODICE-132 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P320, diameter: 150]
+045. SKU: CODICE-133 | Price: 0,30€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P400, diameter: 75]
+046. SKU: CODICE-134 | Price: 0,32€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P400, diameter: 115]
+047. SKU: CODICE-135 | Price: 0,31€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P400, diameter: 125]
+048. SKU: CODICE-136 | Price: 0,39€ | Unit: PCS | Pcs/Box: None | Specs: [grit: P400, diameter: 150]

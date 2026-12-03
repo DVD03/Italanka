@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : RUOTA LAMELLARI TNT PROFESSIONAL
+SLUG         : ruota-lamellari-tnt-professional
+ID           : cmssuezud00k8s0kzodavo0b7
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : RUOTA LAMELLARI TESSUTO NON TESSUTO 
+CATEGORY     : RUOTA LAMELLARI TNT (ruota-lamellari-tnt)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruota-lamellari-tnt-professional
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T11:07:36.564Z
+UPDATED AT   : 2026-08-14T11:10:23.851Z
+======================================================================
+
+DESCRIPTION:
+RUOTA LAMELLARI TNT
+
+CATEGORY DESCRIPTION:
+RUOTA LAMELLARI TESSUTO NON TESSUTO
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-875 | Price: 14,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: COARSE, hole: 19, diameter: 110X100]
+002. SKU: CODICE-876 | Price: 15,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: MEDIUM, hole: 19, diameter: 110X100]
+003. SKU: CODICE-877 | Price: 16,00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: FINE, hole: 19, diameter: 110X100]
+004. SKU: CODICE-878 | Price: 17,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SU/FINE, hole: 19, diameter: 110X100]

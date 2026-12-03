@@ -1,0 +1,45 @@
+======================================================================
+PRODUCT NAME : RUOTE LAMELLARI CON FORO AL CORINDONE
+SLUG         : ruote-lamellari-con-foro-al-corindone
+ID           : cmostypa801zmrjkzva1sf1ra
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : RUOTE LAMELLARI CON FORO (wheels)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruote-lamellari-con-foro-al-corindone
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T16:16:07.039Z
+UPDATED AT   : 2026-10-02T13:52:10.547Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (20 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-797 | Price: 18,60 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 19, diameter: 100X100]
+002. SKU: CODICE-798 | Price: 21,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 19, diameter: 100X100]
+003. SKU: CODICE-799 | Price: 12,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 19, diameter: 100X50]
+004. SKU: CODICE-800 | Price: 26,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 19, diameter: 100X50]
+005. SKU: CODICE-803 | Price: 20,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 19, diameter: 100X100]
+006. SKU: CODICE-804 | Price: 21,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 19, diameter: 100X100]
+007. SKU: CODICE-805 | Price: 13,45 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 19, diameter: 100X50]
+008. SKU: CODICE-806 | Price: 26,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 19, diameter: 100X50]
+009. SKU: CODICE-809 | Price: 22,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 19, diameter: 100X100]
+010. SKU: CODICE-810 | Price: 21,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 19, diameter: 100X100]
+011. SKU: CODICE-811 | Price: 14,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 19, diameter: 100X50]
+012. SKU: CODICE-812 | Price: 26,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 19, diameter: 100X50]
+013. SKU: CODICE-815 | Price: 23,98 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 19, diameter: 100X100]
+014. SKU: CODICE-816 | Price: 21,83 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 19, diameter: 100X100]
+015. SKU: CODICE-817 | Price: 24,88 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 19, diameter: 100X50]
+016. SKU: CODICE-818 | Price: 26,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 19, diameter: 100X50]
+017. SKU: CODICE-821 | Price: 25,14 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 19, diameter: 100X100]
+018. SKU: CODICE-822 | Price: 22,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 19, diameter: 100X100]
+019. SKU: CODICE-823 | Price: 24,95 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 19, diameter: 100X50]
+020. SKU: CODICE-824 | Price: 26,45 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 19, diameter: 100X50]

@@ -1,0 +1,362 @@
+{
+  "id": "cmosukjyj020prjkz0zsxazv9",
+  "slug": "ruote-lamellari-con-perno-allo-zirconio",
+  "name": "RUOTE LAMELLARI CON PERNO ALLO ZIRCONIO",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "",
+  "description": "Le ruote a lamelle sono progettate per offrire massime prestazioni su macchine portatili e fisse, garantendo una smerigliatura efficace su superfici piane e concave. Ideali per la lavorazione di ferro, acciaio inox e metalli non ferrosi, assicurano asportazione rapida, finitura uniforme e controllo totale anche nelle applicazioni più impegnative.",
+  "image": "/api/uploads/products/prod-1777998733518-f242e943-bb0c-4168-870d-76ae008ee161.png",
+  "categoryId": "cmosu7rdh01zqrjkzxhso5bij",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-05-05T16:33:06.570Z",
+  "updatedAt": "2026-07-17T12:28:01.662Z",
+  "category": {
+    "id": "cmosu7rdh01zqrjkzxhso5bij",
+    "slug": "partire",
+    "name": "RUOTE LAMELLARI CON PERNO",
+    "description": "La ruota lamellare con perno è un abrasivo versatile ideale per lavori di finitura e precisione.",
+    "image": "/api/uploads/categories/cat-1777998136416-935ad468-2656-4cac-9461-7e69bca04302.png",
+    "order": 2,
+    "createdAt": "2026-05-05T16:23:09.653Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmrowyk8w00976lkzxt3sxldd",
+      "sku": "CODICE-0604",
+      "price": "2,26",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "20X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00986lkzna3xetny",
+      "sku": "CODICE-0605",
+      "price": "2,29",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "30X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00996lkza4njqvv5",
+      "sku": "CODICE-0606",
+      "price": "2,31",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "30X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w009a6lkz54324v0g",
+      "sku": "CODICE-0607",
+      "price": "2,52",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "40X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w009b6lkzs7cwrwdp",
+      "sku": "CODICE-0608",
+      "price": "3,10",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "50X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w009c6lkzdhausmfr",
+      "sku": "CODICE-0609",
+      "price": "3,13",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "50X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w009d6lkz15zfgxro",
+      "sku": "CODICE-0610",
+      "price": "3,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "60X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w009e6lkzecr6merm",
+      "sku": "CODICE-0611",
+      "price": "5,25",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "80X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008z6lkzlngflyp5",
+      "sku": "CODICE-0612",
+      "price": "2,26",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "20X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00906lkz96v9o58i",
+      "sku": "CODICE-0613",
+      "price": "2,29",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "30X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00916lkzflzrvjw6",
+      "sku": "CODICE-0614",
+      "price": "2,31",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "30X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00926lkzq4t1y2s6",
+      "sku": "CODICE-0615",
+      "price": "2,52",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "40X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00936lkzqgdm9ebi",
+      "sku": "CODICE-0616",
+      "price": "3,10",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "50X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00946lkzk9vcxvam",
+      "sku": "CODICE-0617",
+      "price": "3,13",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "50X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00956lkzszisljck",
+      "sku": "CODICE-0618",
+      "price": "3,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "60X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w00966lkzjm43z907",
+      "sku": "CODICE-0619",
+      "price": "5,25",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "80X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008r6lkzckti60az",
+      "sku": "CODICE-0620",
+      "price": "2,26",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "20X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008s6lkzemwy2au4",
+      "sku": "CODICE-0621",
+      "price": "2,29",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "30X15X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008t6lkz7ynv2o4o",
+      "sku": "CODICE-0622",
+      "price": "2,31",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "30X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008u6lkz1ckof3xf",
+      "sku": "CODICE-0623",
+      "price": "2,52",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "40X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008v6lkzadzfalni",
+      "sku": "CODICE-0624",
+      "price": "3,10",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "50X20X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008w6lkzzsv5gwp0",
+      "sku": "CODICE-0625",
+      "price": "3,13",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "50X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008x6lkzmq22rw7f",
+      "sku": "CODICE-0626",
+      "price": "3,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "60X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    },
+    {
+      "id": "cmrowyk8w008y6lkztswag9g8",
+      "sku": "CODICE-0627",
+      "price": "5,25",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "80X30X6"
+      },
+      "familyId": "cmosukjyj020prjkz0zsxazv9",
+      "createdAt": "2026-07-17T12:28:01.662Z",
+      "updatedAt": "2026-07-17T12:28:01.662Z"
+    }
+  ]
+}

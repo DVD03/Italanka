@@ -7,6 +7,7 @@ import { ArrowLeft, Plus, Save, Trash2 } from "lucide-react";
 import { Category, Product, ProductSku, ProductVisualVariant } from "@/types";
 import { useApp } from "@/context/AppProviders";
 import { AbrasiveSvgRender } from "@/components/visuals/AbrasiveSvgRender";
+import { ImageUploadField } from "@/components/admin/ImageUploadField";
 
 const VISUAL_VARIANTS: { value: ProductVisualVariant; label: string }[] = [
   { value: "flap-disc", label: "Flap Disc (Conical / Flat)" },
@@ -404,18 +405,12 @@ export function ProductEditorForm({ productId }: { productId?: string }) {
             </select>
           </div>
 
-          <div>
-            <label className="mb-1 block text-[11px] font-black uppercase">
-              Custom Photo URL (Optional Override)
-            </label>
-            <input
-              type="url"
-              value={imageUrl}
-              onChange={(e) => setImageUrl(e.target.value)}
-              placeholder="https://images.unsplash.com/..."
-              className="w-full rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-2.5 text-xs focus:border-red-600 focus:outline-none"
-            />
-          </div>
+          <ImageUploadField
+            label="Product Photo (Upload to Cloudinary or Paste URL)"
+            value={imageUrl}
+            onChange={setImageUrl}
+            folder="italanka/products"
+          />
 
           <div className="space-y-3 pt-2">
             <label className="flex items-center justify-between rounded-2xl border border-[var(--border-subtle)] p-3.5 cursor-pointer">

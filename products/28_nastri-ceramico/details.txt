@@ -1,0 +1,49 @@
+======================================================================
+PRODUCT NAME : NASTRI ABRASIVI AL CORINDONE
+SLUG         : nastri-ceramico
+ID           : kqii9ou3wmn93p3l3
+BRAND        : Abrasivi Lombarda
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : Nastri Abrasivi (belts)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/nastri-ceramico
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.320Z
+UPDATED AT   : 2026-10-02T13:54:44.698Z
+======================================================================
+
+DESCRIPTION:
+I nastrini al corindone 330×10 sono abrasivi stretti e versatili, ideali per lavorazioni di precisione e finitura.
+
+CATEGORY DESCRIPTION:
+I nastri abrasivi sono disponibili a magazzino nelle misure standard indicate nel sito e si possono fare a richiesta nelle misure utili al cliente. Possono essere al corindone, allo zirconio, in Trizact™ e in Scotch-Brite™.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (24 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0879 | Price: 0,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 330X10]
+002. SKU: CODICE-0880 | Price: 0,44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 457X13]
+003. SKU: CODICE-0881 | Price: 0,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 520X19]
+004. SKU: CODICE-0885 | Price: 0,34 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 330X10]
+005. SKU: CODICE-0886 | Price: 0,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 457X13]
+006. SKU: CODICE-0887 | Price: 0,54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 520X19]
+007. SKU: CODICE-0891 | Price: 0,34 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 330X10]
+008. SKU: CODICE-0892 | Price: 0,42 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 457X13]
+009. SKU: CODICE-0893 | Price: 0,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 520X19]
+010. SKU: CODICE-0897 | Price: 0,33 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 330X10]
+011. SKU: CODICE-0898 | Price: 0,41 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 457X13]
+012. SKU: CODICE-0899 | Price: 0,52 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 520X19]
+013. SKU: CODICE-0903 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 330X10]
+014. SKU: CODICE-0904 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 457X13]
+015. SKU: CODICE-0905 | Price: 0,51 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 520X19]
+016. SKU: CODICE-0909 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 330X10]
+017. SKU: CODICE-0910 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 457X13]
+018. SKU: CODICE-0911 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 520X19]
+019. SKU: CODICE-0915 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 330X10]
+020. SKU: CODICE-0916 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 457X13]
+021. SKU: CODICE-0917 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 520X19]
+022. SKU: CODICE-0922 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, diameter: 330X10]
+023. SKU: CODICE-0923 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, diameter: 457X13]
+024. SKU: CODICE-0924 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, diameter: 520X19]

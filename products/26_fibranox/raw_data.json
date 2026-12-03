@@ -1,0 +1,250 @@
+{
+  "id": "cmosop1zc000irjkzijmimqba",
+  "slug": "fibranox",
+  "name": "FIBRANOX",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "PARTIRE DA",
+  "description": "",
+  "image": "/api/uploads/products/88b8ce6a-1ce6-4e9e-84bb-9d68a4a7ad41.png",
+  "categoryId": "cmosizt7e00mt0xkz34vx2xvm",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-05-05T13:48:38.855Z",
+  "updatedAt": "2026-10-02T13:57:17.781Z",
+  "category": {
+    "id": "cmosizt7e00mt0xkz34vx2xvm",
+    "slug": "abc",
+    "name": "ROLOFIX",
+    "description": "Disco Rolofix ad alte prestazioni, ideale per operazioni rapide di levigatura, pulizia e finitura. Facile da montare grazie al sistema a innesto rapido, garantisce precisione, resistenza e ottimi risultati su diversi materiali.",
+    "image": "/api/uploads/categories/cat-1777979338665-chatgpt-image-5-mag-2026-11-03-29.png",
+    "order": 1,
+    "createdAt": "2026-05-05T11:09:03.002Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmur11ydx0096l1cnpluk2fga",
+      "sku": "CODICE-0073",
+      "price": "0,57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "25"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0092l1cng2l225nx",
+      "sku": "CODICE-0074",
+      "price": "0.64",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "38"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008yl1cnijb47xzd",
+      "sku": "CODICE-0075",
+      "price": "0.95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "50"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008ul1cnr4dbm1po",
+      "sku": "CODICE-0076",
+      "price": "1,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "COARSE",
+        "diameter": "75"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0095l1cno5suvifz",
+      "sku": "CODICE-0077",
+      "price": "0.57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "25"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0091l1cnzfu7aczd",
+      "sku": "CODICE-0078",
+      "price": "0.64",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "38"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008xl1cntz80chqm",
+      "sku": "CODICE-0079",
+      "price": "0.95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "50"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008tl1cna9ojl3wm",
+      "sku": "CODICE-0080",
+      "price": "1,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "MEDIUM",
+        "diameter": "75"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0094l1cn8r640yj5",
+      "sku": "CODICE-0081",
+      "price": "0,57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "25"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0090l1cnlousy1ki",
+      "sku": "CODICE-0082",
+      "price": "0.64",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "38"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008wl1cn9patw857",
+      "sku": "CODICE-0083",
+      "price": "0.95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "50"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008sl1cnejkl5pqf",
+      "sku": "CODICE-0084",
+      "price": "1,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "FINE",
+        "diameter": "75"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx0093l1cnw7eb5cj7",
+      "sku": "CODICE-0085",
+      "price": "0,57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "25"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008zl1cnyk6zx1gk",
+      "sku": "CODICE-0086",
+      "price": "0,64",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "38"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008vl1cnp5r7c274",
+      "sku": "CODICE-0087",
+      "price": "0,95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "50"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    },
+    {
+      "id": "cmur11ydx008rl1cnk2ggjkyz",
+      "sku": "CODICE-0088",
+      "price": "1,43",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "V/FINE",
+        "diameter": "75"
+      },
+      "familyId": "cmosop1zc000irjkzijmimqba",
+      "createdAt": "2026-10-02T13:57:17.781Z",
+      "updatedAt": "2026-10-02T13:57:17.781Z"
+    }
+  ]
+}

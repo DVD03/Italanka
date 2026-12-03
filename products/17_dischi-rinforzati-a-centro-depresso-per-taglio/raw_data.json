@@ -1,0 +1,91 @@
+{
+  "id": "cmssrz5ok00eos0kzbjw8smqf",
+  "slug": "dischi-rinforzati-a-centro-depresso-per-taglio",
+  "name": "DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO",
+  "description": "DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO",
+  "image": "",
+  "categoryId": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T09:59:18.403Z",
+  "updatedAt": "2026-08-14T09:59:40.236Z",
+  "category": {
+    "id": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+    "slug": "cutting",
+    "name": "TAGLIO E SBAVO",
+    "description": "I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.",
+    "image": "/api/uploads/categories/cat-1777977161221-41f2fa86-6559-4288-8021-4c96fefc5b03.png",
+    "order": 6,
+    "createdAt": "2026-03-27T12:46:48.781Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmssrzmj400ezs0kzodj463ml",
+      "sku": "CODICE-1528",
+      "price": "0,97",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "115X3,2X22"
+      },
+      "familyId": "cmssrz5ok00eos0kzbjw8smqf",
+      "createdAt": "2026-08-14T09:59:40.236Z",
+      "updatedAt": "2026-08-14T09:59:40.236Z"
+    },
+    {
+      "id": "cmssrzmj400f0s0kz21nj9ti5",
+      "sku": "CODICE-1529",
+      "price": "1,08",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "125X3,2X22"
+      },
+      "familyId": "cmssrz5ok00eos0kzbjw8smqf",
+      "createdAt": "2026-08-14T09:59:40.236Z",
+      "updatedAt": "2026-08-14T09:59:40.236Z"
+    },
+    {
+      "id": "cmssrzmj400f1s0kz3chiy9ka",
+      "sku": "CODICE-1530",
+      "price": "1,94",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "150X3,2X22"
+      },
+      "familyId": "cmssrz5ok00eos0kzbjw8smqf",
+      "createdAt": "2026-08-14T09:59:40.236Z",
+      "updatedAt": "2026-08-14T09:59:40.236Z"
+    },
+    {
+      "id": "cmssrzmj400f2s0kzjhphh82o",
+      "sku": "CODICE-1531",
+      "price": "2,04",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "180X3,2X22"
+      },
+      "familyId": "cmssrz5ok00eos0kzbjw8smqf",
+      "createdAt": "2026-08-14T09:59:40.236Z",
+      "updatedAt": "2026-08-14T09:59:40.236Z"
+    },
+    {
+      "id": "cmssrzmj400f3s0kzu0yf4wkz",
+      "sku": "CODICE-1532",
+      "price": "2,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "230X3,2X22"
+      },
+      "familyId": "cmssrz5ok00eos0kzbjw8smqf",
+      "createdAt": "2026-08-14T09:59:40.236Z",
+      "updatedAt": "2026-08-14T09:59:40.236Z"
+    }
+  ]
+}

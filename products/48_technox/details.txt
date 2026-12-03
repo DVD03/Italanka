@@ -1,0 +1,57 @@
+======================================================================
+PRODUCT NAME : TECHNOX
+SLUG         : technox
+ID           : cmoso5jwr0000rjkzwxab09t6
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : ROLOFIX (abc)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/technox
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T13:33:28.969Z
+UPDATED AT   : 2026-10-02T13:56:36.569Z
+======================================================================
+
+DESCRIPTION:
+BORA 7
+
+CATEGORY DESCRIPTION:
+Disco Rolofix ad alte prestazioni, ideale per operazioni rapide di levigatura, pulizia e finitura. Facile da montare grazie al sistema a innesto rapido, garantisce precisione, resistenza e ottimi risultati su diversi materiali.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (32 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0021 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 25]
+002. SKU: CODICE-0022 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 38]
+003. SKU: CODICE-0023 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 50]
+004. SKU: CODICE-0024 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 75]
+005. SKU: CODICE-0025 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 25]
+006. SKU: CODICE-0026 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 38]
+007. SKU: CODICE-0027 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 50]
+008. SKU: CODICE-0028 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 75]
+009. SKU: CODICE-0029 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 25]
+010. SKU: CODICE-0030 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 38]
+011. SKU: CODICE-0031 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 50]
+012. SKU: CODICE-0032 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 75]
+013. SKU: CODICE-0033 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 25]
+014. SKU: CODICE-0034 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 38]
+015. SKU: CODICE-0035 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 50]
+016. SKU: CODICE-0036 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 75]
+017. SKU: CODICE-0037 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 25]
+018. SKU: CODICE-0038 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 38]
+019. SKU: CODICE-0039 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 50]
+020. SKU: CODICE-0040 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 75]
+021. SKU: CODICE-0041 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 25]
+022. SKU: CODICE-0042 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 38]
+023. SKU: CODICE-0043 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 50]
+024. SKU: CODICE-0044 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 75]
+025. SKU: CODICE-0045 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 25]
+026. SKU: CODICE-0046 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 38]
+027. SKU: CODICE-0047 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 50]
+028. SKU: CODICE-0048 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, diameter: 75]
+029. SKU: CODICE-0049 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 25]
+030. SKU: CODICE-0050 | Price: 0,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 38]
+031. SKU: CODICE-0051 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 50]
+032. SKU: CODICE-0052 | Price: 1,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 75]

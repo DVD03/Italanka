@@ -1,0 +1,60 @@
+======================================================================
+PRODUCT NAME : RUOTA LAMELLARI A FLANGIA  AL ZIRCONIO
+SLUG         : ruota-lamellari-a-flangia-al-zirconio
+ID           : cmswxzyz100w3s0kzrm8kr0fr
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : RUOTA LAMELLARI A FLANGIA  AL ZIRCONIO
+CATEGORY     : RUOTA LAMELLARI A FLANGIA (ruota-lamellari-a-flangia)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruota-lamellari-a-flangia-al-zirconio
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-17T07:58:58.763Z
+UPDATED AT   : 2026-08-17T08:08:16.813Z
+======================================================================
+
+DESCRIPTION:
+RUOTA LAMELLARI A FLANGIA  AL ZIRCONIO
+
+CATEGORY DESCRIPTION:
+RUOTA LAMELLARI A FLANGIA
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (35 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1000 | Price: 66,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: 100/110, diameter: 300X50]
+002. SKU: CODICE-1001 | Price: 22,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 54, diameter: 165X30]
+003. SKU: CODICE-1002 | Price: 37,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 54, diameter: 200X50]
+004. SKU: CODICE-1003 | Price: 43,58 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 250X30]
+005. SKU: CODICE-1004 | Price: 59,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 250X30]
+006. SKU: CODICE-1005 | Price: 73,85 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 300X50]
+007. SKU: CODICE-1006 | Price: 22,94 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 54, diameter: 165X30]
+008. SKU: CODICE-1007 | Price: 39,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 54, diameter: 200X50]
+009. SKU: CODICE-1008 | Price: 47,33 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 250X30]
+010. SKU: CODICE-1009 | Price: 63,78 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 250X30]
+011. SKU: CODICE-1010 | Price: 81,28 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 300X50]
+012. SKU: CODICE-1011 | Price: 24,06 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 54, diameter: 165X30]
+013. SKU: CODICE-1012 | Price: 40,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 54, diameter: 200X50]
+014. SKU: CODICE-1013 | Price: 48,00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 250X30]
+015. SKU: CODICE-1014 | Price: 67,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 250X30]
+016. SKU: CODICE-1015 | Price: 89,49 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 300X50]
+017. SKU: CODICE-1016 | Price: 24,84 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 54, diameter: 165X30]
+018. SKU: CODICE-1017 | Price: 43,08 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 54, diameter: 200X50]
+019. SKU: CODICE-1018 | Price: 49,46 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 100/110, diameter: 250X30]
+020. SKU: CODICE-1019 | Price: 70,06 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 100/110, diameter: 250X30]
+021. SKU: CODICE-1020 | Price: 92,28 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100, hole: 100/110, diameter: 300X50]
+022. SKU: CODICE-1021 | Price: 26,17 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 54, diameter: 165X30]
+023. SKU: CODICE-1022 | Price: 44,46 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 54, diameter: 200X50]
+024. SKU: CODICE-1023 | Price: 52,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 250X30]
+025. SKU: CODICE-1024 | Price: 74,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 250X30]
+026. SKU: CODICE-1025 | Price: 96,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 300X50]
+027. SKU: CODICE-1026 | Price: 26,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 54, diameter: 165X30]
+028. SKU: CODICE-1027 | Price: 48,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 54, diameter: 200X50]
+029. SKU: CODICE-1028 | Price: 64,33 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 250X30]
+030. SKU: CODICE-1029 | Price: 76,34 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 250X30]
+031. SKU: CODICE-1030 | Price: 103,03 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 300X50]
+032. SKU: CODICE-996 | Price: 21,11 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: 54, diameter: 165X30]
+033. SKU: CODICE-997 | Price: 33,58 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: 54, diameter: 200X50]
+034. SKU: CODICE-998 | Price: 39,33 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: 100/110, diameter: 250X30]
+035. SKU: CODICE-999 | Price: 53,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, hole: 100/110, diameter: 250X30]

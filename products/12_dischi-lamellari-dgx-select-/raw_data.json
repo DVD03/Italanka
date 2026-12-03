@@ -1,0 +1,82 @@
+{
+  "id": "cmssq53ca008es0kz18753kwg",
+  "slug": "dischi-lamellari-dgx-select-",
+  "name": "DISCHI LAMELLARI. DGX SELECT ",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "BILAMELLA  SUPPORTO IN PLASTICA",
+  "description": "DISCHI LAMELLARI. DGX SELECT  BILAMELLA  SUPPORTO IN PLASTICA",
+  "image": "",
+  "categoryId": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T09:07:56.073Z",
+  "updatedAt": "2026-08-14T09:07:57.282Z",
+  "category": {
+    "id": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+    "slug": "cutting",
+    "name": "TAGLIO E SBAVO",
+    "description": "I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.",
+    "image": "/api/uploads/categories/cat-1777977161221-41f2fa86-6559-4288-8021-4c96fefc5b03.png",
+    "order": 6,
+    "createdAt": "2026-03-27T12:46:48.781Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmssq54a0008js0kz1vpcshl2",
+      "sku": "CODICE-1541",
+      "price": "3,23",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "115"
+      },
+      "familyId": "cmssq53ca008es0kz18753kwg",
+      "createdAt": "2026-08-14T09:07:57.282Z",
+      "updatedAt": "2026-08-14T09:07:57.282Z"
+    },
+    {
+      "id": "cmssq54a0008ks0kznm3m2je7",
+      "sku": "CODICE-1542",
+      "price": "3,23",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "115"
+      },
+      "familyId": "cmssq53ca008es0kz18753kwg",
+      "createdAt": "2026-08-14T09:07:57.282Z",
+      "updatedAt": "2026-08-14T09:07:57.282Z"
+    },
+    {
+      "id": "cmssq54a0008ls0kzu972a2tg",
+      "sku": "CODICE-1543",
+      "price": "3,23",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "115"
+      },
+      "familyId": "cmssq53ca008es0kz18753kwg",
+      "createdAt": "2026-08-14T09:07:57.282Z",
+      "updatedAt": "2026-08-14T09:07:57.282Z"
+    },
+    {
+      "id": "cmssq54a0008ms0kzdwwp8wch",
+      "sku": "CODICE-1544",
+      "price": "3,23",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "115"
+      },
+      "familyId": "cmssq53ca008es0kz18753kwg",
+      "createdAt": "2026-08-14T09:07:57.282Z",
+      "updatedAt": "2026-08-14T09:07:57.282Z"
+    }
+  ]
+}

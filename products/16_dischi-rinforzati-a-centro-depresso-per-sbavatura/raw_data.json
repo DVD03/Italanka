@@ -1,0 +1,78 @@
+{
+  "id": "cmssrulq900efs0kzassungg0",
+  "slug": "dischi-rinforzati-a-centro-depresso-per-sbavatura",
+  "name": "DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA",
+  "description": "DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA",
+  "image": "",
+  "categoryId": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T09:55:45.921Z",
+  "updatedAt": "2026-08-14T09:55:47.106Z",
+  "category": {
+    "id": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+    "slug": "cutting",
+    "name": "TAGLIO E SBAVO",
+    "description": "I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.",
+    "image": "/api/uploads/categories/cat-1777977161221-41f2fa86-6559-4288-8021-4c96fefc5b03.png",
+    "order": 6,
+    "createdAt": "2026-03-27T12:46:48.781Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmssrumnb00eks0kzmg6rc9uz",
+      "sku": "CODICE-1524",
+      "price": "1,33",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "115X6,4X22"
+      },
+      "familyId": "cmssrulq900efs0kzassungg0",
+      "createdAt": "2026-08-14T09:55:47.106Z",
+      "updatedAt": "2026-08-14T09:55:47.106Z"
+    },
+    {
+      "id": "cmssrumnb00els0kzym4nxjow",
+      "sku": "CODICE-1525",
+      "price": "1,48",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "125X6,4X22"
+      },
+      "familyId": "cmssrulq900efs0kzassungg0",
+      "createdAt": "2026-08-14T09:55:47.106Z",
+      "updatedAt": "2026-08-14T09:55:47.106Z"
+    },
+    {
+      "id": "cmssrumnb00ems0kz58d3agxc",
+      "sku": "CODICE-1526",
+      "price": "2,16",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "150X6,4X22"
+      },
+      "familyId": "cmssrulq900efs0kzassungg0",
+      "createdAt": "2026-08-14T09:55:47.106Z",
+      "updatedAt": "2026-08-14T09:55:47.106Z"
+    },
+    {
+      "id": "cmssrumnb00ens0kzjk7j74al",
+      "sku": "CODICE-15278",
+      "price": "3,64",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "230X6,4X22"
+      },
+      "familyId": "cmssrulq900efs0kzassungg0",
+      "createdAt": "2026-08-14T09:55:47.106Z",
+      "updatedAt": "2026-08-14T09:55:47.106Z"
+    }
+  ]
+}

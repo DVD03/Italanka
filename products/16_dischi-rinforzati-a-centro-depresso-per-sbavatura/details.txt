@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA
+SLUG         : dischi-rinforzati-a-centro-depresso-per-sbavatura
+ID           : cmssrulq900efs0kzassungg0
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-rinforzati-a-centro-depresso-per-sbavatura
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:55:45.921Z
+UPDATED AT   : 2026-08-14T09:55:47.106Z
+======================================================================
+
+DESCRIPTION:
+DISCHI RINFORZATI A CENTRO DEPRESSO PER SBAVATURA
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1524 | Price: 1,33 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 115X6,4X22]
+002. SKU: CODICE-1525 | Price: 1,48 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 125X6,4X22]
+003. SKU: CODICE-1526 | Price: 2,16 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 150X6,4X22]
+004. SKU: CODICE-15278 | Price: 3,64 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 230X6,4X22]

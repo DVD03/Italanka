@@ -1,0 +1,28 @@
+======================================================================
+PRODUCT NAME : CUBITRON 982C
+SLUG         : partire
+ID           : cmov6ostc025lrjkzxmic9gs8
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : ABC
+CATEGORY     : ABRASIVI LOMBARDA PROMO (url)
+PROMOTION    : True
+PRODUCT URL  : https://abrasivilombarda.it/en/products/partire
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-07T07:47:52.416Z
+UPDATED AT   : 2026-05-07T07:47:52.416Z
+======================================================================
+
+DESCRIPTION:
+Offerte speciali Abrasivi Lombarda
+Una selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.
+
+CATEGORY DESCRIPTION:
+Offerte speciali Abrasivi Lombarda
+Una selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: PROMO-0002 | Price: 1.55 | Unit: BOX | Pcs/Box: 25 | Specs: [grit: 36, diameter: 125]

@@ -1,0 +1,138 @@
+{
+  "id": "cmosu3vdq01zorjkz1px9y9bt",
+  "slug": "ruote-lamellari-con-foro-ceramici",
+  "name": "RUOTE LAMELLARI CON FORO CERAMICI",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "",
+  "description": "La ruota lamellare con foro in ceramico è un abrasivo ad alte prestazioni ideale per lavorazioni intensive e professionali.",
+  "image": "/api/uploads/products/e95670bc-249f-45c5-b269-ef3f7b271c85.png",
+  "categoryId": "dc648284-9212-4422-8f67-5e9aa536fdde",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-05-05T16:20:08.221Z",
+  "updatedAt": "2026-10-02T13:51:35.317Z",
+  "category": {
+    "id": "dc648284-9212-4422-8f67-5e9aa536fdde",
+    "slug": "wheels",
+    "name": "RUOTE LAMELLARI CON FORO",
+    "description": "Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.",
+    "image": "/api/uploads/categories/cat-1777997372930-dde1e713-c3c2-41ef-bf0e-0f3d6ab7bcd3.png",
+    "order": 5,
+    "createdAt": "2026-03-27T12:46:48.776Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmur0um51002xl1cnxnqjpxhi",
+      "sku": "CODICE-801",
+      "price": "44,35",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X100"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um51002yl1cn2uwvwwg2",
+      "sku": "CODICE-802",
+      "price": "26,38",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X50"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um51002zl1cn0ghhqwuj",
+      "sku": "CODICE-807",
+      "price": "46,70",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X100"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um510030l1cne7mnx1fu",
+      "sku": "CODICE-808",
+      "price": "27,74",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X50"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um510031l1cnjp7gmozm",
+      "sku": "CODICE-813",
+      "price": "48,16",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X100"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um510032l1cnt4w9zg49",
+      "sku": "CODICE-814",
+      "price": "28,57",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X50"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um510033l1cn3o6rvsjs",
+      "sku": "CODICE-819",
+      "price": "50,48",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "100X100"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    },
+    {
+      "id": "cmur0um510034l1cn2b2z4wzs",
+      "sku": "CODICE-820",
+      "price": "29,91",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "diameter": "100X50"
+      },
+      "familyId": "cmosu3vdq01zorjkz1px9y9bt",
+      "createdAt": "2026-10-02T13:51:35.317Z",
+      "updatedAt": "2026-10-02T13:51:35.317Z"
+    }
+  ]
+}

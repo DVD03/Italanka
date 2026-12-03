@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : RUOTA LAMELLARI TNT.    ECO
+SLUG         : ruota-lamellari-tnt-eco
+ID           : cmssun5vg00kgs0kz1otiyjso
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : RUOTA LAMELLARI TNT.    TESSUTO NONTESSUTO  ECO
+CATEGORY     : RUOTA LAMELLARI TNT (ruota-lamellari-tnt)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruota-lamellari-tnt-eco
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T11:13:57.628Z
+UPDATED AT   : 2026-08-14T11:13:58.721Z
+======================================================================
+
+DESCRIPTION:
+RUOTA LAMELLARI TNT.    TESSUTO NONTESSUTO ECO
+
+CATEGORY DESCRIPTION:
+RUOTA LAMELLARI TESSUTO NON TESSUTO
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1563 | Price: 11,59 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ECO, hole: 19, diameter: 110X100]

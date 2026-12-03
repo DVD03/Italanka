@@ -1,0 +1,91 @@
+{
+  "id": "cmssrphe900e4s0kzu6pwunpb",
+  "slug": "dischi-da-taglio-troncatori-piani-rinforzati",
+  "name": "DISCHI DA TAGLIO. TRONCATORI PIANI RINFORZATI",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "TRONCATORI PIANI RINFORZATI",
+  "description": "",
+  "image": "",
+  "categoryId": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T09:51:47.024Z",
+  "updatedAt": "2026-08-14T09:51:48.171Z",
+  "category": {
+    "id": "53a2e751-0b92-4d96-9f38-a6d1430f0bf7",
+    "slug": "cutting",
+    "name": "TAGLIO E SBAVO",
+    "description": "I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.",
+    "image": "/api/uploads/categories/cat-1777977161221-41f2fa86-6559-4288-8021-4c96fefc5b03.png",
+    "order": 6,
+    "createdAt": "2026-03-27T12:46:48.781Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmssrpia600eas0kzpgx4uzhy",
+      "sku": "CODICE-1519",
+      "price": "0,86",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "115X1X22"
+      },
+      "familyId": "cmssrphe900e4s0kzu6pwunpb",
+      "createdAt": "2026-08-14T09:51:48.171Z",
+      "updatedAt": "2026-08-14T09:51:48.171Z"
+    },
+    {
+      "id": "cmssrpia700ebs0kzcfgen5kb",
+      "sku": "CODICE-1520",
+      "price": "0,95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "125X1X22"
+      },
+      "familyId": "cmssrphe900e4s0kzu6pwunpb",
+      "createdAt": "2026-08-14T09:51:48.171Z",
+      "updatedAt": "2026-08-14T09:51:48.171Z"
+    },
+    {
+      "id": "cmssrpia700ecs0kz4lsbzcuc",
+      "sku": "CODICE-1521",
+      "price": "0,86",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "115X1,6X22"
+      },
+      "familyId": "cmssrphe900e4s0kzu6pwunpb",
+      "createdAt": "2026-08-14T09:51:48.171Z",
+      "updatedAt": "2026-08-14T09:51:48.171Z"
+    },
+    {
+      "id": "cmssrpia700eds0kzxbm58zto",
+      "sku": "CODICE-1522",
+      "price": "0,95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "125X1,6X22"
+      },
+      "familyId": "cmssrphe900e4s0kzu6pwunpb",
+      "createdAt": "2026-08-14T09:51:48.171Z",
+      "updatedAt": "2026-08-14T09:51:48.171Z"
+    },
+    {
+      "id": "cmssrpia700ees0kzts4q10v7",
+      "sku": "CODICE-1523",
+      "price": "2,36",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "diameter": "230X2X22"
+      },
+      "familyId": "cmssrphe900e4s0kzu6pwunpb",
+      "createdAt": "2026-08-14T09:51:48.171Z",
+      "updatedAt": "2026-08-14T09:51:48.171Z"
+    }
+  ]
+}

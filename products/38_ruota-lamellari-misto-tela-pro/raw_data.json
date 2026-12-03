@@ -1,0 +1,41 @@
+{
+  "id": "cmssuktt900kes0kzx3yqs74w",
+  "slug": "ruota-lamellari-misto-tela-pro",
+  "name": "RUOTA LAMELLARI MISTO TELA.  PRO",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "RUOTA LAMELLARI MISTO TELA",
+  "description": "RUOTA LAMELLARI MISTO TELA",
+  "image": "",
+  "categoryId": "cmssuc7xd00k6s0kzkyc062fm",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T11:12:08.684Z",
+  "updatedAt": "2026-08-14T11:12:08.684Z",
+  "category": {
+    "id": "cmssuc7xd00k6s0kzkyc062fm",
+    "slug": "ruota-lamellari-tnt",
+    "name": "RUOTA LAMELLARI TNT",
+    "description": "RUOTA LAMELLARI TESSUTO NON TESSUTO",
+    "image": "",
+    "order": 11,
+    "createdAt": "2026-08-14T11:05:27.073Z",
+    "updatedAt": "2026-08-14T11:05:27.073Z"
+  },
+  "variants": [
+    {
+      "id": "cmssukttg00kfs0kzzq97ynt9",
+      "sku": "CODICE-1562",
+      "price": "18,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "PRO",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssuktt900kes0kzx3yqs74w",
+      "createdAt": "2026-08-14T11:12:08.684Z",
+      "updatedAt": "2026-08-14T11:12:08.684Z"
+    }
+  ]
+}

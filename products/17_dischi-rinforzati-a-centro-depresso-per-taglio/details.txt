@@ -1,0 +1,30 @@
+======================================================================
+PRODUCT NAME : DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO
+SLUG         : dischi-rinforzati-a-centro-depresso-per-taglio
+ID           : cmssrz5ok00eos0kzbjw8smqf
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-rinforzati-a-centro-depresso-per-taglio
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:59:18.403Z
+UPDATED AT   : 2026-08-14T09:59:40.236Z
+======================================================================
+
+DESCRIPTION:
+DISCHI RINFORZATI A CENTRO DEPRESSO PER TAGLIO
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (5 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1528 | Price: 0,97 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 115X3,2X22]
+002. SKU: CODICE-1529 | Price: 1,08 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 125X3,2X22]
+003. SKU: CODICE-1530 | Price: 1,94 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 150X3,2X22]
+004. SKU: CODICE-1531 | Price: 2,04 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 180X3,2X22]
+005. SKU: CODICE-1532 | Price: 2,60 | Unit: BOX | Pcs/Box: 100 | Specs: [diameter: 230X3,2X22]

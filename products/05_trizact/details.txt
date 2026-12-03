@@ -1,0 +1,67 @@
+======================================================================
+PRODUCT NAME : ANELLI RINFORZATI TRIZACT
+SLUG         : trizact
+ID           : cmqkntwrl02eij1kz6xzfykdi
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : ANELLI RINFORZATI TRIZACT 
+CATEGORY     : Anelli Rinforzati (rings)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/trizact
+PHOTO FILE   : N/A
+CREATED AT   : 2026-06-19T08:21:41.016Z
+UPDATED AT   : 2026-08-17T07:13:52.988Z
+======================================================================
+
+DESCRIPTION:
+TRIZACT
+
+CATEGORY DESCRIPTION:
+Anelli abrasivi per lavorazioni di precisione.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (42 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1477 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 10X20]
+002. SKU: CODICE-1478 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 10X30]
+003. SKU: CODICE-1479 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 15X30]
+004. SKU: CODICE-1480 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 20X30]
+005. SKU: CODICE-1481 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 25X30]
+006. SKU: CODICE-1482 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 45X30]
+007. SKU: CODICE-1483 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 10X20]
+008. SKU: CODICE-1484 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 10X30]
+009. SKU: CODICE-1485 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 15X30]
+010. SKU: CODICE-1486 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 20X30]
+011. SKU: CODICE-1487 | Price: 0,88 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 25X30]
+012. SKU: CODICE-1488 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A100, diameter: 45X30]
+013. SKU: CODICE-1489 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 10X20]
+014. SKU: CODICE-1490 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 10X30]
+015. SKU: CODICE-1491 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 15X30]
+016. SKU: CODICE-1492 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 20X30]
+017. SKU: CODICE-1493 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 25X30]
+018. SKU: CODICE-1494 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A80, diameter: 45X30]
+019. SKU: CODICE-1495 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 10X20]
+020. SKU: CODICE-1496 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 10X30]
+021. SKU: CODICE-1497 | Price: 0,75 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 15X30]
+022. SKU: CODICE-1498 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 20X30]
+023. SKU: CODICE-1499 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 25X30]
+024. SKU: CODICE-1500 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A65, diameter: 45X30]
+025. SKU: CODICE-1501 | Price: 0,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 10X20]
+026. SKU: CODICE-1502 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 10X30]
+027. SKU: CODICE-1503 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 15X30]
+028. SKU: CODICE-1504 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 20X30]
+029. SKU: CODICE-1505 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 25X30]
+030. SKU: CODICE-1506 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A45, diameter: 45X30]
+031. SKU: CODICE-1507 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 10X20]
+032. SKU: CODICE-1508 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 10X30]
+033. SKU: CODICE-1509 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 15X30]
+034. SKU: CODICE-1510 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 20X30]
+035. SKU: CODICE-1511 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 25X30]
+036. SKU: CODICE-1512 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A30, diameter: 45X30]
+037. SKU: CODICE-1513 | Price: 0,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 10X20]
+038. SKU: CODICE-1514 | Price: 0,65 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 10X30]
+039. SKU: CODICE-1515 | Price: 0,70 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 15X30]
+040. SKU: CODICE-1516 | Price: 0,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 20X30]
+041. SKU: CODICE-1517 | Price: 0,86 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 25X30]
+042. SKU: CODICE-1518 | Price: 1,12 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A16, diameter: 45X30]

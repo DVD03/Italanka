@@ -1,0 +1,86 @@
+{
+  "id": "cmssuezud00k8s0kzodavo0b7",
+  "slug": "ruota-lamellari-tnt-professional",
+  "name": "RUOTA LAMELLARI TNT PROFESSIONAL",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "RUOTA LAMELLARI TESSUTO NON TESSUTO ",
+  "description": "RUOTA LAMELLARI TNT",
+  "image": "",
+  "categoryId": "cmssuc7xd00k6s0kzkyc062fm",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T11:07:36.564Z",
+  "updatedAt": "2026-08-14T11:10:23.851Z",
+  "category": {
+    "id": "cmssuc7xd00k6s0kzkyc062fm",
+    "slug": "ruota-lamellari-tnt",
+    "name": "RUOTA LAMELLARI TNT",
+    "description": "RUOTA LAMELLARI TESSUTO NON TESSUTO",
+    "image": "",
+    "order": 11,
+    "createdAt": "2026-08-14T11:05:27.073Z",
+    "updatedAt": "2026-08-14T11:05:27.073Z"
+  },
+  "variants": [
+    {
+      "id": "cmssuikxc00kas0kzit295o9a",
+      "sku": "CODICE-875",
+      "price": "14,32",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "COARSE",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssuezud00k8s0kzodavo0b7",
+      "createdAt": "2026-08-14T11:10:23.851Z",
+      "updatedAt": "2026-08-14T11:10:23.851Z"
+    },
+    {
+      "id": "cmssuikxc00kbs0kzshn5lb3s",
+      "sku": "CODICE-876",
+      "price": "15,16",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "MEDIUM",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssuezud00k8s0kzodavo0b7",
+      "createdAt": "2026-08-14T11:10:23.851Z",
+      "updatedAt": "2026-08-14T11:10:23.851Z"
+    },
+    {
+      "id": "cmssuikxc00kcs0kzwgplycmo",
+      "sku": "CODICE-877",
+      "price": "16,00",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "FINE",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssuezud00k8s0kzodavo0b7",
+      "createdAt": "2026-08-14T11:10:23.851Z",
+      "updatedAt": "2026-08-14T11:10:23.851Z"
+    },
+    {
+      "id": "cmssuikxc00kds0kzrxibnlsc",
+      "sku": "CODICE-878",
+      "price": "17,70",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "SU/FINE",
+        "hole": "19",
+        "diameter": "110X100"
+      },
+      "familyId": "cmssuezud00k8s0kzodavo0b7",
+      "createdAt": "2026-08-14T11:10:23.851Z",
+      "updatedAt": "2026-08-14T11:10:23.851Z"
+    }
+  ]
+}

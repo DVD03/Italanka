@@ -1,0 +1,194 @@
+{
+  "id": "cmqrya45003puj1kzyan0274r",
+  "slug": "nastri-per-santinatrice-ceramico",
+  "name": "NASTRI PER SANTINATRICE CERAMICO",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "",
+  "description": "",
+  "image": "",
+  "categoryId": "d68fde11-f9b5-4850-97c3-eae71375bac7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-06-24T10:48:36.467Z",
+  "updatedAt": "2026-07-06T10:16:50.715Z",
+  "category": {
+    "id": "d68fde11-f9b5-4850-97c3-eae71375bac7",
+    "slug": "belts",
+    "name": "Nastri Abrasivi",
+    "description": "I nastri abrasivi sono disponibili a magazzino nelle misure standard indicate nel sito e si possono fare a richiesta nelle misure utili al cliente. Possono essere al corindone, allo zirconio, in Trizact™ e in Scotch-Brite™.",
+    "image": "/api/uploads/categories/cat-1777977177291-377e213c-c367-4d5e-8e10-44caac17ecd2.png",
+    "order": 4,
+    "createdAt": "2026-03-27T12:46:48.772Z",
+    "updatedAt": "2026-05-08T20:13:59.613Z"
+  },
+  "variants": [
+    {
+      "id": "cmr92fhnn03vtj1kziesmbead",
+      "sku": "CODICE-0843",
+      "price": "5,06",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vuj1kzsznl8nqn",
+      "sku": "CODICE-0844",
+      "price": "5,47",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vvj1kz7e7cobry",
+      "sku": "CODICE-0849",
+      "price": "4,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vwj1kzbz02hx60",
+      "sku": "CODICE-0850",
+      "price": "5,22",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vxj1kzutf1z4wn",
+      "sku": "CODICE-0855",
+      "price": "4,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P50",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vyj1kze5w18mlr",
+      "sku": "CODICE-0856",
+      "price": "5,22",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P50",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03vzj1kzt0rqfo4l",
+      "sku": "CODICE-0861",
+      "price": "4,46",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03w0j1kzue7fvdwy",
+      "sku": "CODICE-0862",
+      "price": "4,80",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03w1j1kz8hbo4dfl",
+      "sku": "CODICE-0867",
+      "price": "4,24",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03w2j1kzp96ojdtc",
+      "sku": "CODICE-0868",
+      "price": "4,55",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03w3j1kz3bph3vdd",
+      "sku": "CODICE-0873",
+      "price": "4,09",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100-150",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    },
+    {
+      "id": "cmr92fhnn03w4j1kzigqfm8jt",
+      "sku": "CODICE-0874",
+      "price": "4,38",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100-150",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqrya45003puj1kzyan0274r",
+      "createdAt": "2026-07-06T10:16:50.715Z",
+      "updatedAt": "2026-07-06T10:16:50.715Z"
+    }
+  ]
+}

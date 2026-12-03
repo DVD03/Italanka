@@ -1,0 +1,701 @@
+{
+  "id": "cmssvm8nd00kms0kzh9498tff",
+  "slug": "ruota-lamellari-a-flangia-al-corindone",
+  "name": "RUOTA LAMELLARI A FLANGIA  AL CORINDONE",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "RUOTA LAMELLARI A FLANGIA  AL CORINDONE",
+  "description": "RUOTA LAMELLARI A FLANGIA  AL CORINDONE",
+  "image": "",
+  "categoryId": "cmssupe3q00kjs0kzy28et565",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-08-14T11:41:14.183Z",
+  "updatedAt": "2026-08-17T08:33:32.191Z",
+  "category": {
+    "id": "cmssupe3q00kjs0kzy28et565",
+    "slug": "ruota-lamellari-a-flangia",
+    "name": "RUOTA LAMELLARI A FLANGIA",
+    "description": "RUOTA LAMELLARI A FLANGIA",
+    "image": "",
+    "order": 12,
+    "createdAt": "2026-08-14T11:15:41.606Z",
+    "updatedAt": "2026-08-14T11:15:52.976Z"
+  },
+  "variants": [
+    {
+      "id": "cmswz8euc014ms0kzrzixniya",
+      "sku": "CODICE-951",
+      "price": "18,54",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ns0kz12cs2gv9",
+      "sku": "CODICE-952",
+      "price": "31,00",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014os0kz0g29t0tk",
+      "sku": "CODICE-953",
+      "price": "36,32",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ps0kza8vybgvt",
+      "sku": "CODICE-954",
+      "price": "49,27",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "100/110",
+        "diameter": "250X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014qs0kzkilc84fd",
+      "sku": "CODICE-955",
+      "price": "61,54",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014cs0kzq4u6woa5",
+      "sku": "CODICE-956",
+      "price": "19,13",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ds0kz1qpq14b3",
+      "sku": "CODICE-957",
+      "price": "32,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014es0kzhrwxexrg",
+      "sku": "CODICE-958",
+      "price": "39,44",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014fs0kzs1lcyerb",
+      "sku": "CODICE-959",
+      "price": "53,15",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014gs0kzwvx2nydl",
+      "sku": "CODICE-960",
+      "price": "67,73",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014hs0kzpv1iemki",
+      "sku": "CODICE-961",
+      "price": "20,07",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014rs0kzlotzky4f",
+      "sku": "CODICE-962",
+      "price": "33,55",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ss0kzqt86xb8m",
+      "sku": "CODICE-963",
+      "price": "40,00",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ts0kz482koldh",
+      "sku": "CODICE-964",
+      "price": "56,06",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014us0kz84h9qsqu",
+      "sku": "CODICE-965",
+      "price": "74,58",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014vs0kz95yx163f",
+      "sku": "CODICE-966",
+      "price": "21,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ws0kzbl86hfjx",
+      "sku": "CODICE-967",
+      "price": "37,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014xs0kz1zsuly15",
+      "sku": "CODICE-968",
+      "price": "44,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ys0kze00yfy2w",
+      "sku": "CODICE-969",
+      "price": "62,19",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014zs0kzc6iq9nsu",
+      "sku": "CODICE-970",
+      "price": "80,18",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0150s0kzf1o64d7b",
+      "sku": "CODICE-971",
+      "price": "21,99",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0151s0kzpq7pphwx",
+      "sku": "CODICE-972",
+      "price": "40,09",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0152s0kzevain20f",
+      "sku": "CODICE-973",
+      "price": "45,27",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0153s0kz1smlox85",
+      "sku": "CODICE-974",
+      "price": "63,62",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0154s0kzkiesm5jp",
+      "sku": "CODICE-975",
+      "price": "85,85",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0155s0kzxtieirgo",
+      "sku": "CODICE-976",
+      "price": "23,08",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0156s0kzad9go42x",
+      "sku": "CODICE-977",
+      "price": "40,45",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0157s0kzzgoxxz9b",
+      "sku": "CODICE-978",
+      "price": "46,41",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0158s0kz0bzru0yn",
+      "sku": "CODICE-979",
+      "price": "64,93",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc0159s0kzw4mbb1lp",
+      "sku": "CODICE-980",
+      "price": "88,84",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015as0kzw5i9ncjc",
+      "sku": "CODICE-981",
+      "price": "23,40",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015bs0kzwa58k0sq",
+      "sku": "CODICE-982",
+      "price": "42,91",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015cs0kzc07u5gqj",
+      "sku": "CODICE-983",
+      "price": "48,21",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015ds0kzkqoz8rkp",
+      "sku": "CODICE-984",
+      "price": "68,68",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015es0kzprkvi6dx",
+      "sku": "CODICE-985",
+      "price": "92,35",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015fs0kzkxuy28f2",
+      "sku": "CODICE-986",
+      "price": "23,79",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015gs0kzdjc6t6x5",
+      "sku": "CODICE-987",
+      "price": "43,63",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015hs0kzuv4k6j7c",
+      "sku": "CODICE-988",
+      "price": "50,19",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015is0kzs17e0o0j",
+      "sku": "CODICE-989",
+      "price": "72,78",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015js0kzplpl5gsb",
+      "sku": "CODICE-990",
+      "price": "94,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc015ks0kzn61dtn51",
+      "sku": "CODICE-991",
+      "price": "24,14",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "54",
+        "diameter": "165X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014is0kzie8b3e16",
+      "sku": "CODICE-992",
+      "price": "44,19",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "54",
+        "diameter": "200X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014js0kzvo7qzdln",
+      "sku": "CODICE-993",
+      "price": "51,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "100/110",
+        "diameter": "200X30"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ks0kzkfdveom9",
+      "sku": "CODICE-994",
+      "price": "74,56",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "100/110",
+        "diameter": "250X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    },
+    {
+      "id": "cmswz8euc014ls0kzkgyufj8z",
+      "sku": "CODICE-995",
+      "price": "86,79",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "100/110",
+        "diameter": "300X50"
+      },
+      "familyId": "cmssvm8nd00kms0kzh9498tff",
+      "createdAt": "2026-08-17T08:33:32.191Z",
+      "updatedAt": "2026-08-17T08:33:32.191Z"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+======================================================================
+PRODUCT NAME : DISCO DA TAGLIO SUPER BLUE 5
+SLUG         : disco-da-taglio-super-blue-5
+ID           : cmosvndrr022jrjkzxh45k8ji
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : PARTIRE DA 
+CATEGORY     : ABRASIVI LOMBARDA PROMO (url)
+PROMOTION    : True
+PRODUCT URL  : https://abrasivilombarda.it/en/products/disco-da-taglio-super-blue-5
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T17:03:18.135Z
+UPDATED AT   : 2026-05-08T20:20:39.410Z
+======================================================================
+
+DESCRIPTION:
+Questi dischi da taglio Super Blue di Norton garantiscono tagli rapidi e precisi negli ambienti industriali più difficili. Caratterizzati da una grana in ossido di alluminio e zirconio ad alte prestazioni, offrono un'elevata velocità di taglio e un'efficiente rimozione del materiale.
+
+CATEGORY DESCRIPTION:
+Offerte speciali Abrasivi Lombarda
+Una selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: PROMO-00001 | Price: 3.42 | Unit: BOX | Pcs/Box: 25 | Specs: [diameter: 115X1.6X22.23]

@@ -1,0 +1,46 @@
+======================================================================
+PRODUCT NAME : DISCHI FIBRATI CERAMICATI
+SLUG         : dischi-fibrati-ceramicati
+ID           : cmr94emej0499j1kzgemtunt3
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : DISCHI FIBRATI (dischi-fibrati)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-fibrati-ceramicati
+PHOTO FILE   : N/A
+CREATED AT   : 2026-07-06T11:12:09.451Z
+UPDATED AT   : 2026-07-06T11:21:06.396Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+N/A
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (21 total):
+----------------------------------------------------------------------
+001. SKU: CODICE - 1062 | Price: 1,80 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 115]
+002. SKU: CODICE - 1063 | Price: 2,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 125]
+003. SKU: CODICE - 1064 | Price: 3,84 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P24, diameter: 180]
+004. SKU: CODICE - 1077 | Price: 1,54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 115]
+005. SKU: CODICE - 1078 | Price: 1,92 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 125]
+006. SKU: CODICE - 1079 | Price: 3,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 180]
+007. SKU: CODICE - 1092 | Price: 1,50 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 115]
+008. SKU: CODICE - 1093 | Price: 1,87 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 125]
+009. SKU: CODICE - 1094 | Price: 3,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 180]
+010. SKU: CODICE - 1107 | Price: 1,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 115]
+011. SKU: CODICE - 1108 | Price: 1,58 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 125]
+012. SKU: CODICE - 1109 | Price: 2,69 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 180]
+013. SKU: CODICE - 1122 | Price: 1,02 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 115]
+014. SKU: CODICE - 1123 | Price: 1,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 125]
+015. SKU: CODICE - 1124 | Price: 2,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 180]
+016. SKU: CODICE - 1137 | Price: 0,99 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 115]
+017. SKU: CODICE - 1138 | Price: 1,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 125]
+018. SKU: CODICE - 1139 | Price: 2,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 180]
+019. SKU: CODICE - 1152 | Price: 0,98 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100+F, diameter: 115]
+020. SKU: CODICE - 1153 | Price: 1,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100+F, diameter: 125]
+021. SKU: CODICE - 1154 | Price: 2,09 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100+F, diameter: 180]

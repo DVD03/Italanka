@@ -1,0 +1,31 @@
+======================================================================
+PRODUCT NAME : PASTE ABRASIVI
+SLUG         : paste-abrasivi
+ID           : cmsss668900f4s0kz4rnb5u22
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : PASTE PER LUCIDATURA
+CATEGORY     : PRODOTTI PER LA LUCIDATURA  (polishing)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/paste-abrasivi
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T10:04:45.702Z
+UPDATED AT   : 2026-08-14T10:04:46.812Z
+======================================================================
+
+DESCRIPTION:
+PASTE PER LUCIDATURA
+
+CATEGORY DESCRIPTION:
+Paste abrasive e dischi in cotone/sisal per finitura a specchio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (6 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1545 | Price: 6,27 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: BIANCA, diameter: 750GR]
+002. SKU: CODICE-1546 | Price: 8,06 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: ROSA, diameter: 950GR]
+003. SKU: CODICE-1547 | Price: 7,10 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: GIALLA, diameter: 740GR]
+004. SKU: CODICE-1548 | Price: 8,28 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: AZZURA, diameter: 1KG]
+005. SKU: CODICE-1549 | Price: 6,77 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: VERDE, diameter: 860GR]
+006. SKU: CODICE-1550 | Price: 13,48 | Unit: BOX | Pcs/Box: 1 | Specs: [grit: VERDE SCURO, diameter: 900GR]

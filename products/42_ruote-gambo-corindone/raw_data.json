@@ -1,0 +1,146 @@
+{
+  "id": "57u0fgtns2bmn93p3lg",
+  "slug": "ruote-gambo-corindone",
+  "name": "RUOTE LAMELLARI CON FORO ALLO ZIRCONIO",
+  "brand": "Abrasivi Lombarda",
+  "material": "PARTIRE DA",
+  "description": "Ruote professionali per sgrossatura e finitura su ogni metallo.",
+  "image": "/api/uploads/products/89cbd5fb-c4d4-4cab-95fc-89fba8148a96.png",
+  "categoryId": "dc648284-9212-4422-8f67-5e9aa536fdde",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.333Z",
+  "updatedAt": "2026-10-02T13:52:41.074Z",
+  "category": {
+    "id": "dc648284-9212-4422-8f67-5e9aa536fdde",
+    "slug": "wheels",
+    "name": "RUOTE LAMELLARI CON FORO",
+    "description": "Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.",
+    "image": "/api/uploads/categories/cat-1777997372930-dde1e713-c3c2-41ef-bf0e-0f3d6ab7bcd3.png",
+    "order": 5,
+    "createdAt": "2026-03-27T12:46:48.776Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmur0w0vl003pl1cnkptm5hwb",
+      "sku": "CODICE-825",
+      "price": "21,50",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003ql1cn1icpecuw",
+      "sku": "CODICE-826",
+      "price": "12,91",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003rl1cn6o6bvbsn",
+      "sku": "CODICE-827",
+      "price": "22,66",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003sl1cnfj9vypxs",
+      "sku": "CODICE-828",
+      "price": "13,56",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003tl1cnbiupxdyi",
+      "sku": "CODICE-829",
+      "price": "23,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003ul1cnvwpe45xd",
+      "sku": "CODICE-830",
+      "price": "13,96",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003vl1cna17lwcle",
+      "sku": "CODICE-831",
+      "price": "23,78",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    },
+    {
+      "id": "cmur0w0vl003wl1cnbe326lat",
+      "sku": "CODICE-832",
+      "price": "14,18",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "57u0fgtns2bmn93p3lg",
+      "createdAt": "2026-10-02T13:52:41.074Z",
+      "updatedAt": "2026-10-02T13:52:41.074Z"
+    }
+  ]
+}

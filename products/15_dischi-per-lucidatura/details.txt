@@ -1,0 +1,28 @@
+======================================================================
+PRODUCT NAME : DISCHI PER LUCIDATURA
+SLUG         : dischi-per-lucidatura
+ID           : cmsss9gj100fhs0kzq40a7gom
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : DISCHI SISAL / SISAL COTONE
+CATEGORY     : PRODOTTI PER LA LUCIDATURA  (polishing)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dischi-per-lucidatura
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T10:07:19.020Z
+UPDATED AT   : 2026-08-14T10:07:21.641Z
+======================================================================
+
+DESCRIPTION:
+DISCHI SISAL / SISAL COTONE
+
+CATEGORY DESCRIPTION:
+Paste abrasive e dischi in cotone/sisal per finitura a specchio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (3 total):
+----------------------------------------------------------------------
+001. SKU: COTONE | Price: 4,98 | Unit: BOX | Pcs/Box: 1 | Specs: [diameter: 150]
+002. SKU: SISAL | Price: 6,44 | Unit: BOX | Pcs/Box: 1 | Specs: [diameter: 150]
+003. SKU: SISAL E COTONE | Price: 7,38 | Unit: BOX | Pcs/Box: 1 | Specs: [diameter: 150]

@@ -1,0 +1,222 @@
+{
+  "id": "cmqmaw4er03a3j1kzrxoo3x8p",
+  "slug": "nastri-per-sto-arrivando!tinatrice",
+  "name": "NASTRI PER SATINATRICE CORINDONE",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "NASTRI PER SATINATRICE CORINDONE",
+  "description": "NASTRI PER SATINATRICE CORINDONE",
+  "image": "",
+  "categoryId": "d68fde11-f9b5-4850-97c3-eae71375bac7",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-06-20T11:55:01.581Z",
+  "updatedAt": "2026-06-24T10:13:56.433Z",
+  "category": {
+    "id": "d68fde11-f9b5-4850-97c3-eae71375bac7",
+    "slug": "belts",
+    "name": "Nastri Abrasivi",
+    "description": "I nastri abrasivi sono disponibili a magazzino nelle misure standard indicate nel sito e si possono fare a richiesta nelle misure utili al cliente. Possono essere al corindone, allo zirconio, in Trizact™ e in Scotch-Brite™.",
+    "image": "/api/uploads/categories/cat-1777977177291-377e213c-c367-4d5e-8e10-44caac17ecd2.png",
+    "order": 4,
+    "createdAt": "2026-03-27T12:46:48.772Z",
+    "updatedAt": "2026-05-08T20:13:59.613Z"
+  },
+  "variants": [
+    {
+      "id": "cmqrx1j6b03ezj1kz9i3eom1g",
+      "sku": "CODICE-0833",
+      "price": "2,35",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P24",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03f0j1kzrdz1sc4v",
+      "sku": "CODICE-0834",
+      "price": "2,41",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P24",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03exj1kzen03a4pw",
+      "sku": "CODICE-0839",
+      "price": "2,34",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03eyj1kz26vp1z9e",
+      "sku": "CODICE-0840",
+      "price": "2,29",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P36",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03evj1kzf0f9etdg",
+      "sku": "CODICE-0845",
+      "price": "2,10",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03ewj1kzrcmt9dgf",
+      "sku": "CODICE-0846",
+      "price": "2,19",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03etj1kzwzfm5oqg",
+      "sku": "CODICE-0851",
+      "price": "2,04",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P50",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03euj1kz02skchqy",
+      "sku": "CODICE-0852",
+      "price": "2,12",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P50",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03erj1kznv3xnaqz",
+      "sku": "CODICE-0857",
+      "price": "1,98",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03esj1kz70obtgq3",
+      "sku": "CODICE-0858",
+      "price": "2,06",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03epj1kz2i2tiotr",
+      "sku": "CODICE-0863",
+      "price": "1,93",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03eqj1kzk23u5bqq",
+      "sku": "CODICE-0864",
+      "price": "2,00",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03enj1kztzs9gbe1",
+      "sku": "CODICE-0869",
+      "price": "1,89",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100-150",
+        "diameter": "100X90"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    },
+    {
+      "id": "cmqrx1j6b03eoj1kz3x7yk6bd",
+      "sku": "CODICE-0870",
+      "price": "1,97",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100-150",
+        "diameter": "100X100"
+      },
+      "familyId": "cmqmaw4er03a3j1kzrxoo3x8p",
+      "createdAt": "2026-06-24T10:13:56.433Z",
+      "updatedAt": "2026-06-24T10:13:56.433Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+======================================================================
+PRODUCT NAME : DISCHI LAMELLARI, DGX-CRYSTAL 
+SLUG         : dgx-crystal-
+ID           : cmsspxaik007ks0kzml63sl6w
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : MONOLAMELLA SUPORTO IN FIBRA
+CATEGORY     : TAGLIO E SBAVO (cutting)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dgx-crystal-
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:01:52.121Z
+UPDATED AT   : 2026-08-14T09:09:20.165Z
+======================================================================
+
+DESCRIPTION:
+DISCHI LAMELLARI, DGX-CRYSTAL  MONOLAMELLA SUPORTO IN FIBRA
+
+CATEGORY DESCRIPTION:
+I dischi da taglio e da sbavo, per ferro acciaio inox e alluminio sono l’ideale per operazioni rapide di taglio e di sbavo.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (4 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1533 | Price: 4,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 115]
+002. SKU: CODICE-1534 | Price: 4,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 115]
+003. SKU: CODICE-1535 | Price: 4,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 115]
+004. SKU: CODICE-1536 | Price: 4,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 115]

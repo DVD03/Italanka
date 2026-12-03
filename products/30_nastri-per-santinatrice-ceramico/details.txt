@@ -1,0 +1,37 @@
+======================================================================
+PRODUCT NAME : NASTRI PER SANTINATRICE CERAMICO
+SLUG         : nastri-per-santinatrice-ceramico
+ID           : cmqrya45003puj1kzyan0274r
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : 
+CATEGORY     : Nastri Abrasivi (belts)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/nastri-per-santinatrice-ceramico
+PHOTO FILE   : N/A
+CREATED AT   : 2026-06-24T10:48:36.467Z
+UPDATED AT   : 2026-07-06T10:16:50.715Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+I nastri abrasivi sono disponibili a magazzino nelle misure standard indicate nel sito e si possono fare a richiesta nelle misure utili al cliente. Possono essere al corindone, allo zirconio, in Trizact™ e in Scotch-Brite™.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (12 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0843 | Price: 5,06 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 100X90]
+002. SKU: CODICE-0844 | Price: 5,47 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 100X100]
+003. SKU: CODICE-0849 | Price: 4,85 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X90]
+004. SKU: CODICE-0850 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 100X100]
+005. SKU: CODICE-0855 | Price: 4,85 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 100X90]
+006. SKU: CODICE-0856 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 100X100]
+007. SKU: CODICE-0861 | Price: 4,46 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X90]
+008. SKU: CODICE-0862 | Price: 4,80 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 100X100]
+009. SKU: CODICE-0867 | Price: 4,24 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X90]
+010. SKU: CODICE-0868 | Price: 4,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 100X100]
+011. SKU: CODICE-0873 | Price: 4,09 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100-150, diameter: 100X90]
+012. SKU: CODICE-0874 | Price: 4,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P100-150, diameter: 100X100]

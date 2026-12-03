@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : RUOTA LAMELLARI MISTO TELA.  PRO
+SLUG         : ruota-lamellari-misto-tela-pro
+ID           : cmssuktt900kes0kzx3yqs74w
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : RUOTA LAMELLARI MISTO TELA
+CATEGORY     : RUOTA LAMELLARI TNT (ruota-lamellari-tnt)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruota-lamellari-misto-tela-pro
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T11:12:08.684Z
+UPDATED AT   : 2026-08-14T11:12:08.684Z
+======================================================================
+
+DESCRIPTION:
+RUOTA LAMELLARI MISTO TELA
+
+CATEGORY DESCRIPTION:
+RUOTA LAMELLARI TESSUTO NON TESSUTO
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1562 | Price: 18,96 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: PRO, hole: 19, diameter: 110X100]

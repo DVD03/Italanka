@@ -1,0 +1,70 @@
+======================================================================
+PRODUCT NAME : RUOTA LAMELLARI A FLANGIA  AL CORINDONE
+SLUG         : ruota-lamellari-a-flangia-al-corindone
+ID           : cmssvm8nd00kms0kzh9498tff
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : RUOTA LAMELLARI A FLANGIA  AL CORINDONE
+CATEGORY     : RUOTA LAMELLARI A FLANGIA (ruota-lamellari-a-flangia)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruota-lamellari-a-flangia-al-corindone
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T11:41:14.183Z
+UPDATED AT   : 2026-08-17T08:33:32.191Z
+======================================================================
+
+DESCRIPTION:
+RUOTA LAMELLARI A FLANGIA  AL CORINDONE
+
+CATEGORY DESCRIPTION:
+RUOTA LAMELLARI A FLANGIA
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (45 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-951 | Price: 18,54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 54, diameter: 165X30]
+002. SKU: CODICE-952 | Price: 31,00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 54, diameter: 200X50]
+003. SKU: CODICE-953 | Price: 36,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 200X30]
+004. SKU: CODICE-954 | Price: 49,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 250X30]
+005. SKU: CODICE-955 | Price: 61,54 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, hole: 100/110, diameter: 300X50]
+006. SKU: CODICE-956 | Price: 19,13 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 54, diameter: 165X30]
+007. SKU: CODICE-957 | Price: 32,96 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 54, diameter: 200X50]
+008. SKU: CODICE-958 | Price: 39,44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 200X30]
+009. SKU: CODICE-959 | Price: 53,15 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 250X50]
+010. SKU: CODICE-960 | Price: 67,73 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, hole: 100/110, diameter: 300X50]
+011. SKU: CODICE-961 | Price: 20,07 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 54, diameter: 165X30]
+012. SKU: CODICE-962 | Price: 33,55 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 54, diameter: 200X50]
+013. SKU: CODICE-963 | Price: 40,00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 200X30]
+014. SKU: CODICE-964 | Price: 56,06 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 250X50]
+015. SKU: CODICE-965 | Price: 74,58 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, hole: 100/110, diameter: 300X50]
+016. SKU: CODICE-966 | Price: 21,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 54, diameter: 165X30]
+017. SKU: CODICE-967 | Price: 37,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 54, diameter: 200X50]
+018. SKU: CODICE-968 | Price: 44,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 200X30]
+019. SKU: CODICE-969 | Price: 62,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 250X50]
+020. SKU: CODICE-970 | Price: 80,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, hole: 100/110, diameter: 300X50]
+021. SKU: CODICE-971 | Price: 21,99 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 54, diameter: 165X30]
+022. SKU: CODICE-972 | Price: 40,09 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 54, diameter: 200X50]
+023. SKU: CODICE-973 | Price: 45,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 200X30]
+024. SKU: CODICE-974 | Price: 63,62 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 250X50]
+025. SKU: CODICE-975 | Price: 85,85 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, hole: 100/110, diameter: 300X50]
+026. SKU: CODICE-976 | Price: 23,08 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 54, diameter: 165X30]
+027. SKU: CODICE-977 | Price: 40,45 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 54, diameter: 200X50]
+028. SKU: CODICE-978 | Price: 46,41 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 100/110, diameter: 200X30]
+029. SKU: CODICE-979 | Price: 64,93 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 100/110, diameter: 250X50]
+030. SKU: CODICE-980 | Price: 88,84 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P180, hole: 100/110, diameter: 300X50]
+031. SKU: CODICE-981 | Price: 23,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 54, diameter: 165X30]
+032. SKU: CODICE-982 | Price: 42,91 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 54, diameter: 200X50]
+033. SKU: CODICE-983 | Price: 48,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 100/110, diameter: 200X30]
+034. SKU: CODICE-984 | Price: 68,68 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 100/110, diameter: 250X50]
+035. SKU: CODICE-985 | Price: 92,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P220, hole: 100/110, diameter: 300X50]
+036. SKU: CODICE-986 | Price: 23,79 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 54, diameter: 165X30]
+037. SKU: CODICE-987 | Price: 43,63 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 54, diameter: 200X50]
+038. SKU: CODICE-988 | Price: 50,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 100/110, diameter: 200X30]
+039. SKU: CODICE-989 | Price: 72,78 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 100/110, diameter: 250X50]
+040. SKU: CODICE-990 | Price: 94,82 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P240, hole: 100/110, diameter: 300X50]
+041. SKU: CODICE-991 | Price: 24,14 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 54, diameter: 165X30]
+042. SKU: CODICE-992 | Price: 44,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 54, diameter: 200X50]
+043. SKU: CODICE-993 | Price: 51,05 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 100/110, diameter: 200X30]
+044. SKU: CODICE-994 | Price: 74,56 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 100/110, diameter: 250X50]
+045. SKU: CODICE-995 | Price: 86,79 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P320, hole: 100/110, diameter: 300X50]

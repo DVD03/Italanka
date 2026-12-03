@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : DISCHI VELCRATI TRIZACT
+SLUG         : rolofix-xtron-cubitron
+ID           : 8mz44aihu2rmn93p3d8
+BRAND        : 3M
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/rolofix-xtron-cubitron
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.037Z
+UPDATED AT   : 2026-05-05T15:43:05.442Z
+======================================================================
+
+DESCRIPTION:
+Dischi lamellari industriali misti, taglio refrigerato grazie ad appositi additivi sulle due tele. Grande velocità di taglio, lunga durata.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0325 | Price: 1,60 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: A160, diameter: 115]

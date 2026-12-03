@@ -1,0 +1,26 @@
+======================================================================
+PRODUCT NAME : DISCHI VELCRATI IN CARTA - PESO C (PRC)
+SLUG         : dgv-gold-peso-c
+ID           : ne262mxddzmn93p3gi
+BRAND        : Deerfos
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : DISCHI VELCRATI (discs)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/dgv-gold-peso-c
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-03-27T16:13:29.155Z
+UPDATED AT   : 2026-05-05T15:25:01.167Z
+======================================================================
+
+DESCRIPTION:
+I dischi velcrati in carta Premium Red sono abrasivi di alta qualità progettati per prestazioni superiori e lunga durata.
+
+CATEGORY DESCRIPTION:
+Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (1 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0137 | Price: 0,39 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: 40, diameter: 75]

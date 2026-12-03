@@ -1,0 +1,75 @@
+======================================================================
+PRODUCT NAME : RUOTE LAMELLARI CON PERNO TNT
+SLUG         : ruote-lamellari-con-perno-tnt
+ID           : cmssql8or009bs0kz8nv4r2o0
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : TESSUTO NON TESSUTO
+CATEGORY     : RUOTE LAMELLARI CON PERNO (partire)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/ruote-lamellari-con-perno-tnt
+PHOTO FILE   : N/A
+CREATED AT   : 2026-08-14T09:20:29.496Z
+UPDATED AT   : 2026-08-14T09:45:24.288Z
+======================================================================
+
+DESCRIPTION:
+RUOTE LAMELLARI CON PERNO (TNT )TESSUTO NON TESSUTO
+
+CATEGORY DESCRIPTION:
+La ruota lamellare con perno è un abrasivo versatile ideale per lavori di finitura e precisione.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (50 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-739 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 30X10X6]
+002. SKU: CODICE-740 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 30X20X6]
+003. SKU: CODICE-741 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 30X30X6]
+004. SKU: CODICE-742 | Price: 5,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 40X20X6]
+005. SKU: CODICE-743 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 40X30X6]
+006. SKU: CODICE-744 | Price: 5,99 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 50X20X6]
+007. SKU: CODICE-745 | Price: 6,25 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 50X30X6]
+008. SKU: CODICE-746 | Price: 6,68 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 60X30X6]
+009. SKU: CODICE-7461 | Price: 7,94 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: ARCS, diameter: 80X30X6]
+010. SKU: CODICE-747 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 20X20X6]
+011. SKU: CODICE-748 | Price: 5,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 25X25X6]
+012. SKU: CODICE-749 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 30X10X6]
+013. SKU: CODICE-750 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 30X20X6]
+014. SKU: CODICE-751 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 30X30X6]
+015. SKU: CODICE-752 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 40X20X6]
+016. SKU: CODICE-753 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 40X30X6]
+017. SKU: CODICE-754 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 50X20X6]
+018. SKU: CODICE-755 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 50X30X6]
+019. SKU: CODICE-756 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 60X30X6]
+020. SKU: CODICE-7561 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AM, diameter: 80X30X6]
+021. SKU: CODICE-757 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 20X20X6]
+022. SKU: CODICE-758 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 25X25X6]
+023. SKU: CODICE-759 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 30X10X6]
+024. SKU: CODICE-760 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 30X20X6]
+025. SKU: CODICE-761 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 30X30X6]
+026. SKU: CODICE-762 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 40X20X6]
+027. SKU: CODICE-763 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 40X30X6]
+028. SKU: CODICE-764 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 50X20X6]
+029. SKU: CODICE-765 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 50X30X6]
+030. SKU: CODICE-766 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 60X30X6]
+031. SKU: CODICE-7661 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AF, diameter: 80X30X6]
+032. SKU: CODICE-767 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 20X20X6]
+033. SKU: CODICE-768 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 25X25X6]
+034. SKU: CODICE-769 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 30X10X6]
+035. SKU: CODICE-770 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 30X20X6]
+036. SKU: CODICE-771 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 30X30X6]
+037. SKU: CODICE-772 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 40X20X6]
+038. SKU: CODICE-773 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 40X30X6]
+039. SKU: CODICE-774 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 50X20X6]
+040. SKU: CODICE-775 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 50X30X6]
+041. SKU: CODICE-776 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 60X30X6]
+042. SKU: CODICE-7761 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: AVF, diameter: 80X30X6]
+043. SKU: CODICE-780 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 30X20X6]
+044. SKU: CODICE-781 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 30X30X6]
+045. SKU: CODICE-782 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 40X20X6]
+046. SKU: CODICE-783 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 40X30X6]
+047. SKU: CODICE-784 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 50X20X6]
+048. SKU: CODICE-785 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 50X30X6]
+049. SKU: CODICE-786 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 60X30X6]
+050. SKU: CODICE-7861 | Price: 0.00 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: SUF, diameter: 80X30X6]

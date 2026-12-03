@@ -1,0 +1,41 @@
+======================================================================
+PRODUCT NAME : FIBRANOX
+SLUG         : fibranox
+ID           : cmosop1zc000irjkzijmimqba
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : PARTIRE DA
+CATEGORY     : ROLOFIX (abc)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/fibranox
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T13:48:38.855Z
+UPDATED AT   : 2026-10-02T13:57:17.781Z
+======================================================================
+
+DESCRIPTION:
+N/A
+
+CATEGORY DESCRIPTION:
+Disco Rolofix ad alte prestazioni, ideale per operazioni rapide di levigatura, pulizia e finitura. Facile da montare grazie al sistema a innesto rapido, garantisce precisione, resistenza e ottimi risultati su diversi materiali.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (16 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-0073 | Price: 0,57 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: COARSE, diameter: 25]
+002. SKU: CODICE-0074 | Price: 0.64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: COARSE, diameter: 38]
+003. SKU: CODICE-0075 | Price: 0.95 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: COARSE, diameter: 50]
+004. SKU: CODICE-0076 | Price: 1,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: COARSE, diameter: 75]
+005. SKU: CODICE-0077 | Price: 0.57 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: MEDIUM, diameter: 25]
+006. SKU: CODICE-0078 | Price: 0.64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: MEDIUM, diameter: 38]
+007. SKU: CODICE-0079 | Price: 0.95 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: MEDIUM, diameter: 50]
+008. SKU: CODICE-0080 | Price: 1,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: MEDIUM, diameter: 75]
+009. SKU: CODICE-0081 | Price: 0,57 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: FINE, diameter: 25]
+010. SKU: CODICE-0082 | Price: 0.64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: FINE, diameter: 38]
+011. SKU: CODICE-0083 | Price: 0.95 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: FINE, diameter: 50]
+012. SKU: CODICE-0084 | Price: 1,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: FINE, diameter: 75]
+013. SKU: CODICE-0085 | Price: 0,57 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: V/FINE, diameter: 25]
+014. SKU: CODICE-0086 | Price: 0,64 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: V/FINE, diameter: 38]
+015. SKU: CODICE-0087 | Price: 0,95 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: V/FINE, diameter: 50]
+016. SKU: CODICE-0088 | Price: 1,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: V/FINE, diameter: 75]

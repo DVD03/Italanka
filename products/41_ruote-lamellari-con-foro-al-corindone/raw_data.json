@@ -1,0 +1,326 @@
+{
+  "id": "cmostypa801zmrjkzva1sf1ra",
+  "slug": "ruote-lamellari-con-foro-al-corindone",
+  "name": "RUOTE LAMELLARI CON FORO AL CORINDONE",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "",
+  "description": "",
+  "image": "/api/uploads/products/5c7a6039-d5ba-439e-93b2-c0388d15238d.png",
+  "categoryId": "dc648284-9212-4422-8f67-5e9aa536fdde",
+  "specs": {},
+  "promotion": false,
+  "createdAt": "2026-05-05T16:16:07.039Z",
+  "updatedAt": "2026-10-02T13:52:10.547Z",
+  "category": {
+    "id": "dc648284-9212-4422-8f67-5e9aa536fdde",
+    "slug": "wheels",
+    "name": "RUOTE LAMELLARI CON FORO",
+    "description": "Abrasivi Lombarda produce una ampia gamma di ruote con tela abrasiva di altissima qualità al corindone o zirconio, tranciata in lamelle e montate su flangia metallica o gambo, fissate mediante una resina epossidica.",
+    "image": "/api/uploads/categories/cat-1777997372930-dde1e713-c3c2-41ef-bf0e-0f3d6ab7bcd3.png",
+    "order": 5,
+    "createdAt": "2026-03-27T12:46:48.776Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmur0vdbn0035l1cn2nrwv9yr",
+      "sku": "CODICE-797",
+      "price": "18,60",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn0036l1cn9ihojip0",
+      "sku": "CODICE-798",
+      "price": "21,50",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn0037l1cnva95txt2",
+      "sku": "CODICE-799",
+      "price": "12,65",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P40",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn0038l1cn8few3rup",
+      "sku": "CODICE-800",
+      "price": "26,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P150",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn0039l1cnmd9pxj03",
+      "sku": "CODICE-803",
+      "price": "20,37",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003al1cnyd17i5lb",
+      "sku": "CODICE-804",
+      "price": "21,50",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003bl1cnbhszgwra",
+      "sku": "CODICE-805",
+      "price": "13,45",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P60",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003cl1cn9ev2t2pt",
+      "sku": "CODICE-806",
+      "price": "26,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P180",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003dl1cnd9jzzdq8",
+      "sku": "CODICE-809",
+      "price": "22,05",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003el1cndg20wrj2",
+      "sku": "CODICE-810",
+      "price": "21,82",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003fl1cnkmaviec8",
+      "sku": "CODICE-811",
+      "price": "14,25",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P80",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003gl1cniaoxnv83",
+      "sku": "CODICE-812",
+      "price": "26,20",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P220",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003hl1cnqq7sxhvb",
+      "sku": "CODICE-815",
+      "price": "23,98",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003il1cngcqvka64",
+      "sku": "CODICE-816",
+      "price": "21,83",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003jl1cnhfh5jm6p",
+      "sku": "CODICE-817",
+      "price": "24,88",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P100",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003kl1cn0g5os3wa",
+      "sku": "CODICE-818",
+      "price": "26,20",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P240",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003ll1cn229oozqc",
+      "sku": "CODICE-821",
+      "price": "25,14",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003ml1cnbp8g2de7",
+      "sku": "CODICE-822",
+      "price": "22,20",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "19",
+        "diameter": "100X100"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003nl1cnctoppj52",
+      "sku": "CODICE-823",
+      "price": "24,95",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P120",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    },
+    {
+      "id": "cmur0vdbn003ol1cnnpeq7kul",
+      "sku": "CODICE-824",
+      "price": "26,45",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "P320",
+        "hole": "19",
+        "diameter": "100X50"
+      },
+      "familyId": "cmostypa801zmrjkzva1sf1ra",
+      "createdAt": "2026-10-02T13:52:10.547Z",
+      "updatedAt": "2026-10-02T13:52:10.547Z"
+    }
+  ]
+}

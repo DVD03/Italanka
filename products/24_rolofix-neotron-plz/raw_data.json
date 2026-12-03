@@ -1,0 +1,40 @@
+{
+  "id": "o8nudcoqsmmmn93p3ed",
+  "slug": "rolofix-neotron-plz",
+  "name": "DISCI VELCRATI IN TELA ALLO ZIRCONIO",
+  "brand": "Abrasivi Lombarda",
+  "material": "PARTIRE DA",
+  "description": "I dischi velcrati in tela allo zirconio sono abrasivi ad alte prestazioni ideali per lavorazioni intensive e professionali.",
+  "image": "/api/uploads/products/prod-1777995264792-309c50ff-a3ee-4bfc-acbf-1c1137a8b72b.png",
+  "categoryId": "3863f285-9692-460d-8e65-54bf4e43a863",
+  "specs": null,
+  "promotion": false,
+  "createdAt": "2026-03-27T16:13:29.078Z",
+  "updatedAt": "2026-05-05T15:37:14.832Z",
+  "category": {
+    "id": "3863f285-9692-460d-8e65-54bf4e43a863",
+    "slug": "discs",
+    "name": "DISCHI VELCRATI",
+    "description": "Produciamo una vasta gamma di dischi abrasivi lamellari adatti a ogni tipo di lavorazione: asportazione di bave e ruggine, finitura e lucidatura di acciaio inox e metalli in genere, legno, plastica, alluminio.",
+    "image": "/api/uploads/categories/cat-1777993523484-02d8087d-d3d6-46bd-9202-4c4f0fedcb55.png",
+    "order": 3,
+    "createdAt": "2026-03-27T12:46:48.738Z",
+    "updatedAt": "2026-07-06T10:29:38.376Z"
+  },
+  "variants": [
+    {
+      "id": "cmosskpqq01mhrjkztrxgxs7q",
+      "sku": "CODICE-0292",
+      "price": "0,76",
+      "unit": "BOX",
+      "pcsPerBox": 100,
+      "specs": {
+        "grit": "24",
+        "diameter": "115"
+      },
+      "familyId": "o8nudcoqsmmmn93p3ed",
+      "createdAt": "2026-05-05T15:37:14.832Z",
+      "updatedAt": "2026-05-05T15:37:14.832Z"
+    }
+  ]
+}

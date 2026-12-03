@@ -1,0 +1,39 @@
+{
+  "id": "cmosvndrr022jrjkzxh45k8ji",
+  "slug": "disco-da-taglio-super-blue-5",
+  "name": "DISCO DA TAGLIO SUPER BLUE 5",
+  "brand": "ABRASIVI LOMBARDA",
+  "material": "PARTIRE DA ",
+  "description": "Questi dischi da taglio Super Blue di Norton garantiscono tagli rapidi e precisi negli ambienti industriali più difficili. Caratterizzati da una grana in ossido di alluminio e zirconio ad alte prestazioni, offrono un'elevata velocità di taglio e un'efficiente rimozione del materiale.",
+  "image": "/api/uploads/products/prod-1778000452502-7f757ef4-643d-4729-96e0-57fa8b1e2dfd.png",
+  "categoryId": "cmov6kkg1025jrjkzakk6a173",
+  "specs": {},
+  "promotion": true,
+  "createdAt": "2026-05-05T17:03:18.135Z",
+  "updatedAt": "2026-05-08T20:20:39.410Z",
+  "category": {
+    "id": "cmov6kkg1025jrjkzakk6a173",
+    "slug": "url",
+    "name": "ABRASIVI LOMBARDA PROMO",
+    "description": "Offerte speciali Abrasivi Lombarda\nUna selezione di prodotti ad alte prestazioni a condizioni vantaggiose, pensata per garantire efficienza e risparmio nelle lavorazioni industriali.",
+    "image": "/api/uploads/categories/cat-1778139865549-7d83980e-108f-445d-83c1-af04e9713d3e.png",
+    "order": 4,
+    "createdAt": "2026-05-07T07:44:34.945Z",
+    "updatedAt": "2026-07-06T10:30:04.765Z"
+  },
+  "variants": [
+    {
+      "id": "cmoxd0qk60053j1kzdjxok19s",
+      "sku": "PROMO-00001",
+      "price": "3.42",
+      "unit": "BOX",
+      "pcsPerBox": 25,
+      "specs": {
+        "diameter": "115X1.6X22.23"
+      },
+      "familyId": "cmosvndrr022jrjkzxh45k8ji",
+      "createdAt": "2026-05-08T20:20:39.410Z",
+      "updatedAt": "2026-05-08T20:20:39.410Z"
+    }
+  ]
+}

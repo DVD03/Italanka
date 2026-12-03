@@ -1,0 +1,130 @@
+======================================================================
+PRODUCT NAME : ANELLI RINFORZATI CARBURO DI SILICIO
+SLUG         : carburo-di-silicio
+ID           : cmosqeqsd00qvrjkzflkld4ou
+BRAND        : ABRASIVI LOMBARDA
+MATERIAL/TAG : PARTIRE DA 
+CATEGORY     : Anelli Rinforzati (rings)
+PROMOTION    : False
+PRODUCT URL  : https://abrasivilombarda.it/en/products/carburo-di-silicio
+PHOTO FILE   : product_photo.png
+CREATED AT   : 2026-05-05T14:36:37.020Z
+UPDATED AT   : 2026-06-15T15:52:59.243Z
+======================================================================
+
+DESCRIPTION:
+Anellini rinforzati in carburo di silicio progettati per lavorazioni precise e versatili. Grazie alla grana in carburo di silicio offrono ottima finitura, buona capacità di asportazione e sono ideali per materiali duri, superfici delicate e applicazioni su vetro, ceramica e metalli non ferrosi.
+
+CATEGORY DESCRIPTION:
+Anelli abrasivi per lavorazioni di precisione.
+
+PRODUCT SPECS:
+N/A
+
+VARIANTS (105 total):
+----------------------------------------------------------------------
+001. SKU: CODICE-1267 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 10X10]
+002. SKU: CODICE-1268 | Price: 0,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 10X20]
+003. SKU: CODICE-1269 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 10X30]
+004. SKU: CODICE-1270 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 13X25]
+005. SKU: CODICE-1271 | Price: 0,17 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 15X10]
+006. SKU: CODICE-1272 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 15X30]
+007. SKU: CODICE-1273 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 19X25]
+008. SKU: CODICE-1274 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 22X20]
+009. SKU: CODICE-1275 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 25X25]
+010. SKU: CODICE-1276 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 30X20]
+011. SKU: CODICE-1277 | Price: 0,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 30X30]
+012. SKU: CODICE-1278 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 38X25]
+013. SKU: CODICE-1279 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 45X30]
+014. SKU: CODICE-1280 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 51X25]
+015. SKU: CODICE-1281 | Price: 0,44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P36, diameter: 60X30]
+016. SKU: CODICE-1283 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 10X10]
+017. SKU: CODICE-1284 | Price: 0,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 10X20]
+018. SKU: CODICE-1285 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 10X30]
+019. SKU: CODICE-1286 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 13X25]
+020. SKU: CODICE-1287 | Price: 0,17 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 15X10]
+021. SKU: CODICE-1288 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 15X30]
+022. SKU: CODICE-1289 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 19X25]
+023. SKU: CODICE-1290 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 22X20]
+024. SKU: CODICE-1291 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 25X25]
+025. SKU: CODICE-1292 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 30X20]
+026. SKU: CODICE-1293 | Price: 0,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 30X30]
+027. SKU: CODICE-1294 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 38X25]
+028. SKU: CODICE-1295 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 45X30]
+029. SKU: CODICE-1296 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 51X25]
+030. SKU: CODICE-1297 | Price: 0,44 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P40, diameter: 60X30]
+031. SKU: CODICE-1298 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 10X10]
+032. SKU: CODICE-1299 | Price: 0,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 10X20]
+033. SKU: CODICE-1300 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 10X30]
+034. SKU: CODICE-1301 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 13X25]
+035. SKU: CODICE-1302 | Price: 0,17 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 15X10]
+036. SKU: CODICE-1303 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 15X30]
+037. SKU: CODICE-1304 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 19X25]
+038. SKU: CODICE-1305 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 22X20]
+039. SKU: CODICE-1306 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 25X25]
+040. SKU: CODICE-1307 | Price: 0,23 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 30X20]
+041. SKU: CODICE-1308 | Price: 0,30 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 30X30]
+042. SKU: CODICE-1309 | Price: 0,32 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 38X25]
+043. SKU: CODICE-1310 | Price: 0,36 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 45X30]
+044. SKU: CODICE-1311 | Price: 0,38 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 51X25]
+045. SKU: CODICE-1312 | Price: 0,43 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P50, diameter: 60X30]
+046. SKU: CODICE-1313 | Price: 0,15 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 10X10]
+047. SKU: CODICE-1314 | Price: 0,19 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 10X20]
+048. SKU: CODICE-1315 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 10X30]
+049. SKU: CODICE-1316 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 13X25]
+050. SKU: CODICE-1317 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 15X10]
+051. SKU: CODICE-1318 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 15X30]
+052. SKU: CODICE-1319 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 19X25]
+053. SKU: CODICE-1320 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 22X20]
+054. SKU: CODICE-1321 | Price: 0,27 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 25X25]
+055. SKU: CODICE-1322 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 30X20]
+056. SKU: CODICE-1323 | Price: 0,30 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 30X30]
+057. SKU: CODICE-1324 | Price: 0,31 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 38X25]
+058. SKU: CODICE-1325 | Price: 0,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 45X30]
+059. SKU: CODICE-1326 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 51X25]
+060. SKU: CODICE-1327 | Price: 0,42 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P60, diameter: 60X30]
+061. SKU: CODICE-1328 | Price: 0,15 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 10X10]
+062. SKU: CODICE-1329 | Price: 0,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 10X20]
+063. SKU: CODICE-1330 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 10X30]
+064. SKU: CODICE-1331 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 13X25]
+065. SKU: CODICE-1332 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 15X10]
+066. SKU: CODICE-1333 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 15X30]
+067. SKU: CODICE-1334 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 19X25]
+068. SKU: CODICE-1335 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 22X20]
+069. SKU: CODICE-1336 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 25X25]
+070. SKU: CODICE-1337 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 30X20]
+071. SKU: CODICE-1338 | Price: 0,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 30X30]
+072. SKU: CODICE-1339 | Price: 0,30 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 38X25]
+073. SKU: CODICE-1340 | Price: 0,35 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 45X30]
+074. SKU: CODICE-1341 | Price: 0,37 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 51X25]
+075. SKU: CODICE-1342 | Price: 0,41 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P80, diameter: 60X30]
+076. SKU: CODICE-1343 | Price: 0,15 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 10X10]
+077. SKU: CODICE-1344 | Price: 0,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 10X20]
+078. SKU: CODICE-1345 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 10X30]
+079. SKU: CODICE-1346 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 13X25]
+080. SKU: CODICE-1347 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 15X10]
+081. SKU: CODICE-1348 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 15X30]
+082. SKU: CODICE-1349 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 19X25]
+083. SKU: CODICE-1350 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 22X20]
+084. SKU: CODICE-1351 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 25X25]
+085. SKU: CODICE-1352 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 30X20]
+086. SKU: CODICE-1353 | Price: 0,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 30X30]
+087. SKU: CODICE-1354 | Price: 0,30 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 38X25]
+088. SKU: CODICE-1355 | Price: 0,34 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 45X30]
+089. SKU: CODICE-1356 | Price: 0,36 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 51X25]
+090. SKU: CODICE-1357 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P120, diameter: 60X30]
+091. SKU: CODICE-1358 | Price: 0,15 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 10X10]
+092. SKU: CODICE-1359 | Price: 0,18 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 10X20]
+093. SKU: CODICE-1360 | Price: 0,21 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 10X30]
+094. SKU: CODICE-1361 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 13X25]
+095. SKU: CODICE-1362 | Price: 0,16 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 15X10]
+096. SKU: CODICE-1363 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 15X30]
+097. SKU: CODICE-1364 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 19X25]
+098. SKU: CODICE-1365 | Price: 0,20 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 22X20]
+099. SKU: CODICE-1366 | Price: 0,26 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 25X25]
+100. SKU: CODICE-1367 | Price: 0,22 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 30X20]
+101. SKU: CODICE-1368 | Price: 0,29 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 30X30]
+102. SKU: CODICE-1369 | Price: 0,30 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 38X25]
+103. SKU: CODICE-1370 | Price: 0,34 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 45X30]
+104. SKU: CODICE-1371 | Price: 0,36 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 51X25]
+105. SKU: CODICE-1372 | Price: 0,40 | Unit: BOX | Pcs/Box: 100 | Specs: [grit: P150, diameter: 60X30]
