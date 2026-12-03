@@ -98,11 +98,6 @@ export function Footer({ settings, categories }: FooterProps) {
                   {ui.navCareers}
                 </Link>
               </li>
-              <li>
-                <Link href="/admin" className="link-underline transition hover:text-white">
-                  {ui.navAdmin}
-                </Link>
-              </li>
             </ul>
           </div>
 

@@ -10,6 +10,7 @@ import {
   FolderKanban,
   Inbox,
   LayoutDashboard,
+  LogOut,
   Menu,
   Package,
   Plus,
@@ -53,6 +54,21 @@ const ADMIN_NAV: {
 const GROUP_LABEL = { main: "Operations", catalog: "Catalog", system: "System" } as const;
 
 export function AdminShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  // The login page has its own full-screen layout.
+  if (pathname === "/admin/login") return <>{children}</>;
+  return <AdminShellInner>{children}</AdminShellInner>;
+}
+
+async function logout() {
+  try {
+    await fetch("/api/auth/logout", { method: "POST" });
+  } finally {
+    window.location.assign("/admin/login");
+  }
+}
+
+function AdminShellInner({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const { notify } = useApp();
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -181,6 +197,14 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
             <span>View website</span>
             <ArrowUpRight className="h-4 w-4" />
           </Link>
+          <button
+            type="button"
+            onClick={logout}
+            className="mt-2 flex w-full items-center justify-between rounded-xl px-4 py-3 text-xs font-bold uppercase tracking-wider text-[var(--text-secondary)] transition hover:bg-red-50 hover:text-red-600"
+          >
+            <span>Log out</span>
+            <LogOut className="h-4 w-4" />
+          </button>
         </div>
       </aside>
 
@@ -215,6 +239,16 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
               </div>
               <div className="flex-1 overflow-y-auto px-4 py-6">
                 <NavList />
+              </div>
+              <div className="border-t border-[var(--border-subtle)] p-4">
+                <button
+                  type="button"
+                  onClick={logout}
+                  className="flex w-full items-center justify-between rounded-xl border border-[var(--border-subtle)] px-4 py-3 text-xs font-bold uppercase tracking-wider transition hover:border-red-300 hover:text-red-600"
+                >
+                  <span>Log out</span>
+                  <LogOut className="h-4 w-4" />
+                </button>
               </div>
             </motion.aside>
           </div>
