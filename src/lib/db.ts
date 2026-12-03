@@ -1,27 +1,19 @@
 import fs from "fs";
 import os from "os";
 import path from "path";
-import { DatabaseSchema } from "@/types";
+import { Db } from "mongodb";
 import { revalidatePath, revalidateTag } from "next/cache";
+import { DatabaseSchema, SiteSettings } from "@/types";
 import { INITIAL_DB } from "./seed-data";
+import { getMongoClient, getMongoDbName, getMongoUri } from "./mongodb";
 
 const SEED_DATA_DIR = path.join(process.cwd(), "data");
 const SEED_DB_FILE = path.join(SEED_DATA_DIR, "db.json");
 const TMP_DB_FILE = path.join(os.tmpdir(), "italanka-db.json");
 const KV_KEY = "italanka:db:v1";
-/** Cache tag for the KV read; cleared on every write so pages and APIs see changes at once. */
 const DB_CACHE_TAG = "italanka-db";
 
-function getKvConfig(): { url: string; token: string } | null {
-  const url =
-    process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || "";
-  const token =
-    process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || "";
-  if (url && token) {
-    return { url: url.replace(/\/+$/, ""), token };
-  }
-  return null;
-}
+type StringIdDoc<T> = T & { _id: string };
 
 function normalizeDb(parsed: Partial<DatabaseSchema>): DatabaseSchema {
   return {
@@ -47,15 +39,130 @@ function readLocalSeed(): DatabaseSchema {
   return structuredClone(INITIAL_DB);
 }
 
+function refreshCachedPages(): void {
+  try {
+    revalidateTag(DB_CACHE_TAG);
+    revalidatePath("/", "layout");
+  } catch {
+    // Outside request context (e.g. build/seed script)
+  }
+}
+
+function stripMongoId<T extends { _id?: unknown }>(doc: T): Omit<T, "_id"> {
+  const copy = { ...doc };
+  delete copy._id;
+  return copy;
+}
+
+async function syncCollection<T extends { id: string }>(
+  db: Db,
+  collectionName: string,
+  items: T[]
+): Promise<void> {
+  const col = db.collection<{ _id: string } & Record<string, unknown>>(collectionName);
+  if (items.length === 0) {
+    await col.deleteMany({});
+    return;
+  }
+  const ids = items.map((item) => item.id);
+  await col.deleteMany({ _id: { $nin: ids } });
+  await col.bulkWrite(
+    items.map((item) => ({
+      replaceOne: {
+        filter: { _id: item.id },
+        replacement: { ...(item as unknown as Record<string, unknown>), _id: item.id },
+        upsert: true,
+      },
+    })),
+    { ordered: false }
+  );
+}
+
+async function writeToMongo(db: Db, data: DatabaseSchema): Promise<void> {
+  const settingsCol = db.collection<{ _id: string } & Record<string, unknown>>("settings");
+
+  await Promise.all([
+    settingsCol.replaceOne(
+      { _id: "site_settings" },
+      { ...(data.settings as unknown as Record<string, unknown>), _id: "site_settings" },
+      { upsert: true }
+    ),
+    settingsCol.replaceOne(
+      { _id: "seed_meta" },
+      { _id: "seed_meta", seededAt: new Date().toISOString() },
+      { upsert: true }
+    ),
+    syncCollection(db, "categories", data.categories),
+    syncCollection(db, "products", data.products),
+    syncCollection(db, "promotions", data.promotions),
+    syncCollection(db, "orders", data.orders),
+    syncCollection(db, "inquiries", data.inquiries),
+    syncCollection(db, "careers", data.careers),
+  ]);
+}
+
+async function readFromMongo(): Promise<DatabaseSchema> {
+  const client = await getMongoClient();
+  const db = client.db(getMongoDbName());
+  const settingsCol = db.collection<{ _id: string } & Partial<SiteSettings>>("settings");
+
+  const seedMeta = await settingsCol.findOne({ _id: "seed_meta" });
+  if (!seedMeta) {
+    const initial = readLocalSeed();
+    await writeToMongo(db, initial);
+    return initial;
+  }
+
+  const [
+    settingsDoc,
+    categoriesDocs,
+    productsDocs,
+    promotionsDocs,
+    ordersDocs,
+    inquiriesDocs,
+    careersDocs,
+  ] = await Promise.all([
+    settingsCol.findOne({ _id: "site_settings" }),
+    db.collection<StringIdDoc<DatabaseSchema["categories"][number]>>("categories").find({}).sort({ sortOrder: 1 }).toArray(),
+    db.collection<StringIdDoc<DatabaseSchema["products"][number]>>("products").find({}).toArray(),
+    db.collection<StringIdDoc<DatabaseSchema["promotions"][number]>>("promotions").find({}).toArray(),
+    db.collection<StringIdDoc<DatabaseSchema["orders"][number]>>("orders").find({}).sort({ createdAt: -1 }).toArray(),
+    db.collection<StringIdDoc<DatabaseSchema["inquiries"][number]>>("inquiries").find({}).sort({ createdAt: -1 }).toArray(),
+    db.collection<StringIdDoc<DatabaseSchema["careers"][number]>>("careers").find({}).toArray(),
+  ]);
+
+  return normalizeDb({
+    settings: settingsDoc
+      ? (stripMongoId(settingsDoc) as SiteSettings)
+      : INITIAL_DB.settings,
+    categories: categoriesDocs.map((d) => stripMongoId(d)),
+    products: productsDocs.map((d) => stripMongoId(d)),
+    promotions: promotionsDocs.map((d) => stripMongoId(d)),
+    orders: ordersDocs.map((d) => stripMongoId(d)),
+    inquiries: inquiriesDocs.map((d) => stripMongoId(d)),
+    careers: careersDocs.map((d) => stripMongoId(d)),
+  });
+}
+
+// --- Optional KV & Local File Fallbacks (when MONGODB_URI is not set) ---
+
+function getKvConfig(): { url: string; token: string } | null {
+  const url =
+    process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL || "";
+  const token =
+    process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || "";
+  if (url && token) {
+    return { url: url.replace(/\/+$/, ""), token };
+  }
+  return null;
+}
+
 function isVercelRuntime(): boolean {
   return Boolean(process.env.VERCEL || process.env.VERCEL_ENV || process.env.NOW_REGION);
 }
 
 function getWritableFilePath(): string {
-  if (isVercelRuntime()) {
-    return TMP_DB_FILE;
-  }
-  return SEED_DB_FILE;
+  return isVercelRuntime() ? TMP_DB_FILE : SEED_DB_FILE;
 }
 
 function ensureLocalFile(targetPath: string): void {
@@ -69,70 +176,36 @@ function ensureLocalFile(targetPath: string): void {
   }
 }
 
-type KvRead =
-  | { status: "ok"; data: DatabaseSchema }
-  | { status: "missing" }
-  | { status: "error" };
-
-async function readFromKv(kv: { url: string; token: string }): Promise<KvRead> {
-  try {
-    const res = await fetch(`${kv.url}/get/${encodeURIComponent(KV_KEY)}`, {
-      headers: { Authorization: `Bearer ${kv.token}` },
-      // Cached (so pages can stay static and fast) and invalidated by writeDb().
-      next: { tags: [DB_CACHE_TAG], revalidate: 300 },
-    });
-    if (!res.ok) return { status: "error" };
-    const json = (await res.json()) as { result?: string | DatabaseSchema | null };
-    if (!json.result) return { status: "missing" };
-    const parsed =
-      typeof json.result === "string"
-        ? (JSON.parse(json.result) as Partial<DatabaseSchema>)
-        : (json.result as Partial<DatabaseSchema>);
-    return { status: "ok", data: normalizeDb(parsed) };
-  } catch {
-    return { status: "error" };
-  }
-}
-
-function refreshCachedPages(): void {
-  try {
-    revalidateTag(DB_CACHE_TAG);
-    revalidatePath("/", "layout");
-  } catch {
-    // Not inside a request (e.g. a build script): nothing to refresh.
-  }
-}
-
-async function writeToKv(
-  kv: { url: string; token: string },
-  data: DatabaseSchema
-): Promise<boolean> {
-  try {
-    const res = await fetch(`${kv.url}/set/${encodeURIComponent(KV_KEY)}`, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${kv.token}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(data),
-    });
-    return res.ok;
-  } catch {
-    return false;
-  }
-}
-
 export async function readDb(): Promise<DatabaseSchema> {
+  // 1. Primary: MongoDB Atlas
+  if (getMongoUri()) {
+    return readFromMongo();
+  }
+
+  // 2. Optional: Upstash / Vercel KV
   const kv = getKvConfig();
   if (kv) {
-    const remote = await readFromKv(kv);
-    if (remote.status === "ok") return remote.data;
-    const seeded = readLocalSeed();
-    // Only seed an empty store. On a network/KV error never overwrite real data.
-    if (remote.status === "missing") await writeToKv(kv, seeded);
-    return seeded;
+    try {
+      const res = await fetch(`${kv.url}/get/${encodeURIComponent(KV_KEY)}`, {
+        headers: { Authorization: `Bearer ${kv.token}` },
+        next: { tags: [DB_CACHE_TAG], revalidate: 300 },
+      });
+      if (res.ok) {
+        const json = (await res.json()) as { result?: string | DatabaseSchema | null };
+        if (json.result) {
+          const parsed =
+            typeof json.result === "string"
+              ? (JSON.parse(json.result) as Partial<DatabaseSchema>)
+              : (json.result as Partial<DatabaseSchema>);
+          return normalizeDb(parsed);
+        }
+      }
+    } catch {
+      // Fallback below
+    }
   }
 
+  // 3. Fallback: Local JSON / /tmp file
   try {
     const filePath = getWritableFilePath();
     ensureLocalFile(filePath);
@@ -144,13 +217,31 @@ export async function readDb(): Promise<DatabaseSchema> {
 }
 
 export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
-  const kv = getKvConfig();
-  if (kv) {
-    await writeToKv(kv, data);
+  // 1. Primary: MongoDB Atlas
+  if (getMongoUri()) {
+    const client = await getMongoClient();
+    const db = client.db(getMongoDbName());
+    await writeToMongo(db, data);
     refreshCachedPages();
     return data;
   }
 
+  // 2. Optional: Upstash / Vercel KV
+  const kv = getKvConfig();
+  if (kv) {
+    await fetch(`${kv.url}/set/${encodeURIComponent(KV_KEY)}`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${kv.token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(data),
+    }).catch(() => null);
+    refreshCachedPages();
+    return data;
+  }
+
+  // 3. Fallback: Local JSON / /tmp file
   try {
     const filePath = getWritableFilePath();
     ensureLocalFile(filePath);
@@ -160,7 +251,6 @@ export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
     refreshCachedPages();
     return data;
   } catch {
-    // Fallback to /tmp if process.cwd() happens to be read-only in a serverless host
     ensureLocalFile(TMP_DB_FILE);
     const tempFile = `${TMP_DB_FILE}.tmp`;
     fs.writeFileSync(tempFile, JSON.stringify(data, null, 2), "utf-8");
