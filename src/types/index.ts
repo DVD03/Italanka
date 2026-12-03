@@ -194,6 +194,8 @@ export interface SiteSettings {
   warehouseAddress: string;
   currencySymbol: string;
   currencyCode: string;
+  /** Which built-in product catalog this database was last updated to (see catalog-migration.ts). */
+  catalogVersion?: number;
   taxPercent: number;
   yearsExperience: string;
   catalogCodesCount: string;

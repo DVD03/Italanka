@@ -37,7 +37,7 @@ export function DivisionDetailClient({
   const it = locale === "it";
   const skus = products.flatMap((p) => p.skus);
   const stockBoxes = skus.reduce((acc, s) => acc + s.stockBoxes, 0);
-  const fromPrice = skus.length ? Math.min(...skus.map((s) => s.unitPrice)) : null;
+  const fromPrice = skus.length ? Math.min(...skus.filter((s) => s.unitPrice > 0).map((s) => s.unitPrice)) : null;
   const applications = Array.from(new Set(products.flatMap((p) => p.applications))).slice(0, 10);
   const name = tText(division.name, locale);
 

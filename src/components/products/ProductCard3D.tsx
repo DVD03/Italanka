@@ -18,7 +18,7 @@ export function ProductCard3D({ product, currencySymbol = "$" }: ProductCard3DPr
 
   const lowestUnitPrice =
     product.skus.length > 0
-      ? Math.min(...product.skus.map((s) => s.unitPrice))
+      ? Math.min(...product.skus.filter((s) => s.unitPrice > 0).map((s) => s.unitPrice))
       : 0;
 
   return (

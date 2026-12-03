@@ -15,7 +15,7 @@ export default async function DivisionsPage() {
       category: cat,
       productCount: products.length,
       skuCount: skus.length,
-      fromPrice: skus.length ? Math.min(...skus.map((s) => s.unitPrice)) : null,
+      fromPrice: skus.some((s) => s.unitPrice > 0) ? Math.min(...skus.filter((s) => s.unitPrice > 0).map((s) => s.unitPrice)) : null,
     };
   });
 

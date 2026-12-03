@@ -12,3 +12,6 @@ _backups
 *.pdf
 /LOGO-NERO.webp
 /footerbg.jpg
+
+# Raw product source files (photos are optimised into public/products)
+/products/

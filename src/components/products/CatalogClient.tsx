@@ -77,8 +77,8 @@ export function CatalogClient({
     });
 
     return [...matched].sort((a, b) => {
-      const minA = a.skus.length ? Math.min(...a.skus.map((s) => s.unitPrice)) : 0;
-      const minB = b.skus.length ? Math.min(...b.skus.map((s) => s.unitPrice)) : 0;
+      const minA = a.skus.length ? Math.min(...a.skus.filter((s) => s.unitPrice > 0).map((s) => s.unitPrice)) : 0;
+      const minB = b.skus.length ? Math.min(...b.skus.filter((s) => s.unitPrice > 0).map((s) => s.unitPrice)) : 0;
 
       if (sortBy === "price_asc") return minA - minB;
       if (sortBy === "price_desc") return minB - minA;

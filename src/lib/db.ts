@@ -5,6 +5,7 @@ import { Db } from "mongodb";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { DatabaseSchema, SiteSettings } from "@/types";
 import { INITIAL_DB } from "./seed-data";
+import { applyCatalogUpdate, needsCatalogUpdate } from "./catalog-migration";
 import { getMongoClient, getMongoDbName, getMongoUri } from "./mongodb";
 
 const SEED_DATA_DIR = path.join(process.cwd(), "data");
@@ -87,9 +88,9 @@ async function writeToMongo(db: Db, data: DatabaseSchema): Promise<void> {
       { ...(data.settings as unknown as Record<string, unknown>), _id: "site_settings" },
       { upsert: true }
     ),
-    settingsCol.replaceOne(
+    settingsCol.updateOne(
       { _id: "seed_meta" },
-      { _id: "seed_meta", seededAt: new Date().toISOString() },
+      { $set: { updatedAt: new Date().toISOString() }, $setOnInsert: { seededAt: new Date().toISOString() } },
       { upsert: true }
     ),
     syncCollection(db, "categories", data.categories),
@@ -176,7 +177,7 @@ function ensureLocalFile(targetPath: string): void {
   }
 }
 
-export async function readDb(): Promise<DatabaseSchema> {
+async function readDbRaw(): Promise<DatabaseSchema> {
   // 1. Primary: MongoDB Atlas
   if (getMongoUri()) {
     return readFromMongo();
@@ -214,6 +215,22 @@ export async function readDb(): Promise<DatabaseSchema> {
   } catch {
     return readLocalSeed();
   }
+}
+
+/**
+ * Reads the database. The first time a database still holds the old demo catalog,
+ * it is switched to the real catalog (once) and saved back.
+ */
+export async function readDb(): Promise<DatabaseSchema> {
+  const data = await readDbRaw();
+  if (!needsCatalogUpdate(data)) return data;
+  const updated = applyCatalogUpdate(data);
+  try {
+    await writeDb(updated);
+  } catch {
+    // Read-only storage: still serve the real catalog for this request.
+  }
+  return updated;
 }
 
 export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {

@@ -145,30 +145,28 @@ export function ProductDetailClient({
               </p>
             </div>
 
-            {/* Technical Matrix Grid */}
-            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
-              <div className="surface-card rounded-2xl p-4">
-                <div className="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-[var(--text-secondary)]">
-                  <Layers className="h-3.5 w-3.5 text-red-500" />
-                  <span>{ui.backingLabel}</span>
+            {/* Technical Matrix Grid (only the specs this product has) */}
+            {(() => {
+              const specs = [
+                { icon: Layers, label: ui.backingLabel, value: tText(product.backing, locale), mono: false },
+                { icon: ShieldCheck, label: ui.bondLabel, value: tText(product.bondType, locale), mono: false },
+                { icon: Gauge, label: ui.maxSpeedLabel, value: product.maxRpm, mono: true },
+              ].filter((spec) => spec.value && spec.value.trim().length > 0);
+              if (specs.length === 0) return null;
+              return (
+                <div className={`mt-8 grid grid-cols-1 gap-4 ${specs.length >= 3 ? "sm:grid-cols-3" : specs.length === 2 ? "sm:grid-cols-2" : "sm:max-w-sm"}`}>
+                  {specs.map((spec) => (
+                    <div key={spec.label} className="surface-card rounded-2xl p-4">
+                      <div className="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-[var(--text-secondary)]">
+                        <spec.icon className="h-3.5 w-3.5 text-red-500" />
+                        <span>{spec.label}</span>
+                      </div>
+                      <p className={`mt-1.5 text-xs font-bold ${spec.mono ? "font-mono" : ""}`}>{spec.value}</p>
+                    </div>
+                  ))}
                 </div>
-                <p className="mt-1.5 text-xs font-bold">{tText(product.backing, locale)}</p>
-              </div>
-              <div className="surface-card rounded-2xl p-4">
-                <div className="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-[var(--text-secondary)]">
-                  <ShieldCheck className="h-3.5 w-3.5 text-red-500" />
-                  <span>{ui.bondLabel}</span>
-                </div>
-                <p className="mt-1.5 text-xs font-bold">{tText(product.bondType, locale)}</p>
-              </div>
-              <div className="surface-card rounded-2xl p-4">
-                <div className="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-[var(--text-secondary)]">
-                  <Gauge className="h-3.5 w-3.5 text-red-500" />
-                  <span>{ui.maxSpeedLabel}</span>
-                </div>
-                <p className="mt-1.5 font-mono text-xs font-bold">{product.maxRpm}</p>
-              </div>
-            </div>
+              );
+            })()}
 
             {/* Target Applications */}
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -263,10 +261,10 @@ export function ProductDetailClient({
                           </span>
                         </td>
                         <td className="px-6 py-4 font-mono text-xs font-semibold text-[var(--text-secondary)]">
-                          {formatMoney(sku.unitPrice, currencySymbol)}
+                          {sku.unitPrice > 0 ? formatMoney(sku.unitPrice, currencySymbol) : "On request"}
                         </td>
                         <td className="px-6 py-4 font-mono text-sm font-black italic">
-                          {formatMoney(boxPrice, currencySymbol)}
+                          {sku.unitPrice > 0 ? formatMoney(boxPrice, currencySymbol) : "—"}
                         </td>
                         <td className="px-6 py-4">
                           {sku.stockBoxes > 10 ? (
