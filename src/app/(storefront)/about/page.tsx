@@ -1,5 +1,5 @@
 import React from "react";
-import { readDb } from "@/lib/db";
+import { readDbCached as readDb } from "@/lib/db";
 import { AboutClient } from "@/components/pages/AboutClient";
 
 // Cached and refreshed in the background (and right after any admin change), so pages open fast.

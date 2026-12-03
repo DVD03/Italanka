@@ -1,5 +1,5 @@
 import React from "react";
-import { readDb } from "@/lib/db";
+import { readDbCached as readDb } from "@/lib/db";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CartDrawer } from "@/components/cart/CartDrawer";

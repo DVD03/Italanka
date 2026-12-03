@@ -2,7 +2,8 @@ import fs from "fs";
 import os from "os";
 import path from "path";
 import { Db } from "mongodb";
-import { revalidatePath, revalidateTag } from "next/cache";
+import { cache } from "react";
+import { revalidatePath, revalidateTag, unstable_cache } from "next/cache";
 import { DatabaseSchema, SiteSettings } from "@/types";
 import { INITIAL_DB } from "./seed-data";
 import { applyCatalogUpdate, needsCatalogUpdate } from "./catalog-migration";
@@ -217,21 +218,63 @@ async function readDbRaw(): Promise<DatabaseSchema> {
   }
 }
 
+/** Saves only the catalog part (divisions, products, promotions, settings): fast and light. */
+async function writeCatalogOnly(data: DatabaseSchema): Promise<void> {
+  if (!getMongoUri()) {
+    await writeDb(data);
+    return;
+  }
+  const client = await getMongoClient();
+  const db = client.db(getMongoDbName());
+  const settingsCol = db.collection<{ _id: string } & Record<string, unknown>>("settings");
+  await Promise.all([
+    syncCollection(db, "categories", data.categories),
+    syncCollection(db, "products", data.products),
+    syncCollection(db, "promotions", data.promotions),
+  ]);
+  // Mark the catalog as updated last, so an interrupted run simply retries.
+  await settingsCol.replaceOne(
+    { _id: "site_settings" },
+    { ...(data.settings as unknown as Record<string, unknown>), _id: "site_settings" },
+    { upsert: true }
+  );
+  refreshCachedPages();
+}
+
 /**
- * Reads the database. The first time a database still holds the old demo catalog,
- * it is switched to the real catalog (once) and saved back.
+ * Reads the database fresh (used by API routes and admin).
+ * The first time a database still holds the old demo catalog, it is switched
+ * to the real catalog (once) and saved back.
  */
 export async function readDb(): Promise<DatabaseSchema> {
   const data = await readDbRaw();
   if (!needsCatalogUpdate(data)) return data;
   const updated = applyCatalogUpdate(data);
   try {
-    await writeDb(updated);
+    await writeCatalogOnly(updated);
   } catch {
-    // Read-only storage: still serve the real catalog for this request.
+    // Read-only or unreachable storage: still serve the real catalog for this request.
   }
   return updated;
 }
+
+/** Cross-request cache of the whole database for storefront pages (cleared by every writeDb). */
+const readDbFromCache = unstable_cache(async () => readDb(), ["italanka-db-v1"], {
+  tags: [DB_CACHE_TAG],
+  revalidate: 60,
+});
+
+/**
+ * Storefront pages use this: one cached read shared by the layout and the page,
+ * so opening a page does not wait on the database.
+ */
+export const readDbCached = cache(async (): Promise<DatabaseSchema> => {
+  try {
+    return await readDbFromCache();
+  } catch {
+    return readDb();
+  }
+});
 
 export async function writeDb(data: DatabaseSchema): Promise<DatabaseSchema> {
   // 1. Primary: MongoDB Atlas
